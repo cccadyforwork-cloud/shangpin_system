@@ -101,6 +101,28 @@ class BatchFastWorkbenchTests(unittest.TestCase):
             self.assertEqual([target.name], archive.namelist())
             self.assertEqual(b"test workbook", archive.read(target.name))
 
+    def test_builds_zip_once_when_rows_share_a_grouped_output(self):
+        grouped = self.root / "同模板单链接V1.xlsx"
+        grouped.write_bytes(b"grouped workbook")
+        save_ledger({
+            "version": 1,
+            "batches": [{
+                "id": "grouped-batch",
+                "name": "合并模板",
+                "stores": ["2店"],
+                "rows": [
+                    {"id": "row-1", "store_id": "2店", "output_file": str(grouped)},
+                    {"id": "row-2", "store_id": "2店", "output_file": str(grouped)},
+                ],
+            }],
+        }, self.ledger)
+
+        _filename, archive_bytes, count = build_output_archive("grouped-batch", self.ledger)
+        self.assertEqual(1, count)
+        with zipfile.ZipFile(io.BytesIO(archive_bytes)) as archive:
+            self.assertEqual([grouped.name], archive.namelist())
+            self.assertEqual(b"grouped workbook", archive.read(grouped.name))
+
     def test_new_output_version_becomes_current_and_keeps_v1_downloadable(self):
         data = import_sheets([self.sheet], self.ledger)
         batch_id = data["batches"][0]["id"]

@@ -1,6 +1,7 @@
 """Shared SKU naming rules for every new-listing route."""
 
 import re
+import unicodedata
 
 
 SKU_UNIT_TOKENS = {
@@ -11,6 +12,23 @@ SKU_UNIT_TOKENS = {
     "g", "kg",
     "ml", "l",
 }
+
+
+def contains_han(value):
+    """Detect Han ideographs without rejecting other letters or symbols."""
+    return any(
+        unicodedata.name(char, "").startswith(
+            ("CJK UNIFIED IDEOGRAPH", "CJK COMPATIBILITY IDEOGRAPH")
+        )
+        for char in str(value or "")
+    )
+
+
+def require_sku_without_han(value, label="SKU"):
+    """Reject a Chinese SKU instead of silently changing an explicit SKU."""
+    if contains_han(value):
+        raise ValueError(f"{label} 不能包含汉字：{value}")
+    return value
 
 
 def store_sku_prefix(store_id):
@@ -50,7 +68,7 @@ def quantity_sku_token(value):
 
 
 def generated_parent_sku(product_name, store_id=""):
-    return f"{store_sku_prefix(store_id)}-{product_sku_token(product_name)}"
+    return require_sku_without_han(f"{store_sku_prefix(store_id)}-{product_sku_token(product_name)}")
 
 
 def variant_sku_suffix(*, variation_theme="", color="", size="", set_count="", set_name="", index=1):
@@ -85,6 +103,7 @@ def variant_sku_suffix(*, variation_theme="", color="", size="", set_count="", s
 
 
 def generated_child_sku(parent_sku, *, variation_theme="", color="", size="", set_count="", set_name="", index=1):
+    require_sku_without_han(parent_sku, "Parent SKU")
     suffix = variant_sku_suffix(
         variation_theme=variation_theme,
         color=color,
@@ -93,4 +112,4 @@ def generated_child_sku(parent_sku, *, variation_theme="", color="", size="", se
         set_name=set_name,
         index=index,
     )
-    return f"{parent_sku}-{suffix}"
+    return require_sku_without_han(f"{parent_sku}-{suffix}")

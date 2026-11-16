@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-10T20:46:26+08:00",
+  "updated_at": "2026-11-12T01:09:51+08:00",
   "batches": [
     {
       "id": "2026-11-05_2店退货翻新（SP+KCC）",
@@ -47,7 +47,32 @@
               "shipping_fee": 2.6,
               "source_group": "SP"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/image_references/收纳茶包盒子-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/image_references/收纳茶包盒子-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/image_references/收纳茶包盒子-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/image_references/收纳茶包盒子-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/image_references/收纳茶包盒子-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/generated_images/收纳茶包盒子-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/generated_images/收纳茶包盒子-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/generated_images/收纳茶包盒子-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/generated_images/收纳茶包盒子-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/generated_images/收纳茶包盒子-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-2/image_groups/default/收纳茶包盒子_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:02:07+08:00",
+              "generated_at": "2026-11-11T21:13:58+08:00",
+              "note": "主图已改为明显不同的厨房茶台场景；辅图2–5保持不变。"
+            }
+          }
         },
         {
           "id": "ROW-3",
@@ -89,7 +114,33 @@
               "shipping_fee": 1.77,
               "source_group": "SP"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/image_references/包饺子工具-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/image_references/包饺子工具-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/image_references/包饺子工具-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/image_references/包饺子工具-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/image_references/包饺子工具-05.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/image_references/包饺子工具-06.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/generated_images/包饺子工具-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/generated_images/包饺子工具-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/generated_images/包饺子工具-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/generated_images/包饺子工具-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/generated_images/包饺子工具-5.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/generated_images/包饺子工具-6.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-3/image_groups/default/包饺子工具_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:19:14+08:00",
+              "generated_at": "2026-11-11T21:33:44+08:00"
+            }
+          }
         },
         {
           "id": "ROW-4",
@@ -131,7 +182,31 @@
               "shipping_fee": 0.88,
               "source_group": "SP"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/image_references/曲奇饼干模具-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/image_references/曲奇饼干模具-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/image_references/曲奇饼干模具-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/image_references/曲奇饼干模具-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/image_references/曲奇饼干模具-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/generated_images/曲奇饼干模具-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/generated_images/曲奇饼干模具-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/generated_images/曲奇饼干模具-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/generated_images/曲奇饼干模具-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/generated_images/曲奇饼干模具-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-4/image_groups/default/曲奇饼干模具_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:38:53+08:00",
+              "generated_at": "2026-11-11T21:56:58+08:00"
+            }
+          }
         },
         {
           "id": "ROW-5",
@@ -313,7 +388,127 @@
               "shipping_fee": 0.5,
               "source_group": "SP"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "SP-06-01",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/image_references/勺子（5款合并）-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/image_references/勺子（5款合并）-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/image_references/勺子（5款合并）-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/image_references/勺子（5款合并）-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/image_references/勺子（5款合并）-05.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/image_references/勺子（5款合并）-06.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/generated_images/勺子（5款合并）-SP-06-01-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/generated_images/勺子（5款合并）-SP-06-01-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/generated_images/勺子（5款合并）-SP-06-01-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/generated_images/勺子（5款合并）-SP-06-01-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/generated_images/勺子（5款合并）-SP-06-01-5.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/generated_images/勺子（5款合并）-SP-06-01-6.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/default/勺子（5款合并）-SP-06-01_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:39:06+08:00",
+              "generated_at": "2026-11-11T22:07:34+08:00"
+            },
+            "SP-07-01": {
+              "label": "SP-07-01",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/image_references/勺子（5款合并）-SP-07-01-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/image_references/勺子（5款合并）-SP-07-01-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/image_references/勺子（5款合并）-SP-07-01-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/image_references/勺子（5款合并）-SP-07-01-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/image_references/勺子（5款合并）-SP-07-01-05.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/image_references/勺子（5款合并）-SP-07-01-06.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/generated_images/勺子（5款合并）-SP-07-01-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/generated_images/勺子（5款合并）-SP-07-01-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/generated_images/勺子（5款合并）-SP-07-01-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/generated_images/勺子（5款合并）-SP-07-01-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/generated_images/勺子（5款合并）-SP-07-01-5.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/generated_images/勺子（5款合并）-SP-07-01-6.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-07-01/勺子（5款合并）-SP-07-01_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:46:05+08:00",
+              "generated_at": "2026-11-11T22:07:10+08:00"
+            },
+            "SP-08-01": {
+              "label": "SP-08-01",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/image_references/勺子（5款合并）-SP-08-01-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/image_references/勺子（5款合并）-SP-08-01-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/image_references/勺子（5款合并）-SP-08-01-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/image_references/勺子（5款合并）-SP-08-01-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/image_references/勺子（5款合并）-SP-08-01-05.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/image_references/勺子（5款合并）-SP-08-01-06.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/generated_images/勺子（5款合并）-SP-08-01-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/generated_images/勺子（5款合并）-SP-08-01-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/generated_images/勺子（5款合并）-SP-08-01-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/generated_images/勺子（5款合并）-SP-08-01-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/generated_images/勺子（5款合并）-SP-08-01-5.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/generated_images/勺子（5款合并）-SP-08-01-6.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-08-01/勺子（5款合并）-SP-08-01_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:46:21+08:00",
+              "generated_at": "2026-11-11T22:06:17+08:00"
+            },
+            "SP-09-01": {
+              "label": "SP-09-01",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/image_references/勺子（5款合并）-SP-09-01-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/image_references/勺子（5款合并）-SP-09-01-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/image_references/勺子（5款合并）-SP-09-01-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/image_references/勺子（5款合并）-SP-09-01-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/image_references/勺子（5款合并）-SP-09-01-05.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/image_references/勺子（5款合并）-SP-09-01-06.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/generated_images/勺子（5款合并）-SP-09-01-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/generated_images/勺子（5款合并）-SP-09-01-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/generated_images/勺子（5款合并）-SP-09-01-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/generated_images/勺子（5款合并）-SP-09-01-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/generated_images/勺子（5款合并）-SP-09-01-5.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/generated_images/勺子（5款合并）-SP-09-01-6.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-09-01/勺子（5款合并）-SP-09-01_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:46:35+08:00",
+              "generated_at": "2026-11-11T22:16:08+08:00"
+            },
+            "SP-10-01": {
+              "label": "SP-10-01",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/image_references/勺子（5款合并）-SP-10-01-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/image_references/勺子（5款合并）-SP-10-01-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/image_references/勺子（5款合并）-SP-10-01-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/image_references/勺子（5款合并）-SP-10-01-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/image_references/勺子（5款合并）-SP-10-01-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/generated_images/勺子（5款合并）-SP-10-01-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/generated_images/勺子（5款合并）-SP-10-01-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/generated_images/勺子（5款合并）-SP-10-01-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/generated_images/勺子（5款合并）-SP-10-01-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/generated_images/勺子（5款合并）-SP-10-01-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-6/image_groups/SP-10-01/勺子（5款合并）-SP-10-01_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:46:47+08:00",
+              "generated_at": "2026-11-11T22:14:52+08:00"
+            }
+          }
         },
         {
           "id": "ROW-11",
@@ -381,7 +576,33 @@
               "shipping_fee": 2.6,
               "source_group": "SP"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/image_references/宠物拾便袋-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/image_references/宠物拾便袋-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/image_references/宠物拾便袋-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/image_references/宠物拾便袋-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/image_references/宠物拾便袋-05.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/image_references/宠物拾便袋-06.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/generated_images/宠物拾便袋-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/generated_images/宠物拾便袋-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/generated_images/宠物拾便袋-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/generated_images/宠物拾便袋-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/generated_images/宠物拾便袋-5.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/generated_images/宠物拾便袋-6.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/ROW-12/image_groups/default/宠物拾便袋_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:42:08+08:00",
+              "generated_at": "2026-11-11T22:16:00+08:00"
+            }
+          }
         },
         {
           "id": "B0H6FSY7JW",
@@ -423,7 +644,31 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/image_references/按摩刷-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/image_references/按摩刷-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/image_references/按摩刷-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/image_references/按摩刷-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/image_references/按摩刷-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/generated_images/按摩刷-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/generated_images/按摩刷-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/generated_images/按摩刷-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/generated_images/按摩刷-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/generated_images/按摩刷-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H6FSY7JW/image_groups/default/按摩刷_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:39:16+08:00",
+              "generated_at": "2026-11-12T00:28:28+08:00"
+            }
+          }
         },
         {
           "id": "B0HB48JQCY",
@@ -465,7 +710,47 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/image_references/冰箱贴夹-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/image_references/冰箱贴夹-02.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-3_生活场景.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-4_核心功能.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-5_多场景竖版海报.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-6_材质细节.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-7_纯白底主图.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-8_尺寸规格.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/冰箱贴夹_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:42:15+08:00",
+              "generated_at": "2026-11-12T01:09:51+08:00",
+              "additional_image_sets": [
+                {
+                  "id": "haul_six_20261112",
+                  "files": [
+                    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-3_生活场景.jpg",
+                    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-4_核心功能.jpg",
+                    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-5_多场景竖版海报.jpg",
+                    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-6_材质细节.jpg",
+                    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-7_纯白底主图.jpg",
+                    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-8_尺寸规格.jpg"
+                  ],
+                  "prompt_file": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/haul_six_20261112/English_Prompts.txt",
+                  "manifest": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/haul_six_20261112/Generation_Manifest.json",
+                  "tool": "Codex built-in image_gen"
+                }
+              ]
+            }
+          }
         },
         {
           "id": "B0HF4DDD5Y",
@@ -507,7 +792,31 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/image_references/彩色衣服夹子-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/image_references/彩色衣服夹子-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/image_references/彩色衣服夹子-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/image_references/彩色衣服夹子-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/image_references/彩色衣服夹子-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/generated_images/彩色衣服夹子-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/generated_images/彩色衣服夹子-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/generated_images/彩色衣服夹子-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/generated_images/彩色衣服夹子-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/generated_images/彩色衣服夹子-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF4DDD5Y/image_groups/default/彩色衣服夹子_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:42:26+08:00",
+              "generated_at": "2026-11-11T22:55:41+08:00"
+            }
+          }
         },
         {
           "id": "B0HF7Y5XX8",
@@ -544,7 +853,31 @@
               "shipping_fee": 3.22,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/image_references/帽子收纳-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/image_references/帽子收纳-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/image_references/帽子收纳-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/image_references/帽子收纳-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/image_references/帽子收纳-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/generated_images/帽子收纳-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/generated_images/帽子收纳-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/generated_images/帽子收纳-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/generated_images/帽子收纳-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/generated_images/帽子收纳-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HF7Y5XX8/image_groups/default/帽子收纳_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:39:29+08:00",
+              "generated_at": "2026-11-11T22:30:04+08:00"
+            }
+          }
         },
         {
           "id": "B0HCN943ZX",
@@ -604,7 +937,53 @@
               "source_group": "KCC"
             }
           ],
-          "parent_asin": "B0HCN7WLWB"
+          "parent_asin": "B0HCN7WLWB",
+          "image_groups": {
+            "default": {
+              "label": "KCC-ZD1-150",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/image_references/扎带（150_200）-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/image_references/扎带（150_200）-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/image_references/扎带（150_200）-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/image_references/扎带（150_200）-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/image_references/扎带（150_200）-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/generated_images/扎带（150_200）-KCC-ZD1-150-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/generated_images/扎带（150_200）-KCC-ZD1-150-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/generated_images/扎带（150_200）-KCC-ZD1-150-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/generated_images/扎带（150_200）-KCC-ZD1-150-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/generated_images/扎带（150_200）-KCC-ZD1-150-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/default/扎带（150_200）-KCC-ZD1-150_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:39:40+08:00",
+              "generated_at": "2026-11-11T22:31:46+08:00"
+            },
+            "KCC-ZD1-200": {
+              "label": "KCC-ZD1-200",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/image_references/扎带（150_200）-KCC-ZD1-200-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/image_references/扎带（150_200）-KCC-ZD1-200-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/image_references/扎带（150_200）-KCC-ZD1-200-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/image_references/扎带（150_200）-KCC-ZD1-200-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/image_references/扎带（150_200）-KCC-ZD1-200-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/generated_images/扎带（150_200）-KCC-ZD1-200-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/generated_images/扎带（150_200）-KCC-ZD1-200-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/generated_images/扎带（150_200）-KCC-ZD1-200-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/generated_images/扎带（150_200）-KCC-ZD1-200-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/generated_images/扎带（150_200）-KCC-ZD1-200-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCN943ZX/image_groups/KCC-ZD1-200/扎带（150_200）-KCC-ZD1-200_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:46:58+08:00",
+              "generated_at": "2026-11-11T22:34:39+08:00"
+            }
+          }
         },
         {
           "id": "B0H2M4BQ1N",
@@ -641,7 +1020,31 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/image_references/刷子-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/image_references/刷子-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/image_references/刷子-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/image_references/刷子-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/image_references/刷子-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/generated_images/刷子-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/generated_images/刷子-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/generated_images/刷子-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/generated_images/刷子-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/generated_images/刷子-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H2M4BQ1N/image_groups/default/刷子_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:39:51+08:00",
+              "generated_at": "2026-11-11T22:39:49+08:00"
+            }
+          }
         },
         {
           "id": "B0H2HBWW7R",
@@ -709,7 +1112,33 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/image_references/小狗衣服-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/image_references/小狗衣服-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/image_references/小狗衣服-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/image_references/小狗衣服-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/image_references/小狗衣服-05.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/image_references/小狗衣服-06.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/generated_images/小狗衣服-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/generated_images/小狗衣服-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/generated_images/小狗衣服-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/generated_images/小狗衣服-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/generated_images/小狗衣服-5.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/generated_images/小狗衣服-6.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GY8VM6JW/image_groups/default/小狗衣服_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:40:05+08:00",
+              "generated_at": "2026-11-11T23:06:25+08:00"
+            }
+          }
         },
         {
           "id": "B0GVNR46S6",
@@ -746,7 +1175,31 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/image_references/鞋拔子-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/image_references/鞋拔子-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/image_references/鞋拔子-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/image_references/鞋拔子-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/image_references/鞋拔子-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/generated_images/鞋拔子-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/generated_images/鞋拔子-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/generated_images/鞋拔子-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/generated_images/鞋拔子-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/generated_images/鞋拔子-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0GVNR46S6/image_groups/default/鞋拔子_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:40:14+08:00",
+              "generated_at": "2026-11-11T23:09:41+08:00"
+            }
+          }
         },
         {
           "id": "B0H3TW3M4Z",
@@ -783,23 +1236,53 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/image_references/圆柱冰块磨具-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/image_references/圆柱冰块磨具-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/image_references/圆柱冰块磨具-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/image_references/圆柱冰块磨具-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/image_references/圆柱冰块磨具-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/generated_images/圆柱冰块磨具-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/generated_images/圆柱冰块磨具-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/generated_images/圆柱冰块磨具-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/generated_images/圆柱冰块磨具-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/generated_images/圆柱冰块磨具-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H3TW3M4Z/image_groups/default/圆柱冰块磨具_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:42:39+08:00",
+              "generated_at": "2026-11-11T22:44:08+08:00"
+            }
+          }
         },
         {
           "id": "B0HCBHQJZT",
           "asin": "B0HCBHQJZT",
           "product_name": "垃圾桶贴纸",
           "row_number": 23,
-          "link": "https://www.amazon.com/dp/B0HCBHQJZT?ie=UTF8&ASIN=B0HCBHQJZT&s=bazaar",
+          "link": "https://www.amazon.com/dp/B0H2HQBV1D",
           "competitor_links": [],
           "competitor_html": "",
-          "source_template": "",
+          "source_template": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/source_template/STICKER_DECAL.xlsm",
           "reference_template": "",
-          "output_file": "",
-          "output_versions": [],
-          "status": "待处理",
+          "output_file": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/output_file/垃圾桶表情贴纸白色4件装V1.xlsm",
+          "output_versions": [
+            {
+              "version": 1,
+              "path": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/output_file/垃圾桶表情贴纸白色4件装V1.xlsm",
+              "added_at": "2026-11-11T19:59:12+08:00"
+            }
+          ],
+          "status": "可上传",
           "purchase_status": "",
-          "note": "原SKU：KCC-MTTZ-CAT；数量：16；配送费：0.5；来源：KCC退货翻新重做链接版(3).xlsx / KCC 第13行",
+          "note": "原SKU：KCC-MTTZ-CAT；库存数量：16套；配送费：0.5美元；成本：2元；来源：KCC退货翻新重做链接版(3).xlsx / KCC第13行。用户确认实物为白色四种表情一套，原库存ASIN链接指向黑色单张款；白色款参考ASIN：B0H2HQBV1D。用户截图标注展示贴纸纸张20×20厘米、铺贴示意约100厘米、单包41.6克；图中未给出单张剪裁尺寸或外包装尺寸。新上品子体SKU：CA-Sicker-White4（用户指定，原库存SKU保留为来源记录）。上传表包装尺重按 $0.50（≤4 oz、售价≤$3）档默认填 3.94 × 3.94 × 0.79 in、0.22 lb，非实测；参考图的单包41.6克保留为来源信息。模板自检0、红框0、未解析公式0。\n2026-11-11 图片生成参考链接改为白色四表情款 B0H2HQBV1D；原库存表链接为 https://www.amazon.com/dp/B0HCBHQJZT?ie=UTF8&ASIN=B0HCBHQJZT&s=bazaar。",
           "store_id": "2店",
           "source_msku": "KCC-MTTZ-CAT",
           "source_quantity": 16,
@@ -814,7 +1297,31 @@
               "shipping_fee": 0.5,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/image_references/垃圾桶贴纸-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/image_references/垃圾桶贴纸-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/image_references/垃圾桶贴纸-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/image_references/垃圾桶贴纸-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/image_references/垃圾桶贴纸-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/generated_images/垃圾桶贴纸-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/generated_images/垃圾桶贴纸-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/generated_images/垃圾桶贴纸-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/generated_images/垃圾桶贴纸-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/generated_images/垃圾桶贴纸-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HCBHQJZT/image_groups/default/垃圾桶贴纸_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T20:59:38+08:00",
+              "generated_at": "2026-11-11T23:16:26+08:00"
+            }
+          }
         },
         {
           "id": "B0H4F7RWSK",
@@ -886,7 +1393,75 @@
               "source_group": "KCC"
             }
           ],
-          "parent_asin": "B0H4F96LGP"
+          "parent_asin": "B0H4F96LGP",
+          "image_groups": {
+            "default": {
+              "label": "折叠宠物碗蓝白",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝白-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝白-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝白-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝白-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝白-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/default/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝白_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:40:30+08:00",
+              "generated_at": "2026-11-11T23:23:22+08:00"
+            },
+            "KCC-ZDCWW-LANHEI": {
+              "label": "折叠宠物碗蓝黑",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANHEI/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝黑_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:47:07+08:00",
+              "generated_at": "2026-11-11T22:51:16+08:00"
+            },
+            "KCC-ZDCWW-LANLV": {
+              "label": "折叠宠物碗蓝绿",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/image_references/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/generated_images/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H4F7RWSK/image_groups/KCC-ZDCWW-LANLV/折叠宠物碗（蓝白_蓝黑_蓝绿）-折叠宠物碗蓝绿_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:47:19+08:00",
+              "generated_at": "2026-11-11T23:25:45+08:00"
+            }
+          }
         },
         {
           "id": "B0H1VFBVL9",
@@ -923,7 +1498,31 @@
               "shipping_fee": 1.77,
               "source_group": "KCC"
             }
-          ]
+          ],
+          "image_groups": {
+            "default": {
+              "label": "",
+              "reference_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/image_references/铝箔碗盖-01.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/image_references/铝箔碗盖-02.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/image_references/铝箔碗盖-03.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/image_references/铝箔碗盖-04.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/image_references/铝箔碗盖-05.jpg"
+              ],
+              "generated_files": [
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/generated_images/铝箔碗盖-1.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/generated_images/铝箔碗盖-2.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/generated_images/铝箔碗盖-3.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/generated_images/铝箔碗盖-4.jpg",
+                "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/generated_images/铝箔碗盖-5.jpg"
+              ],
+              "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0H1VFBVL9/image_groups/default/铝箔碗盖_新图组.zip",
+              "status": "已生成",
+              "error": "",
+              "fetched_at": "2026-11-11T21:42:50+08:00",
+              "generated_at": "2026-11-11T23:30:26+08:00"
+            }
+          }
         },
         {
           "id": "B0H397QVSK",
@@ -959,7 +1558,8 @@
       ],
       "stores": [
         "2店"
-      ]
+      ],
+      "detail_column": "child_skus"
     },
     {
       "id": "cady11月4号1店上2店",

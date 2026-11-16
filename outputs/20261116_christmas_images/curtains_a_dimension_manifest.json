@@ -1,0 +1,8 @@
+{
+  "sku": "CA-SD-12",
+  "index": 2,
+  "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-c43a920d-4acd-4232-a2fd-3e596b32a067.png",
+  "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-02.png",
+  "prompt": "Use case: text-localization. Produce a SQUARE 1200×1200 ecommerce image using the original attached size diagram. Preserve the exact original printed valance, fabric folds, artwork, three 'MERRY CHRISTMAS' titles and nine gingerbread figures. Preserve one valance and all original colors. Only change bottom horizontal size label from '140cm/55.12inch' to EXACT '137cm/53.94inch'. Right vertical size stays EXACT '45cm/17.72inch'. Keep the original heading '1Pc Christmas Valance' and 'Material: Polyester'. Place one valance naturally approximately 1000 pixels wide by 330 pixels high in the middle of the square canvas, so it has the correct approximately3.04:1 width-to-height ratio. White margin above and below. Arrows clearly span valance width and height. Do not stretch print into extra wide shape; the garment must NOT be panoramic or5:1, and canvas must not be panoramic. No extra words/brands/claims.",
+  "qa": "Correct labels137cm/53.94inch and45cm/17.72inch; all nine gingerbread and3 Merry Christmas retained; square canvas."
+}

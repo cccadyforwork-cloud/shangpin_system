@@ -1,0 +1,26 @@
+[
+  {
+    "sku": "CA-SD-12",
+    "index": 1,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-cefadb1b-0097-4f87-8297-44f2156f21c8.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/christmas_scene_v2/CA-SD-12-01.png",
+    "prompt": "Use case: precise-object-edit. Edit this exact square ecommerce main image. Preserve the SAME room, camera position, window, furniture and exact ONE printed short polyester valance. Its purchased dimensions are 137×45cm. Product itself must remain unchanged: exact printed art, colors, character count, complete lettering, short wide rectangle, fabric folds and rod pocket. User asks for unmistakable real CHRISTMAS surroundings in addition to printed fabric. Add a small but clearly recognizable decorated Christmas tree on the far right of the counter, with red/gold baubles and warm fairy lights, plus a green pine wreath with red bow hanging centered on the glass below the valance. Keep sink/faucet clear. Make the separate Christmas decorations immediately identifiable. A generic green plant or snow alone is insufficient. The valance must remain the largest visual subject and fully visible, with no decoration blocking its printed artwork. Do not add text overlays, dimensions, labels, logos or people. Keep square photorealistic ecommerce photograph and preserve all product geometry.",
+    "qa": "Christmas tree/baubles/lights or wreath+garland visibly separate from product print; exact textile retained, room retained, no people/overlay."
+  },
+  {
+    "sku": "CA-SD-13",
+    "index": 1,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-e7e52296-a338-4a6c-9f88-b0a9beadbd96.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/christmas_scene_v2/CA-SD-13-01.png",
+    "prompt": "Use case: precise-object-edit. Edit this exact square ecommerce main image. Preserve the SAME room, camera position, window, furniture and exact ONE printed short polyester valance. Its purchased dimensions are 140×45cm. Product itself must remain unchanged: exact printed art, colors, character count, complete lettering, short wide rectangle, fabric folds and rod pocket. User asks for unmistakable real CHRISTMAS surroundings in addition to printed fabric. Add a visible lush Christmas wreath with red bow and gold baubles in the window below the valance, and a pine garland with warm fairy lights along the lower window sill. Add two small wrapped gifts at the far left counter corner. Keep laundry room. Make the separate Christmas decorations immediately identifiable. A generic green plant or snow alone is insufficient. The valance must remain the largest visual subject and fully visible, with no decoration blocking its printed artwork. Do not add text overlays, dimensions, labels, logos or people. Keep square photorealistic ecommerce photograph and preserve all product geometry.",
+    "qa": "Christmas tree/baubles/lights or wreath+garland visibly separate from product print; exact textile retained, room retained, no people/overlay."
+  },
+  {
+    "sku": "CA-SD-14",
+    "index": 1,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-02281fa4-cee8-4786-a43b-523d484e76a2.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/christmas_scene_v2/CA-SD-14-01.png",
+    "prompt": "Use case: precise-object-edit. Edit this exact square ecommerce main image. Preserve the SAME room, camera position, window, furniture and exact ONE printed short polyester valance. Its purchased dimensions are 140×45cm. Product itself must remain unchanged: exact printed art, colors, character count, complete lettering, short wide rectangle, fabric folds and rod pocket. User asks for unmistakable real CHRISTMAS surroundings in addition to printed fabric. Add a small decorated Christmas tree with gold star topper, red/gold baubles and warm glowing stringlights at the far left edge of the desk, and a pine garland with red bows along the window sides. Keep lamp and books visible. Make the separate Christmas decorations immediately identifiable. A generic green plant or snow alone is insufficient. The valance must remain the largest visual subject and fully visible, with no decoration blocking its printed artwork. Do not add text overlays, dimensions, labels, logos or people. Keep square photorealistic ecommerce photograph and preserve all product geometry.",
+    "qa": "Christmas tree/baubles/lights or wreath+garland visibly separate from product print; exact textile retained, room retained, no people/overlay."
+  }
+]

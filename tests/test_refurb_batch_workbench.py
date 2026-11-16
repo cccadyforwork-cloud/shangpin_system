@@ -1,11 +1,17 @@
 import io
+import http.client
+import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.error import URLError
+from unittest.mock import patch
 
 from openpyxl import Workbook
 from PIL import Image
 
+from app.batch_fast_workbench import load_ledger, save_ledger
 from app.refurb_batch_workbench import (
     BATCH_ID,
     BATCH_NAME,
@@ -15,12 +21,15 @@ from app.refurb_batch_workbench import (
     create_batch,
     ensure_ledger,
     export_generated_images_to_desktop,
+    fetch_reference_images,
     import_sheets,
     payload,
 )
 from app.refurb_image_workflow import (
     AMAZON_UPLOAD_TARGET_BYTES,
+    _call_api,
     _extract_amazon_gallery_urls,
+    _poll_result,
     prepare_amazon_upload_image,
 )
 
@@ -39,6 +48,29 @@ class RefurbBatchWorkbenchTests(unittest.TestCase):
 
     def tearDown(self):
         self.temp_dir.cleanup()
+
+    def test_generated_image_download_retries_without_resubmitting(self):
+        reference = self.root / "reference.jpg"
+        reference.write_bytes(b"reference")
+        submitted = io.BytesIO(json.dumps({
+            "status": "succeeded", "results": [{"url": "https://example.com/result.png"}]
+        }).encode())
+        broken = http.client.IncompleteRead(b"partial", 10)
+        with patch("app.refurb_image_workflow.urllib.request.urlopen", side_effect=[
+            submitted, broken, io.BytesIO(b"complete image")
+        ]) as opened, patch("app.refurb_image_workflow.time.sleep"):
+            image = _call_api(reference, "prompt", "test-key")
+        self.assertEqual(b"complete image", image)
+        self.assertEqual(3, opened.call_count)
+
+    def test_generation_poll_retries_transient_connection_error(self):
+        succeeded = io.BytesIO(json.dumps({"status": "succeeded", "results": [{}]}).encode())
+        with patch("app.refurb_image_workflow.urllib.request.urlopen", side_effect=[
+            URLError("connection dropped"), succeeded
+        ]) as opened, patch("app.refurb_image_workflow.time.sleep"):
+            result = _poll_result("https://example.com", "task-id", "test-key")
+        self.assertEqual("succeeded", result["status"])
+        self.assertEqual(2, opened.call_count)
 
     def test_empty_workbench_has_only_cady_store_one(self):
         data = ensure_ledger(self.ledger)
@@ -75,6 +107,108 @@ class RefurbBatchWorkbenchTests(unittest.TestCase):
         self.assertEqual(BATCH_ID, batches[1]["id"])
         self.assertEqual(["1店"], batches[1]["stores"])
         self.assertEqual("隔油勺", batches[1]["rows"][0]["product_name"])
+
+    def test_child_sku_column_reads_only_children_from_current_output(self):
+        batch = create_batch("显示子体", "2店", self.ledger)
+        row = add_product(batch["id"], "https://www.amazon.com/dp/B0TEST1234", "贴纸", "", self.ledger)
+        output = self.root / "贴纸V2.xlsx"
+        workbook = Workbook()
+        sheet = workbook.active
+        sheet.title = "Template"
+        sheet.cell(5, 1, "contribution_sku#1.value")
+        sheet.cell(5, 2, "parentage_level[marketplace_id=ATVPDKIKX0DER]#1.value")
+        for index, values in enumerate([
+            ("CA-Sticker", "Parent"), ("CA-Sicker-White4", "Child"),
+            ("CA-Sticker-Black4", "child"), ("CA-Sicker-White4", "Child"),
+            ("UNMARKED", ""),
+        ], 7):
+            for column, value in enumerate(values, 1):
+                sheet.cell(index, column, value)
+        workbook.save(output)
+        data = load_ledger(self.ledger)
+        current_batch = next(item for item in data["batches"] if item["id"] == batch["id"])
+        current_batch["detail_column"] = "child_skus"
+        stored_row = current_batch["rows"][0]
+        stored_row["source_msku"] = "OLD-SUPPLIER-SKU"
+        stored_row["reference_template"] = str(self.sheet)
+        stored_row["output_versions"] = [
+            {"version": 1, "path": str(self.root / "oldV1.xlsx")},
+            {"version": 2, "path": str(output)},
+        ]
+        save_ledger(data, self.ledger)
+
+        rendered = next(item for item in payload(self.ledger)["batches"] if item["id"] == batch["id"])
+        self.assertEqual("child_skus", rendered["detail_column"])
+        self.assertEqual(["CA-Sicker-White4", "CA-Sticker-Black4"], rendered["rows"][0]["child_skus"])
+        self.assertEqual(row["id"], rendered["rows"][0]["id"])
+
+    def test_child_skus_refresh_after_same_output_file_is_replaced(self):
+        batch = create_batch("刷新子体", "2店", self.ledger)
+        add_product(batch["id"], "https://www.amazon.com/dp/B0TEST1234", "勺子", "", self.ledger)
+        output = self.root / "勺子V1.xlsx"
+        workbook = Workbook()
+        sheet = workbook.active
+        sheet.title = "模板"
+        sheet.cell(5, 1, "contribution_sku#1.value")
+        sheet.cell(5, 2, "parentage_level[marketplace_id=ATVPDKIKX0DER]#1.value")
+        sheet.cell(7, 1, "CA-Spoon-Old")
+        sheet.cell(7, 2, "Child")
+        workbook.save(output)
+        data = load_ledger(self.ledger)
+        current_batch = next(item for item in data["batches"] if item["id"] == batch["id"])
+        current_batch["detail_column"] = "child_skus"
+        current_batch["rows"][0]["output_file"] = str(output)
+        save_ledger(data, self.ledger)
+
+        def skus():
+            return next(item for item in payload(self.ledger)["batches"] if item["id"] == batch["id"])["rows"][0]["child_skus"]
+
+        self.assertEqual(["CA-Spoon-Old"], skus())
+        before = output.stat()
+        sheet.cell(7, 1, "CA-Spoon-New")
+        workbook.save(output)
+        os.utime(output, ns=(before.st_atime_ns, before.st_mtime_ns + 1_000_000_000))
+        self.assertEqual(["CA-Spoon-New"], skus())
+
+    def test_new_batch_row_number_does_not_use_legacy_variation_links(self):
+        batch = create_batch("新批次", "2店", self.ledger)
+        link = "https://www.amazon.com/dp/B0TEST1234"
+        row = add_product(batch["id"], link, "宠物拾便袋", "", self.ledger)
+        data = load_ledger(self.ledger)
+        new_batch = next(item for item in data["batches"] if item["id"] == batch["id"])
+        new_batch["rows"][0]["row_number"] = 12
+        save_ledger(data, self.ledger)
+
+        with patch("app.refurb_batch_workbench._fetch_reference_images", return_value={"ok": True}) as mocked:
+            fetch_reference_images(batch["id"], row["id"], ledger_path=self.ledger, files_dir=self.root / "files")
+
+        self.assertEqual([link], mocked.call_args.args[2])
+        self.assertEqual("default", mocked.call_args.kwargs["image_group_key"])
+
+    def test_new_batch_multiple_source_items_have_separate_image_groups(self):
+        batch = create_batch("多款批次", "2店", self.ledger)
+        first_link = "https://www.amazon.com/dp/B0SPOON001"
+        second_link = "https://www.amazon.com/dp/B0SPOON002"
+        row = add_product(batch["id"], first_link, "勺子（2款合并）", "", self.ledger)
+        data = load_ledger(self.ledger)
+        new_batch = next(item for item in data["batches"] if item["id"] == batch["id"])
+        new_batch["rows"][0]["source_items"] = [
+            {"sku": "SP-06-01", "product_name": "勺子", "link": first_link},
+            {"sku": "SP-07-01", "product_name": "勺子", "link": second_link},
+        ]
+        save_ledger(data, self.ledger)
+
+        rendered = next(item for item in payload(self.ledger)["batches"] if item["id"] == batch["id"])
+        groups = rendered["rows"][0]["image_groups"]
+        self.assertEqual(["default", "SP-07-01"], [group["key"] for group in groups])
+        self.assertEqual(["SP-06-01", "SP-07-01"], [group["label"] for group in groups])
+
+        with patch("app.refurb_batch_workbench._fetch_reference_images", return_value={"ok": True}) as mocked:
+            fetch_reference_images(
+                batch["id"], row["id"], "SP-07-01", self.ledger, self.root / "files"
+            )
+        self.assertEqual([second_link], mocked.call_args.args[2])
+        self.assertEqual("SP-07-01", mocked.call_args.kwargs["image_group_key"])
 
     def test_add_product_to_new_batch_is_idempotent_and_preserves_source_title(self):
         import_sheets([self.sheet], self.ledger)

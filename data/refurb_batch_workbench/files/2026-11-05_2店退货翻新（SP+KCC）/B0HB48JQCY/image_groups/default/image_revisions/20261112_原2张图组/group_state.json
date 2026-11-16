@@ -1,0 +1,16 @@
+{
+  "label": "",
+  "reference_files": [
+    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/image_references/冰箱贴夹-01.jpg",
+    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/image_references/冰箱贴夹-02.jpg"
+  ],
+  "generated_files": [
+    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-1.jpg",
+    "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/generated_images/冰箱贴夹-2.jpg"
+  ],
+  "zip": "data/refurb_batch_workbench/files/2026-11-05_2店退货翻新（SP+KCC）/B0HB48JQCY/image_groups/default/冰箱贴夹_新图组.zip",
+  "status": "已生成",
+  "error": "",
+  "fetched_at": "2026-11-11T21:42:15+08:00",
+  "generated_at": "2026-11-11T22:18:33+08:00"
+}

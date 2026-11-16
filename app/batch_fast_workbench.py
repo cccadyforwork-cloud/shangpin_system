@@ -283,13 +283,17 @@ def build_output_archive(batch_id, ledger_path=LEDGER_PATH, store_id=None):
     if batch is None:
         raise ValueError("找不到批次。")
     files = []
+    seen_paths = set()
     for row in batch.get("rows", []):
         if store_id and row.get("store_id") != store_id:
             continue
         raw = str(row.get("output_file") or "").strip()
         path = _resolve_stored_path(raw) if raw else None
         if path and path.exists() and path.is_file() and path.suffix.lower() in {".xlsx", ".xlsm", ".xls"}:
-            files.append(path)
+            resolved = path.resolve()
+            if resolved not in seen_paths:
+                files.append(path)
+                seen_paths.add(resolved)
     if not files:
         raise ValueError("当前批次还没有可下载的输出文档。")
 

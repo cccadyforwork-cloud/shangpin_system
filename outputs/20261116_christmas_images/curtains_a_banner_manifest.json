@@ -1,0 +1,26 @@
+[
+  {
+    "sku": "CA-SD-24",
+    "index": 5,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-e8059e42-f507-440c-8c15-40b269b3378e.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-05.png",
+    "prompt": "Use case: precise-object-edit. Correct only the red banner rectangle in this exact square image: it is too short and wide. Make the complete banner a TRUE2:3 portrait rectangle, e.g.400pixels WIDE by600pixels HIGH, centered on the same wall above the same couple. Keep its TOP and BOTTOM positions unchanged; narrow its left and right edges symmetrically so WIDTH becomes exactly TWO THIRDS of its HEIGHT. Do not keep current5:6 ratio. Preserve all complete printed artwork, exact colors, two gingerbread figures, cocoa cup, foliage border, 'Merry Christmas' words. Keep all people, furniture, trees, gifts, camera and room unchanged. This is the purchased120cm high by80cm wide version of the same cloth. Keep reasonable natural scene, do not add dimension text or claims. Square output.",
+    "qa": "Viewed output; whole banner artwork retained and room composition kept. Banner width:height approx0.64–0.65, near2/3; image05 corrected again after first generation too wide. No overlays or new claims."
+  },
+  {
+    "sku": "CA-SD-24",
+    "index": 7,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-854a582b-d77a-4ec6-8534-3f21e1d17b38.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-07.png",
+    "prompt": "Use case: precise-object-edit. Image1 is the edit target: keep its room, camera, furniture, props, lighting exactly the same. Image2 is ONLY a supporting reference for the banner's CORRECT finished geometry, not a background reference. Correct the red printed banner in Image1 to real 120cm HEIGHT by80cm WIDTH, width-to-height ratio exactly2:3, visibly broader and less skinny than original narrow1:2. Shorten the displayed banner height slightly and widen it as needed so it fits on the wall in same natural scene. Preserve ONE complete rectangular banner, its exact original printed artwork and colors, top greenery and red bow, two gingerbread figures, cocoa cup, candy cane, lower holly, pinecones and snowflake border. Preserve 'Merry Christmas' verbatim. All artwork must fit inside product without cropping and remain flat printed polyester cloth, not actual3D cookies or cup. No new decorations/claims/dimensions/logos, no new objects or people. Square ecommerce auxiliary photo. The only change is banner geometry to2:3 and reasonable hanging scale; keep full original scene composition.",
+    "qa": "Viewed output; whole banner artwork retained and room composition kept. Banner width:height approx0.64–0.65, near2/3; image05 corrected again after first generation too wide. No overlays or new claims."
+  },
+  {
+    "sku": "CA-SD-24",
+    "index": 8,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-bbd0bc50-6f1d-4330-84a7-cea47ddd4193.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-08.png",
+    "prompt": "Use case: precise-object-edit. Image1 is the edit target: keep its room, camera, furniture, props, lighting exactly the same. Image2 is ONLY a supporting reference for the banner's CORRECT finished geometry, not a background reference. Correct the red printed banner in Image1 to real 120cm HEIGHT by80cm WIDTH, width-to-height ratio exactly2:3, visibly broader and less skinny than original narrow1:2. Shorten the displayed banner height slightly and widen it as needed so it fits on the wall in same natural scene. Preserve ONE complete rectangular banner, its exact original printed artwork and colors, top greenery and red bow, two gingerbread figures, cocoa cup, candy cane, lower holly, pinecones and snowflake border. Preserve 'Merry Christmas' verbatim. All artwork must fit inside product without cropping and remain flat printed polyester cloth, not actual3D cookies or cup. No new decorations/claims/dimensions/logos, no new objects or people. Square ecommerce auxiliary photo. The only change is banner geometry to2:3 and reasonable hanging scale; keep full original scene composition.",
+    "qa": "Viewed output; whole banner artwork retained and room composition kept. Banner width:height approx0.64–0.65, near2/3; image05 corrected again after first generation too wide. No overlays or new claims."
+  }
+]

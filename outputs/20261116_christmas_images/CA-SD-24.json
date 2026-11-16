@@ -1,0 +1,28 @@
+{
+  "id": "CC-XMAS-049",
+  "sku": "CA-SD-24",
+  "asin": "B0HDYK2X61",
+  "name": "姜饼人热可可圣诞门挂旗",
+  "url": "https://www.amazon.com/dp/B0HDYK2X61?ie=UTF8&ASIN=B0HDYK2X61&s=bazaar",
+  "urls": [
+    "https://m.media-amazon.com/images/I/81CiN-xM+iL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/81aQLNKow6L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/61dl7mdgWbL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/81U1ER1Z0+L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71Ssb4S9U3L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/81DRmX10RtL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/81tvNM4j1YL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/715UUcSbGXL._AC_SL1200_.jpg"
+  ],
+  "files": [
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-01.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-02.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-03.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-04.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-05.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-06.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-07.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-08.jpg"
+  ],
+  "preview": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_images/CA-SD-24-references.jpg"
+}

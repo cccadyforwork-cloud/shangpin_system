@@ -7,7 +7,7 @@ from openpyxl import load_workbook
 
 from .paths import DRAFT_DIRS, TEMPLATE_DIRS, safe_name
 from .listing_action import action_for_sku, is_error_correction_version, previous_version_template, template_skus
-from .sku_rules import generated_child_sku, generated_parent_sku
+from .sku_rules import generated_child_sku, generated_parent_sku, require_sku_without_han
 from .success_rule_defaults import load_safe_defaults
 from .template_sheet import find_template_sheet, template_sheet_names_text
 from .template_validator import PRODUCT_TYPE_CONDITIONAL_FIELDS
@@ -345,6 +345,9 @@ def prepare_variation_rows(rows, project_dir):
     prepared = [dict(row) for row in rows]
     if not prepared:
         return prepared
+    for row in prepared:
+        require_sku_without_han(row.get("sku"), "SKU")
+        require_sku_without_han(row.get("parent_sku"), "Parent SKU")
 
     theme = next((_text(row.get("variation_theme")) for row in prepared if _text(row.get("variation_theme"))), "")
     theme = theme or _infer_variation_theme(prepared)

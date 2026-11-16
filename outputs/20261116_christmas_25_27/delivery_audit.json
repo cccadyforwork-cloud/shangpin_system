@@ -1,0 +1,15 @@
+{
+  "batch_rows": 33,
+  "new_sku": "CA-SD-27",
+  "standalone_skus": [
+    "CA-SD-25",
+    "CA-SD-26",
+    "CA-SD-27"
+  ],
+  "upload": "/Users/cc/Desktop/二店圣诞铺货_只上传这三份/二店_圣诞长方形桌布25-27_上传.xlsm",
+  "master": "/Users/cc/Desktop/圣诞总表.xlsx",
+  "app_output": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/outputs/grouped/二店_圣诞长方形桌布25-27单链接V1.xlsm",
+  "archive": "/Users/cc/Documents/上品表格归档/2026-11-16_桌布25至27独立上传_181017",
+  "old_round_current_restored_to_V5": true,
+  "combined_V6_retained_in_archived_history": true
+}

@@ -1,5 +1,6 @@
 import base64
 import html
+import http.client
 import io
 import json
 import os
@@ -509,6 +510,7 @@ def export_generated_images_to_desktop(
     group_label="",
     product_name_override="",
     desktop_dir=None,
+    export_folder_name="退货翻新新图组",
 ):
     data = load_ledger(ledger_path)
     _batch, row = _find_row(data, batch_id, row_id)
@@ -521,7 +523,7 @@ def export_generated_images_to_desktop(
     product_name = product_name_override or row.get("product_name") or row.get("asin") or row_id
     display_name = f"{product_name}-{group_label}" if group_label else product_name
     desktop_root = Path(desktop_dir) if desktop_dir else Path.home() / "Desktop"
-    export_root = desktop_root / "退货翻新新图组"
+    export_root = desktop_root / export_folder_name
     export_root.mkdir(parents=True, exist_ok=True)
     folder_name = safe_name(display_name)
 
@@ -656,14 +658,32 @@ def _generation_prompt(product_name, is_main):
         f"参考图来自 {product_name} 的亚马逊商品页截图。只重绘截图中的原始商品图片，忽略并移除浏览器界面、"
         "亚马逊页面元素、按钮、缩略图、边框和光标。严格保持商品外形、结构、比例、颜色、纹理、数量、"
         "配件、摆放关系和原图表达，不增加或删除任何零件，不添加品牌、徽标或未经支持的卖点。"
+        "画面如有人物，统一使用欧美成年模特，保持人物动作及其与商品的合理接触关系。"
+        "使用部位必须符合商品真实用途，例如头皮按摩梳只能接触头皮发根，不能画成脸部按摩。"
+        "握持须符合人体动作：手腕与前臂自然衔接，拇指与其余手指形成可实际握住底座的动作，"
+        "不得出现反手扭腕、关节过度弯折、额外手指或抓握刷齿等错误。"
     )
+    if "圣诞" in str(product_name) or re.search(r"\bchristmas\b", str(product_name), re.I):
+        shared += (
+            "这是圣诞商品图组。主图和带使用场景的辅图都必须使用明确的圣诞场景，"
+            "背景中须有可辨认的圣诞树、挂球、灯串、花环、圣诞袜或礼物等合理布景，"
+            "不能只靠商品自身的圣诞印花、普通绿植或窗外雪景表达节日。"
+            "布景保持适量，不得遮挡商品或改变商品图案、颜色、数量和已确认尺寸。"
+            "尺寸图及面料、结构等无场景细节图保持原有信息展示，不为节日布景添加无关背景。"
+        )
     if is_main:
         return shared + (
-            "这是场景化主图：必须沿用参考图原有的真实使用场景、拍摄角度、商品状态和主体位置，"
-            "只允许对环境陈设、背景虚化、光线、色调和画面细节做轻微变化，以形成一张新的相似场景图。"
-            "商品本身必须与参考图完全一致，尤其不得改变商品的外形、结构、开口、手柄、材质、比例、"
-            "颜色、使用方式以及商品与手、食物、容器之间的关系。不要改成白底，不要把商品单独抠出，"
-            "不要增加文字、尺寸线、徽标、卖点标签或无关物品。输出干净的正方形电商场景主图。"
+            "这是场景化主图：以参考图中的真实商品为准，重新设计一个明显不同、但符合商品用途的使用场景。"
+            "更换拍摄环境、台面或背景及场景道具，并调整取景或拍摄角度；不能只改变光线、色调、虚化或细小陈设，"
+            "也不能复刻原图的背景布局。商品仍是画面主体，保持参考图中的商品状态和使用方式。"
+            "商品本身必须与参考图完全一致，尤其不得改变外形、结构、分隔数量、开口、手柄、材质、比例、"
+            "颜色、配件及数量；关键零件的朝向、连接位置及商品与手的尺寸比例须准确，不能为构图重构商品。"
+            "若有手、食物或容器参与使用，保持合理的接触和使用关系。"
+            "主图不得出现完整清晰、可辨认的人脸；如需人物参与，优先展示手部或自然裁切的侧脸，"
+            "眼部须在画面外或柔化，不以头部背面特写代替正常使用场景，"
+            "不能为了避开人脸而遮挡商品或改变商品的使用方式。"
+            "不要改成白底，不要把商品单独抠出，不要增加文字、尺寸线、徽标、卖点标签或无关物品。"
+            "输出干净的正方形电商场景主图。"
         )
     return shared + (
         "这是辅图：高保真复刻原图的构图、场景、信息层级和视觉关系；如果截图内原图包含文字，保持其含义和位置，"
@@ -719,11 +739,19 @@ def _call_api(reference_path, prompt, api_key):
     image_url = str(result["results"][0].get("url") or "").strip()
     if not image_url.startswith(("https://", "http://")):
         raise RuntimeError("生图接口没有返回可下载的图片地址。")
-    with urllib.request.urlopen(image_url, timeout=180) as response:
-        content = response.read()
-    if not content:
-        raise RuntimeError("生成图片下载结果为空。")
-    return content
+    # The result URL is stable after generation. Retry its download instead of
+    # submitting another paid generation when the connection drops mid-image.
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(image_url, timeout=180) as response:
+                content = response.read()
+            if not content:
+                raise RuntimeError("生成图片下载结果为空。")
+            return content
+        except (OSError, http.client.IncompleteRead, RuntimeError):
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
 
 
 def _poll_result(base_url, task_id, api_key, timeout_seconds=900):
@@ -735,8 +763,12 @@ def _poll_result(base_url, task_id, api_key, timeout_seconds=900):
             headers={"Authorization": f"Bearer {api_key}"},
             method="GET",
         )
-        with urllib.request.urlopen(request, timeout=60) as response:
-            result = json.loads(response.read().decode("utf-8"))
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                result = json.loads(response.read().decode("utf-8"))
+        except (OSError, http.client.IncompleteRead, json.JSONDecodeError):
+            time.sleep(2)
+            continue
         if result.get("status") != "running":
             return result
         time.sleep(4)

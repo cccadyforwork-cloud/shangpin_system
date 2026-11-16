@@ -30,8 +30,11 @@ from .batch_fast_workbench import (
 from .kaixuan_batch_workbench import (
     attach_file as attach_kaixuan_batch_file,
     build_output_archive as build_kaixuan_batch_output_archive,
+    export_generated_images_to_desktop as export_kaixuan_images_to_desktop,
+    fetch_reference_images as fetch_kaixuan_reference_images,
     payload as kaixuan_batch_payload,
     referenced_file as kaixuan_batch_referenced_file,
+    start_image_generation as start_kaixuan_image_generation,
     update_row as update_kaixuan_batch_row,
 )
 from .refurb_batch_workbench import (
@@ -236,9 +239,11 @@ def _handler():
                 else:
                     self._send_file(path)
             elif parsed.path == "/refurb-batch/download":
-                batch_id = parse_qs(parsed.query).get("batch_id", [""])[0]
+                query = parse_qs(parsed.query)
+                batch_id = query.get("batch_id", [""])[0]
+                store_id = query.get("store_id", [""])[0]
                 try:
-                    filename, data, _count = build_refurb_batch_output_archive(batch_id)
+                    filename, data, _count = build_refurb_batch_output_archive(batch_id, store_id=store_id or None)
                 except ValueError as exc:
                     self._send_json({"ok": False, "error": str(exc)}, status=404)
                     return
@@ -372,6 +377,25 @@ def _handler():
                             raise ValueError("文件不存在或不在当前清单中。")
                         subprocess.run(["open", str(path)], check=False)
                         result = {"ok": True, "path": str(path)}
+                    elif parsed.path == "/api/distribution/generate-images":
+                        result = start_kaixuan_image_generation(
+                            payload.get("batch_id", ""),
+                            payload.get("row_id", ""),
+                            payload.get("image_group_key", "default"),
+                        )
+                    elif parsed.path == "/api/distribution/fetch-reference-images":
+                        result = fetch_kaixuan_reference_images(
+                            payload.get("batch_id", ""),
+                            payload.get("row_id", ""),
+                            payload.get("image_group_key", "default"),
+                        )
+                    elif parsed.path == "/api/distribution/export-images-to-desktop":
+                        result = export_kaixuan_images_to_desktop(
+                            payload.get("batch_id", ""),
+                            payload.get("row_id", ""),
+                            payload.get("image_group_key", "default"),
+                        )
+                        subprocess.run(["open", result["path"]], check=False)
                     elif parsed.path == "/api/refurb-batch/generate-images":
                         result = start_refurb_image_generation(
                             payload.get("batch_id", ""),

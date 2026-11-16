@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "CC-XMAS-004",
+    "sku": "CA-SD-01",
+    "name": "一品红金球冬青圣诞桌旗",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/CA-SD-01_一品红金球冬青圣诞桌旗_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-01_一品红金球冬青圣诞桌旗",
+    "dimensions": "180×35cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/christmas_scene_v2/CA-SD-01-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/christmas_scene_v2/CA-SD-01-04.png"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/christmas_scene_v2/CA-SD-01-06.png"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/generated_images/CA-SD-01-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-017",
+    "sku": "CA-SD-02",
+    "name": "红帽小矮人红果雪花圣诞桌旗",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/CA-SD-02_红帽小矮人红果雪花圣诞桌旗_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-02_红帽小矮人红果雪花圣诞桌旗",
+    "dimensions": "180×35cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/christmas_scene_v2/CA-SD-02-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/christmas_scene_v2/CA-SD-02-05.png"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/christmas_scene_v2/CA-SD-02-07.png"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/generated_images/CA-SD-02-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-029",
+    "sku": "CA-SD-03",
+    "name": "鹿角小矮人绿植圣诞桌旗",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/CA-SD-03_鹿角小矮人绿植圣诞桌旗_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-03_待核对_鹿角小矮人绿植圣诞桌旗",
+    "dimensions": "180×35cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/christmas_scene_v2/CA-SD-03-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/christmas_scene_v2/CA-SD-03-05.png"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/christmas_scene_v2/CA-SD-03-06.png"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/generated_images/CA-SD-03-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-032",
+    "sku": "CA-SD-04",
+    "name": "蓝色雪人雪橇雪花圣诞桌旗",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/CA-SD-04_蓝色雪人雪橇雪花圣诞桌旗_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-04_蓝色雪人雪橇雪花圣诞桌旗",
+    "dimensions": "180×35cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/christmas_scene_v2/CA-SD-04-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/christmas_scene_v2/CA-SD-04-04.png"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/christmas_scene_v2/CA-SD-04-06.png"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/generated_images/CA-SD-04-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-050",
+    "sku": "CA-SD-05",
+    "name": "复古一品红铃铛圣诞桌旗",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/CA-SD-05_复古一品红铃铛圣诞桌旗_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-05_复古一品红铃铛圣诞桌旗",
+    "dimensions": "183×33cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/christmas_scene_v2/CA-SD-05-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/christmas_scene_v2/CA-SD-05-07.png"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/generated_images/CA-SD-05-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-006",
+    "sku": "CA-SD-12",
+    "name": "姜饼人圣诞短窗幔",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/CA-SD-12_姜饼人圣诞短窗幔_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-12_姜饼人圣诞短窗幔",
+    "dimensions": "137×45cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/christmas_scene_v2/CA-SD-12-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-08.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/generated_images/CA-SD-12-09.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": [
+      7
+    ]
+  },
+  {
+    "id": "CC-XMAS-012",
+    "sku": "CA-SD-13",
+    "name": "圣诞树一品红短窗幔",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/CA-SD-13_圣诞树一品红短窗幔_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-13_圣诞树一品红短窗幔",
+    "dimensions": "140×45cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/christmas_scene_v2/CA-SD-13-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-07.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-08.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/generated_images/CA-SD-13-09.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": [
+      6
+    ]
+  },
+  {
+    "id": "CC-XMAS-015",
+    "sku": "CA-SD-14",
+    "name": "蓝色雪人冬景圣诞短窗幔",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/CA-SD-14_蓝色雪人冬景圣诞短窗幔_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-14_蓝色雪人冬景圣诞短窗幔",
+    "dimensions": "140×45cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/christmas_scene_v2/CA-SD-14-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/generated_images/CA-SD-14-09.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "CC-XMAS-023",
+    "sku": "CA-SD-15",
+    "name": "驯鹿松树圣诞短窗幔",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/CA-SD-15_驯鹿松树圣诞短窗幔_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-15_驯鹿松树圣诞短窗幔",
+    "dimensions": "约140×45cm（55×18in）",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/christmas_scene_v2/CA-SD-15-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/generated_images/CA-SD-15-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-024",
+    "sku": "CA-SD-16",
+    "name": "圣诞老人雪人圣诞树短窗幔",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-08.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/CA-SD-16_圣诞老人雪人圣诞树短窗幔_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-16_圣诞老人雪人圣诞树短窗幔",
+    "dimensions": "140×45cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/christmas_scene_v2/CA-SD-16-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/generated_images/CA-SD-16-08.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "CC-XMAS-043",
+    "sku": "CA-SD-17",
+    "name": "圣诞老人雪人驯鹿短窗幔",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/CA-SD-17_圣诞老人雪人驯鹿短窗幔_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-17_圣诞老人雪人驯鹿短窗幔",
+    "dimensions": "140×45cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/christmas_scene_v2/CA-SD-17-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/generated_images/CA-SD-17-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-098",
+    "sku": "CA-SD-23",
+    "name": "红色圣诞老人圣诞树抱枕套4件装",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-08.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-09.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/CA-SD-23_红色圣诞老人圣诞树抱枕套4件装_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-23_红色圣诞老人圣诞树抱枕套4件装",
+    "dimensions": "45×45cm／4件装",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/christmas_scene_v2/CA-SD-23-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/christmas_scene_v2/CA-SD-23-04.png"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "原辅图提取"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "圣诞场景辅图",
+        "previous_operation": "原辅图提取",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/christmas_scene_v2/CA-SD-23-08.png"
+      },
+      {
+        "source_index": 9,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/generated_images/CA-SD-23-09.jpg",
+        "desktop_name": "09_辅图.jpg",
+        "operation": "原辅图提取"
+      }
+    ],
+    "excluded_reference_indices": []
+  },
+  {
+    "id": "CC-XMAS-049",
+    "sku": "CA-SD-24",
+    "name": "姜饼人热可可圣诞门挂旗",
+    "files": [
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-01.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-02.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-03.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-04.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-05.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-06.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-07.jpg",
+      "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-08.jpg"
+    ],
+    "zip": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/CA-SD-24_姜饼人热可可圣诞门挂旗_新图组.zip",
+    "desktop_folder": "/Users/cc/Desktop/二店圣诞商品图_13款/CA-SD-24_姜饼人热可可圣诞门挂旗",
+    "dimensions": "120×80cm",
+    "entries": [
+      {
+        "source_index": 1,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-01.jpg",
+        "desktop_name": "01_主图.jpg",
+        "operation": "圣诞场景主图",
+        "previous_operation": "新场景主图",
+        "scene_revision": 2,
+        "scene_source": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/christmas_scene_v2/CA-SD-24-01.png"
+      },
+      {
+        "source_index": 2,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-02.jpg",
+        "desktop_name": "02_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 3,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-03.jpg",
+        "desktop_name": "03_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 4,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-04.jpg",
+        "desktop_name": "04_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 5,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-05.jpg",
+        "desktop_name": "05_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 6,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-06.jpg",
+        "desktop_name": "06_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 7,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-07.jpg",
+        "desktop_name": "07_辅图.jpg",
+        "operation": "实采尺寸修正"
+      },
+      {
+        "source_index": 8,
+        "file": "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/generated_images/CA-SD-24-08.jpg",
+        "desktop_name": "08_辅图.jpg",
+        "operation": "实采尺寸修正"
+      }
+    ],
+    "excluded_reference_indices": []
+  }
+]

@@ -2,11 +2,17 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
+from app.batch_fast_workbench import load_ledger, save_ledger
 from app.kaixuan_batch_workbench import (
     BATCH_ID,
+    export_generated_images_to_desktop,
+    fetch_reference_images,
     import_archive,
     payload,
+    referenced_file,
+    start_image_generation,
 )
 
 
@@ -69,6 +75,62 @@ class DistributionWorkbenchTests(unittest.TestCase):
         self.assertEqual("金色皇冠", tutu["rows"][0]["product_name"])
         self.assertEqual(3, tutu["rows"][0]["output_versions"][-1]["version"])
         self.assertEqual("V3", tutu["rows"][0]["output_versions"][0]["label"])
+
+    def test_image_flow_uses_only_current_amazon_link_and_keeps_images_on_reimport(self):
+        import_archive(self.archive, self.ledger, self.files)
+        data = load_ledger(self.ledger)
+        rows = next(batch["rows"] for batch in data["batches"] if batch["id"] == BATCH_ID)
+        amazon, supplier_only, replacement = rows[:3]
+        amazon["link"] = "https://www.amazon.com/dp/B0ABCDEFGH"
+        supplier_only["link"] = "https://detail.1688.com/offer/123.html"
+        replacement["link"] = "https://www.amazon.com/dp/B0REPLACED"
+        replacement["replaced_reference"] = {"link": "https://www.amazon.com/dp/B0OLDITEM00"}
+        reference = self.root / "reference.jpg"
+        reference.write_bytes(b"reference")
+        amazon["image_groups"] = {"default": {"reference_files": [str(reference)], "status": "待生成"}}
+        save_ledger(data, self.ledger)
+
+        rendered = payload(self.ledger)
+        by_id = {row["id"]: row for batch in rendered["batches"] for row in batch["rows"]}
+        self.assertTrue(by_id[amazon["id"]]["image_source_available"])
+        self.assertEqual(1, by_id[amazon["id"]]["image_group"]["reference_count"])
+        self.assertFalse(by_id[supplier_only["id"]]["image_source_available"])
+        self.assertFalse(by_id[replacement["id"]]["image_source_available"])
+        self.assertEqual(reference.resolve(), referenced_file(reference, self.ledger, self.files))
+
+        with patch("app.kaixuan_batch_workbench._fetch_reference_images", return_value={"count": 1}) as fetched:
+            self.assertEqual({"count": 1}, fetch_reference_images(BATCH_ID, amazon["id"], ledger_path=self.ledger, files_dir=self.files))
+            self.assertEqual([amazon["link"]], fetched.call_args.args[2])
+        with patch("app.kaixuan_batch_workbench._start_image_generation", return_value={"status": "生成中"}) as started:
+            self.assertEqual("生成中", start_image_generation(BATCH_ID, amazon["id"], ledger_path=self.ledger, files_dir=self.files)["status"])
+            self.assertEqual(self.ledger, started.call_args.args[2])
+        for row in (supplier_only, replacement):
+            with self.assertRaisesRegex(ValueError, "亚马逊原链接"):
+                fetch_reference_images(BATCH_ID, row["id"], ledger_path=self.ledger, files_dir=self.files)
+            with self.assertRaisesRegex(ValueError, "亚马逊原链接"):
+                start_image_generation(BATCH_ID, row["id"], ledger_path=self.ledger, files_dir=self.files)
+
+        import_archive(self.archive, self.ledger, self.files)
+        reimported = load_ledger(self.ledger)
+        stored = next(row for batch in reimported["batches"] for row in batch["rows"] if row["id"] == amazon["id"])
+        self.assertEqual(amazon["link"], stored["link"])
+        self.assertEqual(amazon["image_groups"], stored["image_groups"])
+
+    def test_export_generated_images_uses_distribution_desktop_folder(self):
+        import_archive(self.archive, self.ledger, self.files)
+        data = load_ledger(self.ledger)
+        row = next(batch["rows"][0] for batch in data["batches"] if batch["id"] == BATCH_ID)
+        row["link"] = "https://www.amazon.com/dp/B0ABCDEFGH"
+        generated = self.root / "new.jpg"
+        generated.write_bytes(b"new image")
+        row["image_groups"] = {"default": {"generated_files": [str(generated)], "status": "已生成"}}
+        save_ledger(data, self.ledger)
+
+        result = export_generated_images_to_desktop(BATCH_ID, row["id"], ledger_path=self.ledger, desktop_dir=self.root)
+        target = Path(result["path"])
+        self.assertEqual("铺货新图组", target.parents[2].name)
+        self.assertEqual(BATCH_ID, target.parents[1].name)
+        self.assertEqual(b"new image", (target / "new.jpg").read_bytes())
 
 
 if __name__ == "__main__":

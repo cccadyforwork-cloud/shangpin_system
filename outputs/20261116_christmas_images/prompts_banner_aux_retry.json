@@ -1,0 +1,10 @@
+[
+  {
+    "sku": "CA-SD-24-02",
+    "prompt": "Precise-object-edit geometric correction. Input is the edit target. The current hanging red banner is slightly too tall for its width. Change only its rectangle and print mapping to make it EXACTLY 2:3 width:height: reduce current banner HEIGHT by approximately6percent, maintaining its WIDTH. On a1254×1254square canvas its rectangle should be605px wide by907px high, topY175 bottomY1082, leftX328 rightX933. Door, surrounding garland, lanterns and sled unchanged; reveal beige door margin above/below to match new shorter banner. Preserve ALL motifs and wording, no clipping. The actual textile is80cmwide120cmhigh. Result must visibly be a2:3 rectangle and not the old1:2 shape. Do not change colors, typography, gingerbread artwork, cocoa details or scene. Do not add text or numbers. Output exactly square canvas. This is a small proportion correction only."
+  },
+  {
+    "sku": "CA-SD-24-04",
+    "prompt": "Precise-object-edit geometric correction. Input is the edit target. Change only full banner in the LEFT collage panel: it is still a little too tall. Reduce banner height by6percent without changing width, so the full banner rectangle is exactly600px wide by900px high (ratio2:3), approximately fromX27to627,Y175to1075 on1254square. Leave the three detail panels on right, pale wood layout, corner foliage and artwork unchanged. Preserve all complete banner motifs, no clipping. Slightly more wooden margin above and below the left banner. The actual textile is80cmwide120cmhigh. Result must visibly be a2:3 rectangle and not the old1:2 shape. Do not change colors, typography, gingerbread artwork, cocoa details or scene. Do not add text or numbers. Output exactly square canvas. This is a small proportion correction only."
+  }
+]

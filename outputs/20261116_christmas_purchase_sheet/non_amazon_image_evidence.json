@@ -1,0 +1,122 @@
+[
+  {
+    "sku": "CA-SDZQ-Ball",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Ball.jpg",
+    "source_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html",
+    "source_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01NWRC7g29UZnEnkDMk_!!2649668071-0-cib.jpg",
+    "variant": "桌旗款式6",
+    "status": "exact_variant_photo"
+  },
+  {
+    "sku": "CA-SDCD-Ball",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+    "source_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html",
+    "source_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01x89M9E29UZnAMaUND_!!2649668071-0-cib.jpg",
+    "variant": "餐垫款式10",
+    "status": "exact_variant_photo"
+  },
+  {
+    "sku": "CA-SDZQ-Snowman",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+    "source_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html",
+    "source_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01C6LqAW29UZnErjggO_!!2649668071-0-cib.jpg",
+    "variant": "桌旗款式15",
+    "status": "exact_variant_photo"
+  },
+  {
+    "sku": "CA-SDCD-Snowman",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Snowman.jpg",
+    "source_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html",
+    "source_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01twiCuf29UZnEwD2jN_!!2649668071-0-cib.jpg",
+    "variant": "餐垫款式3",
+    "status": "exact_variant_photo"
+  },
+  {
+    "sku": "CA-SDZQ-Santa",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+    "source_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html",
+    "source_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN0174twly29UZnF3Db7l_!!2649668071-0-cib.jpg",
+    "variant": "桌旗款式10",
+    "status": "exact_variant_photo"
+  },
+  {
+    "sku": "CA-SDCD-Santa",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Santa.jpg",
+    "source_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html",
+    "source_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01DnWYWP29UZnAMYwjz_!!2649668071-0-cib.jpg",
+    "variant": "餐垫款式1",
+    "status": "exact_variant_photo"
+  },
+  {
+    "sku": "CA-SD-09",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-09.jpg",
+    "source_screenshot": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/evidence/1688-1062897831394-9021-9020-9072-cart.jpg",
+    "variant": "9021",
+    "status": "screenshot_thumbnail",
+    "note": "用户采购车截图中的实选款缩略图，低清仅供采购识别"
+  },
+  {
+    "sku": "CA-SD-10",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-10.jpg",
+    "source_screenshot": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/evidence/1688-1062897831394-9021-9020-9072-cart.jpg",
+    "variant": "9020",
+    "status": "screenshot_thumbnail",
+    "note": "用户采购车截图中的实选款缩略图，低清仅供采购识别"
+  },
+  {
+    "sku": "CA-SD-11",
+    "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg",
+    "source_screenshot": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/evidence/1688-1062897831394-9021-9020-9072-cart.jpg",
+    "variant": "9072",
+    "status": "screenshot_thumbnail",
+    "note": "用户采购车截图中的实选款缩略图，低清仅供采购识别"
+  },
+  {
+    "sku": "CA-SD-06",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  },
+  {
+    "sku": "CA-SD-07",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  },
+  {
+    "sku": "CA-SD-08",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  },
+  {
+    "sku": "CA-SD-18",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  },
+  {
+    "sku": "CA-SD-19",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  },
+  {
+    "sku": "CA-SD-20",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  },
+  {
+    "sku": "CA-SD-21",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  },
+  {
+    "sku": "CA-SD-22",
+    "path": "",
+    "status": "unknown",
+    "reason": "未找到与实采款式对应的本地图片或已保存HTML；现有订单导出无嵌入图片"
+  }
+]

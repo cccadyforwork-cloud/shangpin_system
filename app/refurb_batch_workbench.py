@@ -1,6 +1,7 @@
 import io
 import re
 import zipfile
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -18,6 +19,7 @@ from .batch_fast_workbench import (
     update_row as _update_row,
 )
 from .paths import DATA_DIR, safe_name
+from .template_sheet import find_template_sheet
 from .refurb_image_workflow import (
     attach_reference_screenshot as _attach_reference_screenshot,
     enrich_payload as _enrich_image_payload,
@@ -271,6 +273,14 @@ def payload(ledger_path=LEDGER_PATH):
     for batch in rendered.get("batches", []):
         if batch.get("id") == BATCH_ID:
             batch["rows"] = _merge_confirmed_rows(batch.get("rows", []))
+        else:
+            for row in batch.get("rows", []):
+                specs = _source_item_image_specs(row)
+                if specs:
+                    row["image_group_specs"] = specs
+        if batch.get("detail_column") == "child_skus":
+            for row in batch.get("rows", []):
+                row["child_skus"] = _output_child_skus(row["files"]["output_file"])
     rows = [row for batch in rendered.get("batches", []) for row in batch.get("rows", [])]
     rendered["totals"] = {
         "rows": len(rows),
@@ -282,6 +292,42 @@ def payload(ledger_path=LEDGER_PATH):
         "outputs": sum(int(row["files"]["output_file"]["exists"]) for row in rows),
     }
     return _enrich_image_payload(rendered, ledger_path)
+
+
+def _output_child_skus(file_info):
+    if not file_info.get("exists"):
+        return []
+    path = Path(file_info["path"])
+    if path.suffix.lower() not in {".xlsx", ".xlsm"}:
+        return []
+    try:
+        stat = path.stat()
+        return list(_read_output_child_skus(str(path), stat.st_mtime_ns, stat.st_size))
+    except (OSError, ValueError, zipfile.BadZipFile):
+        return []
+
+
+@lru_cache(maxsize=128)
+def _read_output_child_skus(path, modified_ns, size_bytes):
+    """Cache by file revision so refreshes follow the current output workbook."""
+    workbook = load_workbook(path, read_only=True, data_only=True)
+    try:
+        sheet = find_template_sheet(workbook)
+        if sheet is None:
+            return ()
+        headers = next(sheet.iter_rows(min_row=5, max_row=5, values_only=True), ())
+        sku_col = next((i for i, value in enumerate(headers) if value == "contribution_sku#1.value"), None)
+        role_col = next((i for i, value in enumerate(headers) if str(value or "").startswith("parentage_level")), None)
+        if sku_col is None or role_col is None:
+            return ()
+        skus = []
+        for values in sheet.iter_rows(min_row=7, max_col=max(sku_col, role_col) + 1, values_only=True):
+            sku = str(values[sku_col] or "").strip()
+            if sku and str(values[role_col] or "").strip().casefold() == "child" and sku not in skus:
+                skus.append(sku)
+        return tuple(skus)
+    finally:
+        workbook.close()
 
 
 def update_row(batch_id, row_id, fields, ledger_path=LEDGER_PATH):
@@ -363,16 +409,24 @@ def fetch_reference_images(
     requested = next((item for item in rows if item.get("id") == row_id), None)
     if requested is None:
         raise ValueError("找不到产品行。")
-    merge_group = MERGE_GROUP_BY_ROW.get(requested.get("row_number"))
-    if merge_group is None:
-        source_urls = [requested.get("link", "")]
-    else:
-        members = [item for item in rows if item.get("row_number") in merge_group["rows"]]
-        if merge_group.get("merge_type", "variation") == "bundle":
-            source_urls = [item.get("link", "") for item in members]
+    if batch_id != BATCH_ID:
+        specs = _source_item_image_specs(requested)
+        if specs:
+            selected = next((item for item in specs if item["key"] == image_group_key), None)
+            source_urls = [selected["source_url"]] if selected else []
         else:
-            member = next((item for item in members if item.get("id") == key), None)
-            source_urls = [member.get("link", "") if member else ""]
+            source_urls = [requested.get("link", "")]
+    else:
+        merge_group = MERGE_GROUP_BY_ROW.get(requested.get("row_number"))
+        if merge_group is None:
+            source_urls = [requested.get("link", "")]
+        else:
+            members = [item for item in rows if item.get("row_number") in merge_group["rows"]]
+            if merge_group.get("merge_type", "variation") == "bundle":
+                source_urls = [item.get("link", "") for item in members]
+            else:
+                member = next((item for item in members if item.get("id") == key), None)
+                source_urls = [member.get("link", "") if member else ""]
     return _fetch_reference_images(
         batch_id,
         primary_id,
@@ -652,6 +706,25 @@ def _merge_confirmed_rows(rows):
     return merged
 
 
+def _source_item_image_specs(row):
+    items = [item for item in row.get("source_items", []) if str(item.get("link") or "").strip()]
+    if len({item["link"].strip() for item in items}) < 2:
+        return []
+    names = [str(item.get("product_name") or "").strip() for item in items]
+    unique_names = len(set(names)) == len(names)
+    specs = []
+    for index, item in enumerate(items):
+        sku = str(item.get("sku") or "").strip()
+        specs.append({
+            "key": "default" if index == 0 else safe_name(sku or f"source-{index + 1}"),
+            "label": names[index] if unique_names and names[index] else sku or f"款式{index + 1}",
+            "source_url": item["link"].strip(),
+            "source_row_id": row.get("id", ""),
+            "use_legacy": index == 0,
+        })
+    return specs
+
+
 def _resolve_image_group(batch_id, row_id, image_group_key, ledger_path):
     data = load_ledger(ledger_path)
     batch = next((item for item in data.get("batches", []) if item.get("id") == batch_id), None)
@@ -664,6 +737,12 @@ def _resolve_image_group(batch_id, row_id, image_group_key, ledger_path):
     merge_group = MERGE_GROUP_BY_ROW.get(requested.get("row_number")) if batch_id == BATCH_ID else None
     if merge_group is None:
         key = str(image_group_key or "default")
+        specs = _source_item_image_specs(requested) if batch_id != BATCH_ID else []
+        if specs:
+            selected = next((item for item in specs if item["key"] == key), None)
+            if selected is None:
+                raise ValueError("找不到对应的子体图组。")
+            return row_id, key, selected["label"], requested.get("product_name") or row_id
         if key != "default":
             raise ValueError("这个商品只有一套图组。")
         product_name = requested.get("product_name") or requested.get("asin") or row_id

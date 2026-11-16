@@ -1,0 +1,27 @@
+{
+  "batch_id": "distribution-cccady-christmas-2026-11-13",
+  "before_rows": 30,
+  "after_rows": 32,
+  "new_skus": [
+    "CA-SD-25",
+    "CA-SD-26"
+  ],
+  "updated_existing_skus": [
+    "CA-SD-09",
+    "CA-SD-10",
+    "CA-SD-11"
+  ],
+  "unchanged_existing_rows": 27,
+  "output": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/outputs/grouped/二店_圣诞桌布09-11及25-26单链接V6.xlsm",
+  "backup": "/Users/cc/Documents/上品表格归档/2026-11-16_新增桌布25-26_163247",
+  "original_sha256": "065ce743f135793b82037c9af83d5c0ab45a273ad80de3376a55f04804328ec5",
+  "new_sha256": "64f45c313a443fb2f89a80f69306af20efc9717461a5d11a0d63acc709bb0ac4",
+  "supplier_info": {
+    "shop": "桐乡市嘉何纺织有限公司",
+    "seller_login_id": "桐乡市嘉何贸易有限公司",
+    "confirmed": true,
+    "url": "https://detail.1688.com/offer/988971318135.html",
+    "offer_id": "988971318135",
+    "source": "用户提供本地1688商品HTML"
+  }
+}

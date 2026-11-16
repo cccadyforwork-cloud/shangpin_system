@@ -3,6 +3,7 @@ import re
 import zipfile
 from datetime import datetime
 from pathlib import Path, PurePosixPath
+from urllib.parse import urlparse
 
 from .batch_fast_workbench import (
     attach_file as _attach_file,
@@ -13,6 +14,13 @@ from .batch_fast_workbench import (
     save_ledger,
 )
 from .paths import DATA_DIR, safe_name
+from .refurb_image_workflow import (
+    enrich_payload as _enrich_image_payload,
+    export_generated_images_to_desktop as _export_generated_images_to_desktop,
+    fetch_reference_images as _fetch_reference_images,
+    referenced_image_file as _referenced_image_file,
+    start_generation as _start_image_generation,
+)
 
 
 WORKBENCH_DIR = DATA_DIR / "distribution_workbench"
@@ -124,10 +132,10 @@ def import_archive(
                 "id": row_id,
                 "product_name": product_name,
                 "row_number": index,
-                "link": "",
-                "competitor_links": [],
+                "link": previous_row.get("link", ""),
+                "competitor_links": previous_row.get("competitor_links", []),
                 "competitor_html": "",
-                "source_template": "",
+                "source_template": previous_row.get("source_template", ""),
                 "output_file": versions[-1]["path"],
                 "output_versions": versions,
                 "status": row_status,
@@ -136,6 +144,9 @@ def import_archive(
                 "store_id": store_id,
                 "source_group": group,
                 "source_member": member_name,
+                "supplier_links": previous_row.get("supplier_links", []),
+                "replaced_reference": previous_row.get("replaced_reference"),
+                "image_groups": previous_row.get("image_groups", {}),
             })
 
     if not rows:
@@ -173,7 +184,10 @@ def payload(ledger_path=LEDGER_PATH):
     data = _payload(ledger_path)
     data["statuses"] = list(STATUS_VALUES)
     data["source_archive"] = load_ledger(ledger_path).get("source_archive", "")
-    return data
+    for batch in data.get("batches", []):
+        for row in batch.get("rows", []):
+            row["image_source_available"] = bool(_amazon_reference_url(row))
+    return _enrich_image_payload(data, ledger_path)
 
 
 def update_row(batch_id, row_id, fields, ledger_path=LEDGER_PATH):
@@ -200,7 +214,68 @@ def attach_file(batch_id, row_id, field, filename, source, ledger_path=LEDGER_PA
 
 
 def referenced_file(path_value, ledger_path=LEDGER_PATH, files_dir=FILES_DIR):
-    return _referenced_file(path_value, ledger_path, files_dir)
+    return _referenced_file(path_value, ledger_path, files_dir) or _referenced_image_file(path_value, ledger_path)
+
+
+def _image_row(batch_id, row_id, ledger_path):
+    data = ensure_ledger(ledger_path)
+    batch = next((item for item in data.get("batches", []) if item.get("id") == batch_id), None)
+    if batch is None:
+        raise ValueError("找不到批次。")
+    row = next((item for item in batch.get("rows", []) if item.get("id") == row_id), None)
+    if row is None:
+        raise ValueError("找不到产品行。")
+    return row
+
+
+def _amazon_reference_url(row):
+    if row.get("replaced_reference"):
+        return ""
+    url = str(row.get("link") or "").strip()
+    parsed = urlparse(url)
+    host = (parsed.hostname or "").lower()
+    if parsed.scheme == "https" and (
+        host in {"a.co", "amzn.to"} or host.startswith("www.amazon.") or host.startswith("amazon.")
+    ):
+        return url
+    return ""
+
+
+def fetch_reference_images(batch_id, row_id, image_group_key="default", ledger_path=LEDGER_PATH, files_dir=FILES_DIR):
+    row = _image_row(batch_id, row_id, ledger_path)
+    source_url = _amazon_reference_url(row)
+    if not source_url:
+        raise ValueError("这个商品没有可用的亚马逊原链接。")
+    if image_group_key != "default":
+        raise ValueError("这个商品只有一套图组。")
+    return _fetch_reference_images(batch_id, row_id, [source_url], ledger_path, files_dir)
+
+
+def start_image_generation(batch_id, row_id, image_group_key="default", ledger_path=LEDGER_PATH, files_dir=FILES_DIR):
+    row = _image_row(batch_id, row_id, ledger_path)
+    if not _amazon_reference_url(row):
+        raise ValueError("这个商品没有可用的亚马逊原链接。")
+    if image_group_key != "default":
+        raise ValueError("这个商品只有一套图组。")
+    return _start_image_generation(batch_id, row_id, ledger_path, files_dir)
+
+
+def export_generated_images_to_desktop(
+    batch_id, row_id, image_group_key="default", ledger_path=LEDGER_PATH, desktop_dir=None
+):
+    row = _image_row(batch_id, row_id, ledger_path)
+    if not _amazon_reference_url(row):
+        raise ValueError("这个商品没有可用的亚马逊原链接。")
+    if image_group_key != "default":
+        raise ValueError("这个商品只有一套图组。")
+    return _export_generated_images_to_desktop(
+        batch_id,
+        row_id,
+        ledger_path,
+        product_name_override=f"{row.get('sku') or row_id}_{row.get('product_name') or row_id}",
+        desktop_dir=desktop_dir,
+        export_folder_name=f"铺货新图组/{safe_name(batch_id)}",
+    )
 
 
 def build_output_archive(batch_id, ledger_path=LEDGER_PATH):

@@ -1,0 +1,11 @@
+Mode: Codex built-in image_gen
+Purpose: white-background product identification images embedded in the SKU comparison workbooks.
+
+hairclip_set
+Edit target: the attached original photo. Produce a faithful white-background inventory-identification photo of exactly the SAME FOUR rectangular matte hair claw clips shown: black, brown/taupe, ivory, and khaki/beige. Remove the human hand, sleeve and colored background only. Retain each clip's exact rectangular window, curved body, hinge, teeth, material and actual reference color. Arrange all four complete clips with clear separation on pure white. No labels, text, extra clips, accessories or artificial pink recoloring. This is a warehouse reference photograph; exact product identity is essential. Natural product-photo lighting and fine realistic texture.
+
+bracelet
+Edit target: the attached bracelet photo. Isolate ONE complete multicolored round stone-bead elastic bracelet matching the foreground bracelet in the original exactly. Remove the wrist, person, duplicate bracelet, flowers, table and all other background objects. Place the single bracelet as a complete circular loop centered on pure white, photographed naturally. Preserve the exact small round bead style, variable natural green, red, white, yellow and brown marbling, bead texture and proportions. No charms, clasps, metal accessories, labels or text. Do not invent product features.
+
+storagebag
+Edit target: the attached original photo. Isolate ONE of the actual gray rectangular non-woven zippered storage bags, shown closed, centered and complete on pure white. Use the foreground bag as the product identity reference. Preserve the actual charcoal gray side and front panels, lighter gray center stripe, dark piping and zipper, paired short fabric handles, soft fabric texture and rectangular cuboid shape. Remove the person, quilts outside the bag, shelf, plants, bedroom and duplicate bags. Do not redesign or add clear plastic windows, wheels, labels, text, logos or accessories. This is a faithful warehouse identification image, natural photographic lighting.

@@ -1,0 +1,20 @@
+{
+  "source_sha256": "3b19ba71635682ab5f164c78324e27fb02af5ef80e00daf649076f082d3feb40",
+  "output_sha256": "3829293cc8b4113167bf623c4a40a6d75037965475828425f3c1e486a0646814",
+  "source_bytes": 17183626,
+  "output_bytes": 17741084,
+  "changed_parts": [
+    "xl/drawings/_rels/drawing1.xml.rels",
+    "xl/drawings/drawing1.xml",
+    "xl/worksheets/sheet1.xml"
+  ],
+  "added_parts": [
+    "xl/media/cady_sd27_product.jpeg"
+  ],
+  "old_92_visible_images_and_all_other_parts_byte_identical": true,
+  "old_business_values_unchanged": true,
+  "new_sku": "CA-SD-27",
+  "merchant_merge": "A32:A34",
+  "merchant": "桐乡市嘉何纺织有限公司",
+  "desktop_source_unchanged": true
+}

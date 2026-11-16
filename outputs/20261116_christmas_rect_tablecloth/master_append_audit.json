@@ -1,0 +1,24 @@
+{
+  "source_sha256": "0fd39f0e9446705ae8d91b7836bfbc1778e7b561e9d7cabfa84f491dfd58b158",
+  "output_sha256": "3b19ba71635682ab5f164c78324e27fb02af5ef80e00daf649076f082d3feb40",
+  "source_bytes": 16086238,
+  "output_bytes": 17183626,
+  "changed_parts": [
+    "xl/drawings/_rels/drawing1.xml.rels",
+    "xl/drawings/drawing1.xml",
+    "xl/worksheets/sheet1.xml"
+  ],
+  "added_parts": [
+    "xl/media/cady_sd25_order_photo.jpeg",
+    "xl/media/cady_sd26_order_photo.jpeg"
+  ],
+  "old_90_images_and_other_parts_byte_identical": true,
+  "new_skus": [
+    "CA-SD-25",
+    "CA-SD-26"
+  ],
+  "new_shop_merge": "A32:A33",
+  "shop": "桐乡市嘉何纺织有限公司",
+  "supplier_url": "https://detail.1688.com/offer/988971318135.html",
+  "desktop_source_unchanged": true
+}

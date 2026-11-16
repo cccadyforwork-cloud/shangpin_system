@@ -1,0 +1,101 @@
+{
+  "searched_roots": [
+    "/Users/cc/Desktop",
+    "/Users/cc/Downloads",
+    "/Users/cc/Library/Application Support/shangpin_system",
+    "/Users/cc/Documents/GitHub/shangpin_system"
+  ],
+  "local_html_count_desktop_downloads_appsupport": 185,
+  "matching_offer_html": [],
+  "live_1688_access_attempted": false,
+  "rows": [
+    {
+      "sku": "CA-SD-06",
+      "row_id": "CC-XMAS-1688-013",
+      "supplier_offer_id": "1073257381710",
+      "variant": "YW369-1",
+      "product_name": "红绿格纹圣诞树桌旗",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    },
+    {
+      "sku": "CA-SD-07",
+      "row_id": "CC-XMAS-1688-014",
+      "supplier_offer_id": "1056367651777",
+      "variant": "桌旗白色",
+      "product_name": "白色蕾丝圣诞树桌旗",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    },
+    {
+      "sku": "CA-SD-08",
+      "row_id": "CC-XMAS-1688-015",
+      "supplier_offer_id": "1085868101096",
+      "variant": "圣诞金铃铛-8CM须边",
+      "product_name": "深绿烫金铃铛流苏桌旗",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    },
+    {
+      "sku": "CA-SD-18",
+      "row_id": "CC-XMAS-1688-002",
+      "supplier_offer_id": "1041168621071",
+      "variant": "款式11",
+      "product_name": "红色圣诞仿簇绒抱枕套（款式11）",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    },
+    {
+      "sku": "CA-SD-19",
+      "row_id": "CC-XMAS-1688-003",
+      "supplier_offer_id": "1041168621071",
+      "variant": "款式3",
+      "product_name": "绿色圣诞仿簇绒抱枕套（款式3）",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    },
+    {
+      "sku": "CA-SD-20",
+      "row_id": "CC-XMAS-1688-010",
+      "supplier_offer_id": "1055398964482",
+      "variant": "米色圣诞树绿色蝴蝶结",
+      "product_name": "米色圣诞树绿蝴蝶结抱枕套",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    },
+    {
+      "sku": "CA-SD-21",
+      "row_id": "CC-XMAS-1688-011",
+      "supplier_offer_id": "1055398964482",
+      "variant": "绿色圣诞树红色蝴蝶结",
+      "product_name": "绿色圣诞树红蝴蝶结抱枕套",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    },
+    {
+      "sku": "CA-SD-22",
+      "row_id": "CC-XMAS-1688-012",
+      "supplier_offer_id": "1070922465510",
+      "variant": "米色圣诞树红色蝴蝶结",
+      "product_name": "米色圣诞树红蝴蝶结抱枕套",
+      "status": "missing_actual_variant_photo",
+      "image_path": "",
+      "image_url": "",
+      "reason": "No saved local HTML containing this offer ID or exact selected-variant photo was found."
+    }
+  ]
+}

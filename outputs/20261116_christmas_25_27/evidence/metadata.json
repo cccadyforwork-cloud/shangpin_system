@@ -1,0 +1,58 @@
+{
+  "sku": "CA-SD-27",
+  "merchant": "桐乡市嘉何纺织有限公司",
+  "seller_login_id": "桐乡市嘉何贸易有限公司",
+  "offer_id": "988971318135",
+  "supplier_url": "https://detail.1688.com/offer/988971318135.html",
+  "product_title": "圣诞节防水桌布氛围感装饰餐桌布餐桌ins风拍照背景布摆摊耐脏布",
+  "variant": "防水款-红底雪点松针",
+  "supplier_size": "宽140*180/桌等长方形桌",
+  "actual_dimensions_cm": {
+    "length": 180,
+    "width": 140
+  },
+  "supplier_sku_id": "5955675216932",
+  "spec_id": "90fbfc2825afd2d29a569cd730bc7289",
+  "purchase_quantity": 5,
+  "purchase_unit_price_cny": 19.57,
+  "purchase_status": "待发货",
+  "order_number": null,
+  "material": "涤纶（聚酯纤维）",
+  "product_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN014CdvQX1X9YAJVcyD4_!!2215554072881-0-cib.jpg",
+  "product_image_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_25_27/evidence/CA-SD-27_product.jpg",
+  "product_image_pixels": [
+    1000,
+    1000
+  ],
+  "product_image_sha256": "5f730aaf36e8e80cf897cb216a97c72c1a8f030d9a5a12d1dd3fb966f12b7619",
+  "evidence": {
+    "html_file": "/Users/cc/Desktop/圣诞节防水桌布氛围感装饰餐桌布餐桌ins风拍照背景布摆摊耐脏布 - 阿里巴巴.html",
+    "html_sha256": "73783d0c6f09e66aa3dcc1960b5029e79ee08a1fb894ed3cfb42bf335b64732d",
+    "sku_model_path": "result.data.Root.fields.dataJson.skuModel.skuInfoMap",
+    "sku_model_key": "防水款-红底雪点松针&gt;宽140*180/桌等长方形桌",
+    "color_picture_path": "result.data.Root.fields.dataJson.skuModel.skuProps[颜色].value[防水款-红底雪点松针]",
+    "material_path": "result.data.gallery.fields.CpvEnhance.decisionCpv[材质]",
+    "screenshot_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_25_27/evidence/CA-SD-27_order_screenshot.png",
+    "screenshot_source": "/Users/cc/Desktop/截屏2026-11-16 17.55.23.png",
+    "confirmation": "截图确认采购5件、单价19.57、140×180cm、待发货；订单号未显示。该sku位于本offer自身skuModel，非推荐商品。"
+  },
+  "supplier_package_reference": {
+    "source_path": "result.data.productPackInfo.fields.pieceWeightScale.pieceWeightScaleInfo",
+    "length_cm": 24.0,
+    "width_cm": 19.0,
+    "height_cm": 2.5,
+    "weight_grams": 260,
+    "note": "供应商商品件重尺记录；不视为本体净重，不自动替换用户授权的1.77档暂定包装。"
+  },
+  "pricing_reference": {
+    "cost_cny": 19.57,
+    "fx_cny_per_usd": 7.2,
+    "first_leg_usd": 0.4,
+    "shipping_fee_usd": 1.77,
+    "commission_rate": 0.15,
+    "return_rate": 0.05,
+    "target_margin": 0.3,
+    "sale_price_usd": 9.78,
+    "note": "沿用01–23批次口径，向上取整到美分。"
+  }
+}

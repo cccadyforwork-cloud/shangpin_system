@@ -1,0 +1,26 @@
+[
+  {
+    "sku": "CA-SD-01",
+    "index": 4,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-5bc8cd38-61df-49e7-8881-bd9bb76255d7.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/christmas_scene_v2/CA-SD-01-04.png",
+    "prompt": "Use case: precise-object-edit. Edit this existing square ecommerce auxiliary image. Preserve exact SAME ONE table runner: flat printed artwork, pattern layout, colors, thin polyester, rectangular shape and180×35cm proportion, same drape, scene, furniture, plates/props and camera. All printed elements must remain exact, not real3D flowers/cookies. Make the surrounding environment unmistakably CHRISTMAS independently of the fabric print. Add a visibly decorated Christmas tree with red and gold baubles and warm string lights in the upper-left background behind the green dining chair. Add a tiny red bow pine garland on the background wall/window edge and a wrapped gift outside the runner area. Keep product fully visible and dominant. Don't move camera or redesign room. No people, new text, dimension overlays, badges, logos or claims. Square photorealistic output.",
+    "qa": "Viewed all outputs: separate unmistakable decorated tree+wreath/garland/lights; product print/color/count and original camera/room maintained, no overlays."
+  },
+  {
+    "sku": "CA-SD-01",
+    "index": 6,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-46051153-e4a2-4c0a-9ca3-a4ce3face088.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/christmas_scene_v2/CA-SD-01-06.png",
+    "prompt": "Use case: precise-object-edit. Edit this existing square ecommerce auxiliary image. Preserve exact SAME ONE table runner: flat printed artwork, pattern layout, colors, thin polyester, rectangular shape and180×35cm proportion, same drape, scene, furniture, plates/props and camera. All printed elements must remain exact, not real3D flowers/cookies. Make the surrounding environment unmistakably CHRISTMAS independently of the fabric print. Add a recognizable decorated Christmas tree with red/gold baubles, a star topper and warm stringlights in the back right corner behind the chairs. Add a green pine wreath with red bow on the pale background wall/window area, and a small wrapped gift in background. The background festive decor must be clearly seen. Keep product fully visible and dominant. Don't move camera or redesign room. No people, new text, dimension overlays, badges, logos or claims. Square photorealistic output.",
+    "qa": "Viewed all outputs: separate unmistakable decorated tree+wreath/garland/lights; product print/color/count and original camera/room maintained, no overlays."
+  },
+  {
+    "sku": "CA-SD-03",
+    "index": 6,
+    "source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-856d135a-c792-4786-83e9-39cc636ba82d.png",
+    "target": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/christmas_scene_v2/CA-SD-03-06.png",
+    "prompt": "Use case: precise-object-edit. Edit this existing square ecommerce auxiliary image. Preserve exact SAME ONE table runner: flat printed artwork, pattern layout, colors, thin polyester, rectangular shape and180×35cm proportion, same drape, scene, furniture, plates/props and camera. All printed elements must remain exact, not real3D flowers/cookies. Make the surrounding environment unmistakably CHRISTMAS independently of the fabric print. Add a clear Christmas wreath with pine branches, red bow, gold baubles and warm fairy lights on the blank upper-left wall above the sideboard, and a small decorated Christmas tree with gold star/red baubles next to the existing dark vase at the far end. Place only in background so no runner pattern is covered. Keep product fully visible and dominant. Don't move camera or redesign room. No people, new text, dimension overlays, badges, logos or claims. Square photorealistic output.",
+    "qa": "Viewed all outputs: separate unmistakable decorated tree+wreath/garland/lights; product print/color/count and original camera/room maintained, no overlays."
+  }
+]

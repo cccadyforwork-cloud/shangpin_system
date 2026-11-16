@@ -1,0 +1,144 @@
+[
+  {
+    "shop": "腾派家居用品厂",
+    "start": 2,
+    "end": 9,
+    "skus": [
+      "CA-SDZQ-Ball",
+      "CA-SDCD-Ball",
+      "CA-SDZQ-Snowman",
+      "CA-SDCD-Snowman",
+      "CA-SDZQ-Santa",
+      "CA-SDCD-Santa",
+      "CA-SD-18",
+      "CA-SD-19"
+    ]
+  },
+  {
+    "shop": "首旗纺织源头厂家",
+    "start": 10,
+    "end": 10,
+    "skus": [
+      "CA-SD-01"
+    ]
+  },
+  {
+    "shop": "义乌市凯敏",
+    "start": 11,
+    "end": 11,
+    "skus": [
+      "CA-SD-02"
+    ]
+  },
+  {
+    "shop": "义乌答诚贸易",
+    "start": 12,
+    "end": 12,
+    "skus": [
+      "CA-SD-03"
+    ]
+  },
+  {
+    "shop": "亳庆日用品",
+    "start": 13,
+    "end": 13,
+    "skus": [
+      "CA-SD-04"
+    ]
+  },
+  {
+    "shop": "义乌市凤织针纺织品有限公司",
+    "start": 14,
+    "end": 14,
+    "skus": [
+      "CA-SD-05"
+    ]
+  },
+  {
+    "shop": "豫文针织有限公司",
+    "start": 15,
+    "end": 15,
+    "skus": [
+      "CA-SD-06"
+    ]
+  },
+  {
+    "shop": "绍兴南盛纺织品有限公司",
+    "start": 16,
+    "end": 16,
+    "skus": [
+      "CA-SD-07"
+    ]
+  },
+  {
+    "shop": "桐乡市迪艾纺织品有限公司",
+    "start": 17,
+    "end": 17,
+    "skus": [
+      "CA-SD-08"
+    ]
+  },
+  {
+    "shop": "义乌市永晟纺织品有限公司",
+    "start": 18,
+    "end": 20,
+    "skus": [
+      "CA-SD-09",
+      "CA-SD-10",
+      "CA-SD-11"
+    ]
+  },
+  {
+    "shop": "堪卟商贸",
+    "start": 21,
+    "end": 24,
+    "skus": [
+      "CA-SD-12",
+      "CA-SD-14",
+      "CA-SD-16",
+      "CA-SD-17"
+    ]
+  },
+  {
+    "shop": "义乌市璟途工艺品",
+    "start": 25,
+    "end": 25,
+    "skus": [
+      "CA-SD-13"
+    ]
+  },
+  {
+    "shop": "义乌市振顺电子商务有限公司",
+    "start": 26,
+    "end": 26,
+    "skus": [
+      "CA-SD-15"
+    ]
+  },
+  {
+    "shop": "义乌市金泽华贸易",
+    "start": 27,
+    "end": 29,
+    "skus": [
+      "CA-SD-20",
+      "CA-SD-21",
+      "CA-SD-22"
+    ]
+  },
+  {
+    "shop": "义乌市海川服饰有限公司",
+    "start": 30,
+    "end": 30,
+    "skus": [
+      "CA-SD-23"
+    ]
+  },
+  {
+    "shop": "深圳市鸿彩纺织有限公司",
+    "start": 31,
+    "end": 31,
+    "skus": [
+      "CA-SD-24"
+    ]
+  }
+]

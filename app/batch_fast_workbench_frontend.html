@@ -51,30 +51,52 @@
     .store-tab.active { border-color:var(--blue); background:var(--blue); color:var(--blue-contrast); font-weight:650; }
     .table-wrap { overflow:auto; }
     table { border-collapse:collapse; width:100%; min-width:1250px; table-layout:fixed; }
+    .distribution-table { min-width:1500px; }
     th, td { padding:13px 14px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }
     th:last-child, td:last-child { border-right:0; }
     th { background:var(--soft); color:var(--table-heading); font-size:13px; font-weight:650; }
     tr:last-child td { border-bottom:0; }
     tbody tr:hover { background:var(--hover); }
+    .template-group-row td { padding:10px 14px; background:color-mix(in srgb,var(--blue) 9%,var(--panel)); color:var(--ink); font-weight:700; }
+    .template-group-meta { display:block; margin-top:3px; color:var(--muted); font-size:12px; font-weight:400; overflow-wrap:anywhere; }
+    .variation-pair-row td { padding:7px 14px; background:color-mix(in srgb,var(--blue) 4%,var(--panel)); color:var(--ink); font-size:12px; font-weight:650; }
+    .sku-cell { display:flex; flex-direction:column; gap:3px; }
+    .sku-cell strong { font:700 13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere; }
+    .sku-cell .path { max-width:none; overflow:visible; white-space:normal; }
     .product { display:flex; flex-direction:column; gap:3px; min-width:0; }
+    .child-skus { display:flex; flex-direction:column; gap:6px; overflow-wrap:anywhere; font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace; }
     .product a { color:var(--ink); font-weight:650; text-decoration:none; }
     .product a:hover { color:var(--blue); text-decoration:underline; }
     .source-link { display:block; max-width:100%; margin:2px 0; overflow:hidden; color:var(--blue); text-overflow:ellipsis; white-space:nowrap; }
     .path { color:var(--muted); font-size:12px; max-width:270px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
     .file-actions { display:flex; align-items:center; gap:7px; flex-wrap:wrap; min-width:0; }
+    .distribution-table .drop-zone > .file-name { flex:1 1 100%; }
     .drop-zone { min-height:40px; margin:-6px; padding:6px; border:1px dashed transparent; border-radius:8px; transition:border-color .15s,background .15s; }
     .drop-zone.dragging { border-color:var(--blue); background:color-mix(in srgb, var(--blue) 12%, transparent); }
     .drop-hint { width:100%; color:var(--muted); font-size:11px; }
     .file-name { display:block; min-width:0; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-    .version-badge { display:inline-flex; padding:2px 7px; border-radius:999px; color:var(--green); background:color-mix(in srgb,var(--green) 13%,transparent); font-size:11px; font-weight:700; }
+    .version-badge { display:inline-flex; flex:none; padding:2px 7px; border-radius:999px; color:var(--green); background:color-mix(in srgb,var(--green) 13%,transparent); font-size:11px; font-weight:700; }
     .output-current { display:flex; width:100%; align-items:center; gap:7px; }
-    .old-versions { display:flex; gap:7px; flex-wrap:wrap; min-width:150px; }
-    .old-version { display:inline-flex; align-items:center; gap:6px; }
+    .output-current .file-name { flex:1; }
+    .old-versions-details { width:100%; min-width:0; }
+    .old-versions-details summary { padding:6px 7px; border:1px solid var(--line); border-radius:7px; background:var(--button); color:var(--muted); font-size:12px; cursor:pointer; white-space:nowrap; }
+    .old-versions-details[open] summary { color:var(--ink); border-color:var(--blue); }
+    .old-versions { display:flex; flex-direction:column; align-items:flex-start; gap:6px; min-width:0; padding-top:8px; }
+    .old-version { display:flex; align-items:center; gap:6px; flex-wrap:wrap; max-width:100%; }
+    .old-version .btn { padding:4px 7px; font-size:12px; }
     .ok { color:var(--green); }
     select { width:100%; min-width:0; border:1px solid var(--line); border-radius:7px; background:var(--button); padding:7px 27px 7px 9px; color:var(--ink); }
     select.done { border-color:color-mix(in srgb,var(--green) 55%,var(--line)); background:color-mix(in srgb,var(--green) 14%,var(--button)); color:var(--green); font-weight:650; }
     .note { width:100%; min-width:0; border:1px solid var(--line); border-radius:7px; background:var(--button); padding:7px 9px; color:var(--ink); }
-    textarea.note { display:block; min-height:38px; overflow:hidden; resize:none; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.5; }
+    .note-details { width:100%; min-width:0; }
+    .note-summary { display:flex; align-items:center; justify-content:space-between; gap:4px; min-height:34px; padding:6px 8px; border:1px solid var(--line); border-radius:7px; background:var(--button); color:var(--muted); cursor:pointer; list-style:none; white-space:nowrap; }
+    .note-summary::-webkit-details-marker { display:none; }
+    .note-summary::after { content:'⌄'; flex:none; }
+    .note-details[open] .note-summary { border-color:var(--blue); color:var(--ink); }
+    .note-details[open] .note-summary::after { content:'⌃'; }
+    .note-summary-label { min-width:0; overflow:hidden; text-overflow:ellipsis; }
+    .note-panel { position:relative; z-index:2; width:min(330px,70vw); margin:6px 0 0 calc(100% - min(330px,70vw)); padding:8px; border:1px solid var(--line); border-radius:8px; background:var(--panel); box-shadow:var(--shadow); }
+    .note-panel textarea.note { display:block; height:112px; max-height:160px; overflow-y:auto; resize:vertical; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.5; }
     .note::placeholder { color:var(--muted); }
     .image-groups { display:flex; flex-direction:column; gap:9px; }
     .image-group { display:flex; flex-direction:column; align-items:flex-start; gap:6px; padding:8px; border:1px solid var(--line); border-radius:8px; background:var(--hover); }
@@ -214,7 +236,6 @@
       $('#content').innerHTML=batch && isRefurb && !visibleRows.length
         ? '<div class="empty">当前批次暂无商品，提供亚马逊原链接后会显示在这里。</div>'
         : batch ? table({...batch,rows:visibleRows}) : '<div class="empty">尚未导入批次</div>';
-      if(isDistribution) document.querySelectorAll('textarea.note').forEach(resizeNote);
       if(!isStandalone) $('#sync').textContent=currentGroup?`同步 ${currentGroup.name} Excel`:'从桌面 Excel 同步';
       if(isRefurb) $('#sync').hidden=batch?.id!=='cady退货翻新';
     }
@@ -243,13 +264,36 @@
     }
     function table(batch) {
       const showPurchase=(batch.owner || batch.name)==='cady选品' && state.activeStore==='2店';
-      const widths=isRefurb?[11,12,13,13,16,8,8,9,10]:(isDistribution?[16,12,15,23,9,10,15]:(showPurchase?[13,13,16,20,11,10,9,8]:[14,14,17,22,12,10,11]));
+      const widths=isRefurb?[11,12,13,13,16,8,8,9,10]:(isDistribution?[14,7,8,11,13,18,9,13,7]:(showPurchase?[13,13,16,20,11,10,9,8]:[14,14,17,22,12,10,11]));
       const columns=`<colgroup>${widths.map(width=>`<col style="width:${width}%">`).join('')}</colgroup>`;
-      const referenceLabel=isRefurb?'亚马逊原链接':(isDistribution?'资料分组':'竞品 HTML');
-      const columnCount=7+Number(showPurchase)+2*Number(isRefurb);
+      const referenceLabel=isRefurb?'亚马逊原链接':(isDistribution?'原商品链接':'竞品 HTML');
+      const columnCount=7+2*Number(isDistribution)+Number(showPurchase)+2*Number(isRefurb);
       const emptyText=isRefurb?'当前批次暂无商品，提供亚马逊原链接后会显示在这里。':'当前负责人暂无商品，导入本批选品清单后会显示在这里。';
-      const rows=batch.rows.length?batch.rows.map((row,index)=>rowHtml(batch,row,showPurchase,index+1)).join(''):`<tr><td class="empty" colspan="${columnCount}">${emptyText}</td></tr>`;
-      return `<table>${columns}<thead><tr><th>商品</th><th>${referenceLabel}</th><th>原始模板</th>${isRefurb?'<th>参考模版表格</th>':''}<th>当前输出文档</th><th>旧版</th><th>状态</th>${showPurchase?'<th>采购状态</th>':''}<th>备注</th>${isRefurb?'<th>新图组</th>':''}</tr></thead><tbody>${rows}</tbody></table>`;
+      const showTemplateGroups=isDistribution && batch.rows.some(row=>row.template_group);
+      let previousGroup='';
+      let previousPair='';
+      const rows=batch.rows.length?batch.rows.map((row,index)=>{
+        const group=row.template_group || '其他商品';
+        let header='';
+        if(showTemplateGroups && group!==previousGroup){
+          const members=batch.rows.filter(item=>(item.template_group || '其他商品')===group);
+          const template=members[0].files?.source_template?.name || '';
+          const skuRange=members.length===1?members[0].sku:`${members[0].sku}～${members[members.length-1].sku}`;
+          const detail=group==='其他商品'
+            ? `${members.length} 款 · 本轮未设置模板和 SKU`
+            : members[0].listing_route==='Haul Generic Variation'
+            ? `${members.length} 个子体 · 共用 ${template} · 父子体 · 父 SKU ${members[0].parent_sku} · 变体主题 ${members[0].variation_theme} · ${members[0].sku_review_status || '待确认'}`
+            : `${members.length} 款 · ${template?`共用 ${template}`:(members[0].template_status || '待补原始模板')} · 单链接、无父子体 · SKU ${skuRange}`;
+          header=`<tr class="template-group-row"><td colspan="${columnCount}">${esc(group)}<span class="template-group-meta">${esc(detail)}</span></td></tr>`;
+        }
+        if(row.variation_pair_key && (group!==previousGroup || row.variation_pair_key!==previousPair)){
+          header+=`<tr class="variation-pair-row"><td colspan="${columnCount}">${esc(row.variation_pair_label || '配套款')} · 桌旗 + 餐垫</td></tr>`;
+        }
+        previousGroup=group;
+        previousPair=row.variation_pair_key || '';
+        return header+rowHtml(batch,row,showPurchase,index+1);
+      }).join(''):`<tr><td class="empty" colspan="${columnCount}">${emptyText}</td></tr>`;
+      return `<table class="${isDistribution?'distribution-table':''}">${columns}<thead><tr><th>商品</th><th>${referenceLabel}</th>${isDistribution?'<th>1688 商品链接</th>':''}<th>原始模板</th>${isDistribution?'<th>SKU</th>':''}${isRefurb?`<th>${batch.detail_column==='child_skus'?'子体 SKU':'参考模版表格'}</th>`:''}<th>当前输出文档</th><th>旧版</th>${isDistribution?'<th>新图组</th>':'<th>状态</th>'}${showPurchase?'<th>采购状态</th>':''}<th>备注</th>${isRefurb?'<th>新图组</th>':''}</tr></thead><tbody>${rows}</tbody></table>`;
     }
     function rowHtml(batch,row,showPurchase,rowNumber) {
       const html=row.files.competitor_html, source=row.files.source_template, output=row.files.output_file;
@@ -257,35 +301,57 @@
         ? `${esc(row.attribute_label || '变体')} ${row.variant_values.map(esc).join(' / ')} · Excel 第 ${(row.row_numbers || [row.row_number]).map(esc).join('、')} 行`
         : row.row_number?`${row.asin?`${esc(row.asin)} · `:''}Excel 第 ${esc(row.row_number)} 行`:esc(row.asin || '');
       const productCell=isStandalone
-        ? `<div class="product"><strong>${esc(rowNumber)}.${esc(row.product_name || row.asin || row.id)}</strong><span class="path">${isDistribution?`资料包第 ${esc(row.row_number)} 项 · ${esc(row.source_group || '待上传')}`:mergedPath}</span></div>`
+        ? `<div class="product"><strong>${esc(rowNumber)}.${esc(row.product_name || row.asin || row.id)}</strong><span class="path">${isDistribution?(row.source_type==='workbook'?`Excel 第 ${esc(row.row_number)} 行 · 原序号 ${esc(row.source_item_number)} · ${esc(row.source_group || '')}${row.original_workbench_number?` · 原工作台第 ${esc(row.original_workbench_number)} 行`:''}`:row.source_type==='1688_order'?`${row.row_number?`1688 订单表第 ${esc(row.row_number)} 行`:'1688 订单截图'} · ${esc(row.source_group || '')} · 订单 ${esc(row.order_number || '')}`:`资料包第 ${esc(row.row_number)} 项 · ${esc(row.source_group || '待上传')}`):mergedPath}</span></div>`
         : `<div class="product"><a href="${esc(row.link)}" target="_blank" rel="noreferrer">${esc(row.product_name || row.asin || row.id)}</a><span class="path">${row.product_name && row.asin?`${esc(row.asin)} · `:''}Excel 第 ${row.row_number} 行</span></div>`;
       const competitorLinks=(row.competitor_links || []).map((item,index)=>{
         const link=typeof item==='string'?{url:item,label:''}:item;
         const label=link.asin?`${link.asin}.html`:(link.label || `子体${index+1}.html`);
         return `<a class="source-link" href="${esc(link.url)}" target="_blank" rel="noreferrer" title="${esc(link.url)}">${esc(label)}</a>`;
       }).join('');
+      const supplierLinks=(row.supplier_links || []).map(item=>{
+        const link=typeof item==='string'?{url:item}:item;
+        if(!link.url) return '';
+        const label=`1688${link.variant?` · ${link.variant}`:''}`;
+        const detail=[link.order_number?`订单 ${link.order_number}`:'',link.variant?`规格 ${link.variant}`:''].filter(Boolean).join(' · ');
+        return `<a class="source-link" href="${esc(link.url)}" target="_blank" rel="noreferrer" title="${esc(detail?`${detail} · ${link.url}`:link.url)}">${esc(label)}</a>`;
+      }).join('');
       const referenceCell=isRefurb
         ? (row.source_links || [{url:row.link,label:''}]).map(item=>`<a class="source-link" href="${esc(item.url)}" target="_blank" rel="noreferrer" title="${esc(item.url)}">${item.label?`${esc(item.label)}：`:''}${esc(item.url)}</a>`).join('')
         : isDistribution
-        ? `<span class="file-name ok">${esc(row.source_group || '待上传')}</span>`
+        ? (row.replaced_reference?.link?`<a class="source-link" href="${esc(row.replaced_reference.link)}" target="_blank" rel="noreferrer" title="原商品参考，已由1688新款替换：${esc(row.replaced_reference.link)}">旧原链接（已替换） · ${esc(row.replaced_reference.asin || '')}</a>`:row.source_type!=='1688_order' && row.link?`<a class="source-link" href="${esc(row.link)}" target="_blank" rel="noreferrer" title="${esc(row.link)}">${esc(row.asin || '打开原商品链接')}</a>`:'<span class="path">—</span>')
         : `<div class="product">${competitorLinks || `<a class="source-link" href="${esc(row.link)}" target="_blank" rel="noreferrer">${esc(row.link)}</a>`}${html.exists?fileCell(html,false):'<span class="path">竞品 HTML 未保存</span>'}</div>`;
+      const supplierCell=supplierLinks
+        ? `${supplierLinks}${row.supplier_match_status?`<span class="path">${esc(row.supplier_match_status)}</span>`:''}`
+        : (row.supplier_match_status?`<span class="path">${esc(row.supplier_match_status)}</span>`:'<span class="path">—</span>');
+      const skuCell=row.sku
+        ? `<div class="sku-cell"><strong>${esc(row.sku)}</strong><span class="path">${row.listing_route==='Haul Generic Variation'?`子体 · 父 SKU ${esc(row.parent_sku || '')} · ${esc(row.variation_theme || '')}: ${esc(row.set_name || '')}`:row.listing_route==='Haul Generic'?'单链接 · 无父子体':''}${row.sku_review_status?` · ${esc(row.sku_review_status)}`:''}</span></div>`
+        : '<span class="path">—</span>';
       const templateCell=isRefurb && row.source_template_files?.length>1
         ? `<div class="file-actions drop-zone" data-upload-field="source_template">${row.source_template_files.map(item=>`<span class="file-actions"><span class="file-name ok" title="${esc(item.file.path)}">${item.label?`${esc(item.label)}：`:''}${esc(item.file.name)}</span><button class="btn small open-file" data-path="${esc(item.file.path)}">打开</button></span>`).join('')}<button class="btn small upload" data-field="source_template">替换主模板</button></div>`
+        : isDistribution && row.template_status && !source.exists
+        ? `<div class="file-actions drop-zone" data-upload-field="source_template"><span class="path">${esc(row.template_status)}</span><button class="btn small upload" data-field="source_template">上传文件</button></div>`
         : fileCell(source,true,'source_template');
+      const detailCell=isRefurb && batch.detail_column==='child_skus'
+        ? (row.child_skus?.length?`<div class="child-skus">${row.child_skus.map(sku=>`<span>${esc(sku)}</span>`).join('')}</div>`:'<span class="path">—</span>')
+        : fileCell(row.files.reference_template || {exists:false},true,'reference_template');
       return `<tr data-batch="${esc(batch.id)}" data-row="${esc(row.id)}">
         <td>${productCell}</td>
         <td>${referenceCell}</td>
+        ${isDistribution?`<td>${supplierCell}</td>`:''}
         <td>${templateCell}</td>
-        ${isRefurb?`<td>${fileCell(row.files.reference_template || {exists:false},true,'reference_template')}</td>`:''}
+        ${isDistribution?`<td>${skuCell}</td>`:''}
+        ${isRefurb?`<td>${detailCell}</td>`:''}
         <td>${outputCell(row)}</td>
         <td>${oldVersionsCell(row)}</td>
-        <td><select class="status ${row.status==='已上传'?'done':''}">${state.data.statuses.map(s=>`<option ${s===row.status?'selected':''}>${esc(s)}</option>`).join('')}</select></td>
+        ${isDistribution?`<td>${imageGroupCell(row)}</td>`:''}
+        ${isDistribution?'':`<td><select class="status ${row.status==='已上传'?'done':''}">${state.data.statuses.map(s=>`<option ${s===row.status?'selected':''}>${esc(s)}</option>`).join('')}</select></td>`}
         ${showPurchase?`<td><select class="purchase-status ${row.purchase_status==='已采购'?'done':''}">${state.data.purchase_statuses.map(s=>`<option ${s===(row.purchase_status || '未采购')?'selected':''}>${esc(s)}</option>`).join('')}</select></td>`:''}
-        <td>${isDistribution?`<textarea class="note" rows="1" placeholder="可填写备注">${esc(row.note || '')}</textarea>`:`<input class="note" type="text" value="${esc(row.note || '')}" placeholder="可填写备注">`}</td>
+        <td>${isDistribution?`<details class="note-details"><summary class="note-summary"><span class="note-summary-label">${row.note?.trim()?'有备注':'添加备注'}</span></summary><div class="note-panel"><textarea class="note" rows="4" placeholder="可填写备注">${esc(row.note || '')}</textarea></div></details>`:`<input class="note" type="text" value="${esc(row.note || '')}" placeholder="可填写备注">`}</td>
         ${isRefurb?`<td>${imageGroupCell(row)}</td>`:''}
       </tr>`;
     }
     function imageGroupCell(row) {
+      if(isDistribution && !row.image_source_available) return '<span class="path" title="无亚马逊原链接">—</span>';
       const groups=row.image_groups?.length?row.image_groups:[row.image_group || {}];
       const cards=groups.map(group=>{
         const label=groups.length>1 || group.label?`<span class="image-group-label">${esc(group.label || '图组')}</span>`:'';
@@ -313,7 +379,7 @@
     function oldVersionsCell(row) {
       const versions=(row.output_versions || []).filter(item=>!item.current && item.file.exists);
       if(!versions.length) return '<span class="path">—</span>';
-      return `<div class="old-versions">${versions.map(item=>`<span class="old-version"><strong>${esc(item.label)}</strong><a class="btn small" download href="${fileUrl(item.file.path)}">下载旧版</a></span>`).join('')}</div>`;
+      return `<details class="old-versions-details"><summary>历史 ${versions.length} 版</summary><div class="old-versions">${versions.map(item=>`<span class="old-version"><strong>${esc(item.label)}</strong><a class="btn small" download href="${fileUrl(item.file.path)}">下载旧版</a></span>`).join('')}</div></details>`;
     }
     function fileCell(file,uploadable,field,download=false) {
       const zoneClass=uploadable?' drop-zone':'';
@@ -339,15 +405,8 @@
       if(!event.target.matches('.status, .purchase-status, .note')) return;
       const row=event.target.closest('tr');
       const field=event.target.matches('.status')?'status':event.target.matches('.purchase-status')?'purchase_status':'note';
-      try { await api(`${apiBase}/save`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({batch_id:row.dataset.batch,row_id:row.dataset.row,fields:{[field]:event.target.value}})}); if(field!=='note') event.target.classList.toggle('done',event.target.value==='已上传' || event.target.value==='已采购'); toast(field==='status'?'状态已保存':field==='purchase_status'?'采购状态已保存':'备注已保存'); }
+      try { await api(`${apiBase}/save`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({batch_id:row.dataset.batch,row_id:row.dataset.row,fields:{[field]:event.target.value}})}); if(field==='note') { const label=event.target.closest('.note-details')?.querySelector('.note-summary-label'); if(label) label.textContent=event.target.value.trim()?'有备注':'添加备注'; } else event.target.classList.toggle('done',event.target.value==='已上传' || event.target.value==='已采购'); toast(field==='status'?'状态已保存':field==='purchase_status'?'采购状态已保存':'备注已保存'); }
       catch(e){toast(e.message);await load();}
-    });
-    function resizeNote(note){
-      note.style.height='auto';
-      note.style.height=`${note.scrollHeight}px`;
-    }
-    document.addEventListener('input', event=>{
-      if(isDistribution && event.target.matches('textarea.note')) resizeNote(event.target);
     });
     document.addEventListener('dragover', (event) => {
       if(!event.dataTransfer?.types.includes('Files')) return;
@@ -400,8 +459,8 @@
     setTheme(localStorage.getItem('shangpin-workbench-theme') || localStorage.getItem('batch-fast-theme') || 'light');
     load().catch(e=>{$('#content').innerHTML=`<div class="empty">${esc(e.message)}</div>`});
     let autoRefreshBusy=false;
-    if(isRefurb) setInterval(async()=>{
-      if(document.hidden || autoRefreshBusy || document.activeElement?.matches('input,select')) return;
+    if(isRefurb || isDistribution) setInterval(async()=>{
+      if(document.hidden || autoRefreshBusy || document.activeElement?.matches('input,select,textarea') || document.querySelector('.note-details[open]')) return;
       autoRefreshBusy=true;
       try{await load();}catch(_error){}finally{autoRefreshBusy=false;}
     },15000);

@@ -5,6 +5,7 @@ from openpyxl import load_workbook
 
 from .paths import OUTPUTS_DIR
 from .listing_rules import _load_rules, validate_listing_row
+from .sku_rules import contains_han
 from .template_sheet import find_template_sheet, template_sheet_names_text
 from .variation_title_rules import (
     PARENT_COLOR_PHRASE,
@@ -480,6 +481,64 @@ PRODUCT_TYPE_CONDITIONAL_FIELDS = {
 # Keep these separate from PRODUCT_TYPE_CONDITIONAL_FIELDS, which the writer
 # also uses for automatic defaults; warranty and material must not be guessed.
 PRODUCT_TYPE_FEEDBACK_REQUIRED_FIELDS = {
+    "BANNER": {
+        "Special Features": "special_feature[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Part Number": "part_number[marketplace_id=ATVPDKIKX0DER]#1.value",
+    },
+    "TABLECLOTH": {
+        "Style": "style[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Pattern": "pattern[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Included Components": "included_components[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Item Shape": "item_shape[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Unit Count": "unit_count[marketplace_id=ATVPDKIKX0DER]#1.value",
+        "Unit Count Type": "unit_count[marketplace_id=ATVPDKIKX0DER]#1.type[language_tag=en_US].value",
+        "Item Length Longer Edge": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.length.value",
+        "Item Length Unit": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.length.unit",
+        "Item Width Shorter Edge": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.width.value",
+        "Item Width Unit": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.width.unit",
+    },
+    "TABLE_RUNNER": {
+        "Item Shape": "item_shape[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Unit Count Type": "unit_count[marketplace_id=ATVPDKIKX0DER]#1.type[language_tag=en_US].value",
+        "Included Components": "included_components[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#5.value",
+    },
+    "PLACEMAT": {
+        "Product Compliance Certificate": "required_product_compliance_certificate[marketplace_id=ATVPDKIKX0DER]#1.value",
+        "Number of Pieces": "number_of_pieces[marketplace_id=ATVPDKIKX0DER]#1.value",
+        "Occasion": "occasion_type[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Generic Keyword": "generic_keyword[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Care Instructions": "care_instructions[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Unit Count Type": "unit_count[marketplace_id=ATVPDKIKX0DER]#1.type[language_tag=en_US].value",
+    },
+    "CURTAIN": {
+        "Special Features": "special_feature[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#5.value",
+        "Item Shape": "item_shape[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Theme": "theme[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#5.value",
+        "Pattern": "pattern[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Opacity": "opacity[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Included Components": "included_components[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#5.value",
+        "Room Type": "room_type[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#5.value",
+        "Top Style": "top_style[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#5.value",
+        "Item Length Top to Bottom": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.length.value",
+        "Item Length Unit": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.length.unit",
+        "Panel Width Side to Side": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.width.value",
+        "Item Width Unit": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.width.unit",
+        "Item Weight": "item_weight[marketplace_id=ATVPDKIKX0DER]#1.value",
+        "Item Weight Unit": "item_weight[marketplace_id=ATVPDKIKX0DER]#1.unit",
+        "Number of Boxes": "number_of_boxes[marketplace_id=ATVPDKIKX0DER]#1.value",
+    },
+    "DECORATIVE_PILLOW_COVER": {
+        "Generic Keyword": "generic_keyword[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Special Features": "special_feature[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#5.value",
+        "Style": "style[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Item Shape": "item_shape[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Pattern": "pattern[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
+        "Item Length Longer Edge": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.length.value",
+        "Item Length Unit": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.length.unit",
+        "Item Width Shorter Edge": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.width.value",
+        "Item Width Unit": "item_length_width[marketplace_id=ATVPDKIKX0DER]#1.width.unit",
+        "Product Compliance Certificate": "required_product_compliance_certificate[marketplace_id=ATVPDKIKX0DER]#1.value",
+    },
     "WATER_PURIFICATION_UNIT": {
         "Special Features": "special_feature[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
         "Capacity": "capacity[marketplace_id=ATVPDKIKX0DER]#1.value",
@@ -702,6 +761,7 @@ def validate_template_file(path, output_path=None, write_report=False):
     available_dimension_pairs = [pair for pair in dimension_pairs if pair[1] and pair[2]]
     row_infos = {}
     variation_theme_values_by_product_type = {}
+    runner_unit_type_values = None
     metal_weight_unit_values_by_product_type = {}
 
     for row in data_rows:
@@ -720,6 +780,12 @@ def validate_template_file(path, output_path=None, write_report=False):
 
     for row in data_rows:
         sku = ws.cell(row, sku_col).value
+        if contains_han(sku):
+            findings.append(error(row, "SKU", f"SKU `{sku}` 包含汉字。", "人工改为不含汉字的 SKU；字母、数字和符号均可使用。"))
+        if parent_sku_col:
+            parent_sku_value = ws.cell(row, parent_sku_col).value
+            if contains_han(parent_sku_value):
+                findings.append(error(row, "Parent SKU", f"Parent SKU `{parent_sku_value}` 包含汉字。", "人工改为不含汉字的父 SKU，并同步修改对应子体。"))
         parentage = str(ws.cell(row, parentage_col).value or "").strip().lower() if parentage_col else ""
         is_parent = parentage == "parent"
         is_child = parentage == "child"
@@ -834,6 +900,13 @@ def validate_template_file(path, output_path=None, write_report=False):
         if product_type_col:
             product_type = ws.cell(row, product_type_col).value
             product_type_text = _text(product_type)
+            if product_type_text == "TABLE_RUNNER" and re.search(r"\btablecloth\b", _text(row_infos[row]["title"]), re.I):
+                findings.append(error(
+                    row,
+                    "Product Type",
+                    f"{sku} 是桌布，但当前模板 Product Type 为 TABLE_RUNNER；亚马逊反馈会改判为 TABLECLOTH。",
+                    "使用 TABLECLOTH 原始模板填写并上传这款桌布。",
+                ))
             if product_type_text == "SHORTS" and is_child and all([
                 target_gender_col,
                 age_range_col,
@@ -916,6 +989,10 @@ def validate_template_file(path, output_path=None, write_report=False):
                 col = field_to_col.get(field_name)
                 if not col:
                     continue
+                # This workbook uses a TABLE_RUNNER template for mixed product
+                # types. Amazon explicitly ignores Fabric Type for PLACEMAT.
+                if product_type_text == "PLACEMAT" and field_name.startswith("fabric_type["):
+                    continue
                 if is_parent and _is_parent_optional_required_field(field_name):
                     continue
                 value = ws.cell(row, col).value
@@ -936,6 +1013,14 @@ def validate_template_file(path, output_path=None, write_report=False):
                 value = ws.cell(row, col).value
                 if value in (None, ""):
                     findings.append(error(row, label, f"{sku} 的 {label} 为空。", f"{product_type} 模板上传前应补齐该条件必填字段。"))
+            if product_type_text in {"TABLE_RUNNER", "TABLECLOTH"}:
+                unit_type_col = field_to_col.get(PRODUCT_TYPE_FEEDBACK_REQUIRED_FIELDS[product_type_text]["Unit Count Type"])
+                if unit_type_col:
+                    unit_type = _text(ws.cell(row, unit_type_col).value)
+                    if runner_unit_type_values is None:
+                        runner_unit_type_values = _valid_values_row(wb, f"Unit Count Type - [ {product_type_text} ]")
+                    if unit_type and runner_unit_type_values and unit_type not in runner_unit_type_values:
+                        findings.append(error(row, "Unit Count Type", f"{sku} 的 Unit Count Type `{unit_type}` 不在当前模板 Valid Values 中。", f"按当前模板填写：{'、'.join(sorted(runner_unit_type_values))}。"))
             for label, field_name in PRODUCT_TYPE_DISALLOWED_FIELDS.get(str(product_type), {}).items():
                 col = field_to_col.get(field_name)
                 if not col:

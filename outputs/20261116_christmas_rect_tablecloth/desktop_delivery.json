@@ -1,0 +1,16 @@
+{
+  "master": "/Users/cc/Desktop/圣诞总表.xlsx",
+  "upload": "/Users/cc/Desktop/二店圣诞铺货_只上传这三份/二店_圣诞桌布09-11及25-26_上传.xlsm",
+  "archive": "/Users/cc/Documents/上品表格归档/2026-11-16_新增桌布25-26_163247",
+  "old_round_upload_archived": true,
+  "template_skus": [
+    "CA-SD-09",
+    "CA-SD-10",
+    "CA-SD-11",
+    "CA-SD-25",
+    "CA-SD-26"
+  ],
+  "master_cady_rows": 32,
+  "master_sha256": "3b19ba71635682ab5f164c78324e27fb02af5ef80e00daf649076f082d3feb40",
+  "upload_sha256": "96fa7af79572c90b567e3ba86f24749a9d2073f0f1bf16622183feb29f5905a6"
+}

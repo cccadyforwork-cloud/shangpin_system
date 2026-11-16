@@ -1,0 +1,17 @@
+[
+  {
+    "sku": "CA-SD-23",
+    "idx": 1,
+    "prompt": "Use case: precise-object-edit. Create a square photorealistic ecommerce lifestyle MAIN image for this exact set of FOUR polyester Christmas pillow COVERS. All four 45x45cm, flat printed NOT embroidered or tufted. Preserve exactly these four distinct red printed designs: Santa holding gifts, decorated Christmas tree and gifts, smiling snowman, red sleigh with gifts. Same number, colors, artwork, square proportions and real textile texture. Change the complete environment from cream sofa/fireplace Christmas room to a modern teal upholstered bench by a frosted bay window, gray-green walls and subtle warm evening lighting, four covers shown on inserts as a natural coordinated display. Two behind and two in front, all four print designs visible, no extra pillows. Clearly different composition/location and furniture. Image is about covers, no new fill claim. No people, overlay text, dimensions, watermarks, brands or white background. Keep printed figures exact, do not redesign motifs."
+  },
+  {
+    "sku": "CA-SD-24",
+    "idx": 1,
+    "prompt": "Use case: precise-object-edit. Square ecommerce lifestyle MAIN image of exactly this ONE red printed polyester Christmas banner. Preserve all printed artwork faithfully: Merry Christmas lettering, two gingerbread men, cocoa cup, candy canes, holly, polka dots; flat printed textile not physical objects. IMPORTANT selected purchased product is120cm tall by80cm wide, a rectangle with width:height=2:3. Correct visible banner proportions from old skinny1:2 to2:3 without deleting/rearranging any design motifs. Show the banner hanging flat on a dark slate interior entryway wall beside a light natural wood console, new contemporary home interior with one modest pine branch and warm lantern in far background. This is a clearly different room, surface, props and camera angle from original white door with large trees. Show the full actual banner at realistic scale, dominates frame. No people. No overlay words, dimension labels/lines, branding or watermarks. The only lettering is existing Merry Christmas printed on the banner. Square high quality photograph."
+  },
+  {
+    "sku": "CA-SD-24",
+    "idx": 3,
+    "prompt": "Use case: precise-object-edit. Edit this dimension auxiliary image. Preserve red printed gingerbread/cocoa Merry Christmas banner exactly and white clean measurement diagram style. Actual purchased flag120cm HEIGHT x80cm WIDTH. Correct visible product rectangle from old1:2 to width:height2:3, keeping every printed motif intact and same arrangement. Replace bottom label '60cm/23.62inch' with EXACT '80cm / 31.50in'. Keep right height label but clean it to EXACT '120cm / 47.24in'. Top title EXACT '1Pc Door Banner'. Keep black width and height measurement arrows and large clear legible labels, do not add claims. Square 1200px class ecommerce dimension graphic. No brands or watermark. Check numbers: height120cm47.24in width80cm31.50in."
+  }
+]

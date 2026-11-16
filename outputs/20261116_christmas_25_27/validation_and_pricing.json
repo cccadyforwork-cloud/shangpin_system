@@ -1,0 +1,106 @@
+{
+  "output": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_25_27/二店_圣诞长方形桌布25-27单链接V1.xlsm",
+  "sha256": "f65c5873aa168a2454d0affe2dd8048a12f6e90e46e326225a0c0cb24510f70b",
+  "source": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/templates/TABLECLOTH.xlsm",
+  "skus": [
+    "CA-SD-25",
+    "CA-SD-26",
+    "CA-SD-27"
+  ],
+  "record_actions": {
+    "CA-SD-25": "Create or Replace (Full Update)",
+    "CA-SD-26": "Create or Replace (Full Update)",
+    "CA-SD-27": "Create or Replace (Full Update)"
+  },
+  "validation_findings": [],
+  "archive_changed_parts": [
+    "xl/worksheets/sheet5.xml"
+  ],
+  "prices": {
+    "CA-SD-25": 9.77,
+    "CA-SD-26": 9.77,
+    "CA-SD-27": 9.78
+  },
+  "route": "Haul Generic: three independent single links, no parent/child relationships",
+  "business_values_25_26": "Identical to previously prepared V6 25/26 rows",
+  "actual_size_cm": [
+    180,
+    140
+  ],
+  "size_in": [
+    70.87,
+    55.12
+  ],
+  "shipping_fee_usd": 1.77,
+  "package_size_cm_default": [
+    15,
+    10,
+    4
+  ],
+  "package_size_in": [
+    5.91,
+    3.94,
+    1.57
+  ],
+  "package_weight_grams_default": 200,
+  "package_weight_lb": 0.44,
+  "package_basis": "User-authorized temporary 1.77 tier default, not supplier measurement",
+  "item_weight": "Blank; actual net weight not established and not required by current template",
+  "supplier_package_reference": "24 x 19 x 2.5 cm, 260g retained only as evidence, not applied",
+  "purchase_quantities": {
+    "CA-SD-25": 15,
+    "CA-SD-26": 15,
+    "CA-SD-27": 5
+  },
+  "sale_quantity_each": 1,
+  "image_fields": "All blank",
+  "copy_metrics": [
+    {
+      "sku": "CA-SD-25",
+      "title": 57,
+      "highlight": 80,
+      "bullets": [
+        218,
+        208,
+        217,
+        218,
+        211
+      ],
+      "description": 1576
+    },
+    {
+      "sku": "CA-SD-26",
+      "title": 63,
+      "highlight": 86,
+      "bullets": [
+        225,
+        208,
+        217,
+        220,
+        213
+      ],
+      "description": 1594
+    },
+    {
+      "sku": "CA-SD-27",
+      "title": 67,
+      "highlight": 79,
+      "bullets": [
+        217,
+        208,
+        217,
+        218,
+        211
+      ],
+      "description": 1574
+    }
+  ],
+  "pricing": {
+    "fx": 7.2,
+    "commission": 0.15,
+    "return_rate": 0.05,
+    "first_leg_usd": 0.4,
+    "target_margin": 0.3
+  },
+  "notes": "Only three SKUs 25/26/27; withdrawn combined V6 is not reused as source, no 09/10/11 rows."
+}

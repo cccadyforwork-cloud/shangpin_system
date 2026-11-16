@@ -1,0 +1,74 @@
+{
+  "output": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_rect_tablecloth/二店_圣诞桌布09-11及25-26单链接V6.xlsm",
+  "sha256": "96fa7af79572c90b567e3ba86f24749a9d2073f0f1bf16622183feb29f5905a6",
+  "skus": [
+    "CA-SD-09",
+    "CA-SD-10",
+    "CA-SD-11",
+    "CA-SD-25",
+    "CA-SD-26"
+  ],
+  "previous_version": "圣诞圆桌布单链接09至11V5.xlsm",
+  "previous_rows_changes_only": [
+    "Listing Action"
+  ],
+  "new_size_cm": [
+    180,
+    140
+  ],
+  "new_size_in": [
+    70.87,
+    55.12
+  ],
+  "price_usd": 9.77,
+  "cost_cny": 19.54,
+  "exchange_rate": 7.2,
+  "shipping_fee_usd": 1.77,
+  "first_leg_usd": 0.4,
+  "commission_rate": 0.15,
+  "return_rate": 0.05,
+  "target_margin": 0.3,
+  "actual_margin": 0.30011372682815873,
+  "package_size_in": [
+    5.91,
+    3.94,
+    1.57
+  ],
+  "package_weight_lb": 0.44,
+  "package_basis": "用户批准沿用1.77美元档默认，非实测",
+  "item_weight": "留空，无真实净重证据且本模板不要求",
+  "validation_findings": [],
+  "archive_changed_parts": [
+    "xl/worksheets/sheet5.xml"
+  ],
+  "picture_fields": "全部留空",
+  "copy_revision": "CA-SD-26英文标题/Highlight/五点/描述按供应商清晰选款图改为Ornament and Pine/red and gold ornaments；中文选款名和09–11业务值不变",
+  "copy_metrics": [
+    {
+      "sku": "CA-SD-25",
+      "title": 57,
+      "highlight": 80,
+      "bullets": [
+        218,
+        208,
+        217,
+        218,
+        211
+      ],
+      "description": 1576
+    },
+    {
+      "sku": "CA-SD-26",
+      "title": 63,
+      "highlight": 86,
+      "bullets": [
+        225,
+        208,
+        217,
+        220,
+        213
+      ],
+      "description": 1594
+    }
+  ]
+}

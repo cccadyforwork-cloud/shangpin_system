@@ -1,0 +1,28 @@
+{
+  "id": "CC-XMAS-024",
+  "sku": "CA-SD-16",
+  "asin": "B0HDJG17F9",
+  "name": "圣诞老人雪人圣诞树短窗幔",
+  "url": "https://www.amazon.com/dp/B0HDJG17F9?ie=UTF8&ASIN=B0HDJG17F9&s=bazaar",
+  "urls": [
+    "https://m.media-amazon.com/images/I/71Ag+hBSiWL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/61sQA5Z3O9L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71NOa6BPrgL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71pFBiSUDgL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71VLMYV4CxL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71hnnNZ-hOL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71VzRPHAE7L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71HQpt3Tf3L._AC_SL1200_.jpg"
+  ],
+  "files": [
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-01.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-02.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-03.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-04.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-05.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-06.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-07.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-08.jpg"
+  ],
+  "preview": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_images/CA-SD-16-references.jpg"
+}

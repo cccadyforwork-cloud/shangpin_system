@@ -18,6 +18,7 @@ from .listing_action import action_for_sku
 from .sku_rules import (
     generated_child_sku,
     generated_parent_sku,
+    require_sku_without_han,
     product_sku_token,
     sku_title_word,
     variant_sku_suffix,
@@ -670,7 +671,7 @@ def _parent_required_overlay_fields(product_type, tier, task=None):
 def _parent_sku(task):
     value = str(task.get("parent_sku") or "").strip()
     if value:
-        return _apply_store_sku_prefix(task, value)
+        return require_sku_without_han(_apply_store_sku_prefix(task, value), "Parent SKU")
     product_name = (
         task.get("sku_base")
         or task.get("product_name")
@@ -683,7 +684,7 @@ def _parent_sku(task):
 def _child_sku(task, variant, index):
     explicit = str(variant.get("sku") or (task.get("child_sku") if index == 1 else "") or "").strip()
     if explicit:
-        return _apply_store_sku_prefix(task, explicit)
+        return require_sku_without_han(_apply_store_sku_prefix(task, explicit), "SKU")
     return generated_child_sku(
         _parent_sku(task),
         variation_theme=task.get("variation_theme"),

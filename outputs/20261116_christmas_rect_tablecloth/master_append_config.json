@@ -1,0 +1,20 @@
+{
+  "source": "/Users/cc/Desktop/圣诞总表.xlsx",
+  "expected_sha256": "0fd39f0e9446705ae8d91b7836bfbc1778e7b561e9d7cabfa84f491dfd58b158",
+  "shop": "桐乡市嘉何纺织有限公司",
+  "supplier_url": "https://detail.1688.com/offer/988971318135.html",
+  "products": [
+    {
+      "sku": "CA-SD-25",
+      "note": "红底圣诞松枝星点长方桌布\n140×180cm",
+      "quantity": 15,
+      "image": "evidence/CA-SD-25_product.jpg"
+    },
+    {
+      "sku": "CA-SD-26",
+      "note": "米白底红果碎花长方桌布\n140×180cm",
+      "quantity": 15,
+      "image": "evidence/CA-SD-26_product.jpg"
+    }
+  ]
+}

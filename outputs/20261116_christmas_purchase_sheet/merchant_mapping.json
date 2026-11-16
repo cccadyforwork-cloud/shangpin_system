@@ -1,0 +1,745 @@
+{
+  "batch_id": "distribution-cccady-christmas-2026-11-13",
+  "row_count": 30,
+  "shop_count": 16,
+  "unknown_shop_skus": [],
+  "order_exports_have_images": false,
+  "image_note": "两份订单导出均无嵌入图片、图片URL或超链接。13款Amazon原图URL来自已获取画廊的本地manifest，其余可按evidence_images或1688资料另配。",
+  "groups": {
+    "腾派家居用品厂": [
+      "CA-SDZQ-Ball",
+      "CA-SDCD-Ball",
+      "CA-SDZQ-Snowman",
+      "CA-SDCD-Snowman",
+      "CA-SDZQ-Santa",
+      "CA-SDCD-Santa",
+      "CA-SD-18",
+      "CA-SD-19"
+    ],
+    "首旗纺织源头厂家": [
+      "CA-SD-01"
+    ],
+    "义乌市凯敏": [
+      "CA-SD-02"
+    ],
+    "义乌答诚贸易": [
+      "CA-SD-03"
+    ],
+    "亳庆日用品": [
+      "CA-SD-04"
+    ],
+    "田新虎111325": [
+      "CA-SD-05"
+    ],
+    "豫文针织有限公司": [
+      "CA-SD-06"
+    ],
+    "siazina1111": [
+      "CA-SD-07"
+    ],
+    "桐乡市迪艾纺织品有限公司": [
+      "CA-SD-08"
+    ],
+    "义乌市永晟纺织品有限公司": [
+      "CA-SD-09",
+      "CA-SD-10",
+      "CA-SD-11"
+    ],
+    "堪卟商贸": [
+      "CA-SD-12",
+      "CA-SD-14",
+      "CA-SD-16",
+      "CA-SD-17"
+    ],
+    "义乌市璟途工艺品": [
+      "CA-SD-13"
+    ],
+    "zhenshun2024": [
+      "CA-SD-15"
+    ],
+    "义乌市金泽华贸易": [
+      "CA-SD-20",
+      "CA-SD-21",
+      "CA-SD-22"
+    ],
+    "义乌市海川服饰有限公司": [
+      "CA-SD-23"
+    ],
+    "深圳市鸿彩纺织有限公司": [
+      "CA-SD-24"
+    ]
+  },
+  "rows": [
+    {
+      "workbench_position": 1,
+      "row_id": "CC-XMAS-1688-004",
+      "sku": "CA-SDZQ-Ball",
+      "product_name": "松枝彩球圣诞桌旗（款式6）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1059390456461",
+      "supplier_url": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "桌旗款式6",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 4,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗"
+    },
+    {
+      "workbench_position": 2,
+      "row_id": "CC-XMAS-1688-008",
+      "sku": "CA-SDCD-Ball",
+      "product_name": "松枝彩球圣诞餐垫（款式10）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1059390456461",
+      "supplier_url": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "餐垫款式10",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 8,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗"
+    },
+    {
+      "workbench_position": 3,
+      "row_id": "CC-XMAS-1688-006",
+      "sku": "CA-SDZQ-Snowman",
+      "product_name": "红底雪人圣诞树桌旗（款式15）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1059390456461",
+      "supplier_url": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "桌旗款式15",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 6,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗"
+    },
+    {
+      "workbench_position": 4,
+      "row_id": "CC-XMAS-1688-005",
+      "sku": "CA-SDCD-Snowman",
+      "product_name": "红底雪人圣诞树餐垫（款式3）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1059390456461",
+      "supplier_url": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "餐垫款式3",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 5,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗"
+    },
+    {
+      "workbench_position": 5,
+      "row_id": "CC-XMAS-1688-009",
+      "sku": "CA-SDZQ-Santa",
+      "product_name": "红底圣诞老人祝福桌旗（款式10）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1059390456461",
+      "supplier_url": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "桌旗款式10",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 9,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗"
+    },
+    {
+      "workbench_position": 6,
+      "row_id": "CC-XMAS-1688-007",
+      "sku": "CA-SDCD-Santa",
+      "product_name": "红底圣诞老人祝福餐垫（款式1）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1059390456461",
+      "supplier_url": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "餐垫款式1",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 7,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗"
+    },
+    {
+      "workbench_position": 7,
+      "row_id": "CC-XMAS-004",
+      "sku": "CA-SD-01",
+      "product_name": "一品红金球冬青圣诞桌旗",
+      "shop_name": "首旗纺织源头厂家",
+      "supplier_offer_id": "986840952353",
+      "supplier_url": "https://detail.1688.com/offer/986840952353.html",
+      "variant": "16",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 22,
+        "column": "C",
+        "order_number": "3317193912088002859"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71dMoPZfLuL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-004/image_groups/default/image_references/CA-SD-01-01.jpg",
+      "existing_evidence_images": [],
+      "note": "",
+      "order_export_product_title": "亚马逊跨境新款圣诞节桌旗 厂家直销冬季雪人圣诞老人印花餐桌垫"
+    },
+    {
+      "workbench_position": 8,
+      "row_id": "CC-XMAS-017",
+      "sku": "CA-SD-02",
+      "product_name": "红帽小矮人红果雪花圣诞桌旗",
+      "shop_name": "义乌市凯敏",
+      "supplier_offer_id": "1085353670047",
+      "supplier_url": "https://detail.1688.com/offer/1085353670047.html",
+      "variant": "B",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 23,
+        "column": "C",
+        "order_number": "3317021653002002859"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71xwzfzX7RL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-017/image_groups/default/image_references/CA-SD-02-01.jpg",
+      "existing_evidence_images": [],
+      "note": "",
+      "order_export_product_title": "跨境圣诞桌旗红黑格纹圣诞老人印花节日餐桌装饰布派对桌垫定制款"
+    },
+    {
+      "workbench_position": 9,
+      "row_id": "CC-XMAS-029",
+      "sku": "CA-SD-03",
+      "product_name": "鹿角小矮人绿植圣诞桌旗",
+      "shop_name": "义乌答诚贸易",
+      "supplier_offer_id": "1071174539963",
+      "supplier_url": "https://detail.1688.com/offer/1071174539963.html",
+      "variant": "款式1",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 25,
+        "column": "C",
+        "order_number": "3317203740001212089"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71Glj0dLY4L._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-029/image_groups/default/image_references/CA-SD-03-01.jpg",
+      "existing_evidence_images": [],
+      "note": "",
+      "order_export_product_title": "跨境新款圣诞节桌旗节日装饰餐桌亚麻印花圣诞桌布气氛圣诞装饰品"
+    },
+    {
+      "workbench_position": 10,
+      "row_id": "CC-XMAS-032",
+      "sku": "CA-SD-04",
+      "product_name": "蓝色雪人雪橇雪花圣诞桌旗",
+      "shop_name": "亳庆日用品",
+      "supplier_offer_id": "1094622816315",
+      "supplier_url": "https://detail.1688.com/offer/1094622816315.html",
+      "variant": "L",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 24,
+        "column": "C",
+        "order_number": "3317201292001048868"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71eAzKZqo8L._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-032/image_groups/default/image_references/CA-SD-04-01.jpg",
+      "existing_evidence_images": [],
+      "note": "",
+      "order_export_product_title": "跨境圣诞桌旗平面印花定制节日装饰布蓝色金边雪花餐桌长条巾盖巾"
+    },
+    {
+      "workbench_position": 11,
+      "row_id": "CC-XMAS-050",
+      "sku": "CA-SD-05",
+      "product_name": "复古一品红铃铛圣诞桌旗",
+      "shop_name": "田新虎111325",
+      "supplier_offer_id": "749126065396",
+      "supplier_url": "https://detail.1688.com/offer/749126065396.html",
+      "variant": "款式11",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 26,
+        "column": "C",
+        "order_number": "3317191896090149251"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71DF9gs3esL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-050/image_groups/default/image_references/CA-SD-05-01.jpg",
+      "existing_evidence_images": [],
+      "note": "",
+      "order_export_product_title": "新款跨境圣诞节亚麻印花桌旗桌布亚马逊西餐厅桌子装饰节日桌旗"
+    },
+    {
+      "workbench_position": 12,
+      "row_id": "CC-XMAS-1688-013",
+      "sku": "CA-SD-06",
+      "product_name": "红绿格纹圣诞树桌旗",
+      "shop_name": "豫文针织有限公司",
+      "supplier_offer_id": "1073257381710",
+      "supplier_url": "https://detail.1688.com/offer/1073257381710.html",
+      "variant": "YW369-1",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 13,
+        "column": "C",
+        "order_number": "3316578423002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "2026跨境新款亚麻桌旗圣诞节圣诞树圣诞老人雪花客厅节日装饰桌旗"
+    },
+    {
+      "workbench_position": 13,
+      "row_id": "CC-XMAS-1688-014",
+      "sku": "CA-SD-07",
+      "product_name": "白色蕾丝圣诞树桌旗",
+      "shop_name": "siazina1111",
+      "supplier_offer_id": "1056367651777",
+      "supplier_url": "https://detail.1688.com/offer/1056367651777.html",
+      "variant": "桌旗白色",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 14,
+        "column": "C",
+        "order_number": "3316578387002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "亚马逊跨境新款圣诞蕾丝桌布桌旗长条餐桌布家用节日装饰桌垫盖布"
+    },
+    {
+      "workbench_position": 14,
+      "row_id": "CC-XMAS-1688-015",
+      "sku": "CA-SD-08",
+      "product_name": "深绿烫金铃铛流苏桌旗",
+      "shop_name": "桐乡市迪艾纺织品有限公司",
+      "supplier_offer_id": "1085868101096",
+      "supplier_url": "https://detail.1688.com/offer/1085868101096.html",
+      "variant": "圣诞金铃铛-8CM须边",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 15,
+        "column": "C",
+        "order_number": "3317192148087094060"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "圣诞节桌旗涤棉烫金印花流苏长方形餐桌垫节日派对氛围感装饰桌旗"
+    },
+    {
+      "workbench_position": 15,
+      "row_id": "CC-XMAS-022",
+      "sku": "CA-SD-09",
+      "product_name": "红底圣诞老人雪人圆桌布",
+      "shop_name": "义乌市永晟纺织品有限公司",
+      "supplier_offer_id": "1062897831394",
+      "supplier_url": "https://detail.1688.com/offer/1062897831394.html",
+      "variant": "9021／圆形桌布152×152cm",
+      "shop_evidence": {
+        "type": "user_cart_screenshot",
+        "detail": "用户采购车截图：1688-1062897831394-9021-9020-9072-cart.jpg"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [
+        "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/evidence/1688-1062897831394-9021-9020-9072-cart.jpg"
+      ],
+      "note": "原链接替换品"
+    },
+    {
+      "workbench_position": 16,
+      "row_id": "CC-XMAS-027",
+      "sku": "CA-SD-10",
+      "product_name": "白底圣诞马槽雪景圆桌布",
+      "shop_name": "义乌市永晟纺织品有限公司",
+      "supplier_offer_id": "1062897831394",
+      "supplier_url": "https://detail.1688.com/offer/1062897831394.html",
+      "variant": "9020／圆形桌布152×152cm",
+      "shop_evidence": {
+        "type": "user_cart_screenshot",
+        "detail": "用户采购车截图：1688-1062897831394-9021-9020-9072-cart.jpg"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [
+        "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/evidence/1688-1062897831394-9021-9020-9072-cart.jpg"
+      ],
+      "note": "原链接替换品"
+    },
+    {
+      "workbench_position": 17,
+      "row_id": "CC-XMAS-044",
+      "sku": "CA-SD-11",
+      "product_name": "米色松枝花环圣诞老人圆桌布",
+      "shop_name": "义乌市永晟纺织品有限公司",
+      "supplier_offer_id": "1062897831394",
+      "supplier_url": "https://detail.1688.com/offer/1062897831394.html",
+      "variant": "9072／圆形桌布152×152cm",
+      "shop_evidence": {
+        "type": "user_cart_screenshot",
+        "detail": "用户采购车截图：1688-1062897831394-9021-9020-9072-cart.jpg"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [
+        "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/evidence/1688-1062897831394-9021-9020-9072-cart.jpg"
+      ],
+      "note": "原链接替换品"
+    },
+    {
+      "workbench_position": 18,
+      "row_id": "CC-XMAS-006",
+      "sku": "CA-SD-12",
+      "product_name": "姜饼人圣诞短窗幔",
+      "shop_name": "堪卟商贸",
+      "supplier_offer_id": "994331735959",
+      "supplier_url": "https://detail.1688.com/offer/994331735959.html",
+      "variant": "137×45cm",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 19,
+        "column": "C",
+        "order_number": "3316570323083002859"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/718wVDAiqiL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-006/image_groups/default/image_references/CA-SD-12-01.jpg",
+      "existing_evidence_images": [],
+      "note": "净重按150g",
+      "order_export_product_title": "外贸圣诞节姜饼人窗幔窗帘卡通门帘咖啡帘厨房洗手台橱柜防尘帘"
+    },
+    {
+      "workbench_position": 19,
+      "row_id": "CC-XMAS-012",
+      "sku": "CA-SD-13",
+      "product_name": "圣诞树一品红短窗幔",
+      "shop_name": "义乌市璟途工艺品",
+      "supplier_offer_id": "1072955386670",
+      "supplier_url": "https://detail.1688.com/offer/1072955386670.html",
+      "variant": "12",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 20,
+        "column": "C",
+        "order_number": "3316593830001094060"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/61qh8hl9OgL._AC_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-012/image_groups/default/image_references/CA-SD-13-01.jpg",
+      "existing_evidence_images": [],
+      "note": "净重按150g",
+      "order_export_product_title": "跨境可爱姜饼小镇姜饼人圣诞雪人印花窗幔短款窗帘节日氛围咖啡帘"
+    },
+    {
+      "workbench_position": 20,
+      "row_id": "CC-XMAS-015",
+      "sku": "CA-SD-14",
+      "product_name": "蓝色雪人冬景圣诞短窗幔",
+      "shop_name": "堪卟商贸",
+      "supplier_offer_id": "1090402359157",
+      "supplier_url": "https://detail.1688.com/offer/1090402359157.html",
+      "variant": "IO-610",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 17,
+        "column": "C",
+        "order_number": "3316570323083002859"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71xZgtizp2L._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-015/image_groups/default/image_references/CA-SD-14-01.jpg",
+      "existing_evidence_images": [],
+      "note": "净重按150g",
+      "order_export_product_title": "亚马逊新品帷幔圣诞节日卡通印花节日咖啡帘厨房洗手台橱柜防尘帘"
+    },
+    {
+      "workbench_position": 21,
+      "row_id": "CC-XMAS-023",
+      "sku": "CA-SD-15",
+      "product_name": "驯鹿松树圣诞短窗幔",
+      "shop_name": "zhenshun2024",
+      "supplier_offer_id": "1038033890750",
+      "supplier_url": "https://detail.1688.com/offer/1038033890750.html",
+      "variant": "DL0432",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 21,
+        "column": "C",
+        "order_number": "3316571979113039686"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71SL3+uz9IL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-01.jpg",
+      "existing_evidence_images": [],
+      "note": "净重按150g",
+      "order_export_product_title": "新款跨境2D平面印花窗帘厨房窗帘，可洗，易于安装"
+    },
+    {
+      "workbench_position": 22,
+      "row_id": "CC-XMAS-024",
+      "sku": "CA-SD-16",
+      "product_name": "圣诞老人雪人圣诞树短窗幔",
+      "shop_name": "堪卟商贸",
+      "supplier_offer_id": "1090402359157",
+      "supplier_url": "https://detail.1688.com/offer/1090402359157.html",
+      "variant": "IO-601",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 16,
+        "column": "C",
+        "order_number": "3316570323083002859"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/71Ag+hBSiWL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-024/image_groups/default/image_references/CA-SD-16-01.jpg",
+      "existing_evidence_images": [],
+      "note": "净重按150g",
+      "order_export_product_title": "亚马逊新品帷幔圣诞节日卡通印花节日咖啡帘厨房洗手台橱柜防尘帘"
+    },
+    {
+      "workbench_position": 23,
+      "row_id": "CC-XMAS-043",
+      "sku": "CA-SD-17",
+      "product_name": "圣诞老人雪人驯鹿短窗幔",
+      "shop_name": "堪卟商贸",
+      "supplier_offer_id": "1090402359157",
+      "supplier_url": "https://detail.1688.com/offer/1090402359157.html",
+      "variant": "IO-617",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 18,
+        "column": "C",
+        "order_number": "3316570323083002859"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/81zJvO+PygL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-043/image_groups/default/image_references/CA-SD-17-01.jpg",
+      "existing_evidence_images": [],
+      "note": "净重按150g",
+      "order_export_product_title": "亚马逊新品帷幔圣诞节日卡通印花节日咖啡帘厨房洗手台橱柜防尘帘"
+    },
+    {
+      "workbench_position": 24,
+      "row_id": "CC-XMAS-1688-002",
+      "sku": "CA-SD-18",
+      "product_name": "红色圣诞仿簇绒抱枕套（款式11）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1041168621071",
+      "supplier_url": "https://detail.1688.com/offer/1041168621071.html",
+      "variant": "款式11",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 2,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境圣诞枕套抱枕套圣诞树节日氛围家居装饰仿簇绒靠垫套现货批发"
+    },
+    {
+      "workbench_position": 25,
+      "row_id": "CC-XMAS-1688-003",
+      "sku": "CA-SD-19",
+      "product_name": "绿色圣诞仿簇绒抱枕套（款式3）",
+      "shop_name": "腾派家居用品厂",
+      "supplier_offer_id": "1041168621071",
+      "supplier_url": "https://detail.1688.com/offer/1041168621071.html",
+      "variant": "款式3",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 3,
+        "column": "C",
+        "order_number": "3316575975002002859"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "跨境圣诞枕套抱枕套圣诞树节日氛围家居装饰仿簇绒靠垫套现货批发"
+    },
+    {
+      "workbench_position": 26,
+      "row_id": "CC-XMAS-1688-010",
+      "sku": "CA-SD-20",
+      "product_name": "米色圣诞树绿蝴蝶结抱枕套",
+      "shop_name": "义乌市金泽华贸易",
+      "supplier_offer_id": "1055398964482",
+      "supplier_url": "https://detail.1688.com/offer/1055398964482.html",
+      "variant": "米色圣诞树绿色蝴蝶结",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 10,
+        "column": "C",
+        "order_number": "3317023165002185261"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "万圣节抱枕套批发新款南瓜抱枕套定制亚马逊感恩节沙发装饰靠垫套"
+    },
+    {
+      "workbench_position": 27,
+      "row_id": "CC-XMAS-1688-011",
+      "sku": "CA-SD-21",
+      "product_name": "绿色圣诞树红蝴蝶结抱枕套",
+      "shop_name": "义乌市金泽华贸易",
+      "supplier_offer_id": "1055398964482",
+      "supplier_url": "https://detail.1688.com/offer/1055398964482.html",
+      "variant": "绿色圣诞树红色蝴蝶结",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 11,
+        "column": "C",
+        "order_number": "3317023165002185261"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "万圣节抱枕套批发新款南瓜抱枕套定制亚马逊感恩节沙发装饰靠垫套"
+    },
+    {
+      "workbench_position": 28,
+      "row_id": "CC-XMAS-1688-012",
+      "sku": "CA-SD-22",
+      "product_name": "米色圣诞树红蝴蝶结抱枕套",
+      "shop_name": "义乌市金泽华贸易",
+      "supplier_offer_id": "1070922465510",
+      "supplier_url": "https://detail.1688.com/offer/1070922465510.html",
+      "variant": "米色圣诞树红色蝴蝶结",
+      "shop_evidence": {
+        "type": "1688_order_export",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "sheet": "sheet1",
+        "row": 12,
+        "column": "C",
+        "order_number": "3317023165002185261"
+      },
+      "amazon_original_image_url": "",
+      "amazon_original_image_local": "",
+      "existing_evidence_images": [],
+      "note": "新增采购款",
+      "order_export_product_title": "圣诞节抱枕套批发新款圣诞树抱枕定制亚马逊节日沙发装饰靠垫靠枕"
+    },
+    {
+      "workbench_position": 29,
+      "row_id": "CC-XMAS-098",
+      "sku": "CA-SD-23",
+      "product_name": "红色圣诞老人圣诞树抱枕套4件装",
+      "shop_name": "义乌市海川服饰有限公司",
+      "supplier_offer_id": "1068475508172",
+      "supplier_url": "https://detail.1688.com/offer/1068475508172.html",
+      "variant": "红色圣诞四件套 45×45cm",
+      "shop_evidence": {
+        "type": "user_cart_screenshot",
+        "detail": "同一用户采购车截图下方的抱枕套店铺"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/81ldM+x5lOL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-098/image_groups/default/image_references/CA-SD-23-01.jpg",
+      "existing_evidence_images": [],
+      "note": "采购待确认"
+    },
+    {
+      "workbench_position": 30,
+      "row_id": "CC-XMAS-049",
+      "sku": "CA-SD-24",
+      "product_name": "姜饼人热可可圣诞门挂旗",
+      "shop_name": "深圳市鸿彩纺织有限公司",
+      "supplier_offer_id": "1066360676861",
+      "supplier_url": "https://detail.1688.com/offer/1066360676861.html",
+      "variant": "43／100D涤纶／120×80cm",
+      "shop_evidence": {
+        "type": "user_cart_screenshot",
+        "detail": "用户2026-11-15 03:02采购车截图"
+      },
+      "amazon_original_image_url": "https://m.media-amazon.com/images/I/81CiN-xM+iL._AC_SL1200_.jpg",
+      "amazon_original_image_local": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-049/image_groups/default/image_references/CA-SD-24-01.jpg",
+      "existing_evidence_images": [],
+      "note": "实采120×80cm"
+    }
+  ]
+}

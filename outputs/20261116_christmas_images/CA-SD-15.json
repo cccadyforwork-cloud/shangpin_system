@@ -1,0 +1,30 @@
+{
+  "id": "CC-XMAS-023",
+  "sku": "CA-SD-15",
+  "asin": "B0HDJ1VCWH",
+  "name": "驯鹿松树圣诞短窗幔",
+  "url": "https://www.amazon.com/dp/B0HDJ1VCWH?ie=UTF8&ASIN=B0HDJ1VCWH&s=bazaar",
+  "urls": [
+    "https://m.media-amazon.com/images/I/71SL3+uz9IL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71LmYXnP7oL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71Evrxrb3bL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71eekdE6tKL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/719aYeto5QL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71jFYa0eX2L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71cyQpXST2L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71zaOTPq4+L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71Jqmuf1xfL._AC_SL1200_.jpg"
+  ],
+  "files": [
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-01.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-02.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-03.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-04.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-05.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-06.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-07.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-08.jpg",
+    "data/distribution_workbench/files/distribution-cccady-christmas-2026-11-13/CC-XMAS-023/image_groups/default/image_references/CA-SD-15-09.jpg"
+  ],
+  "preview": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_images/CA-SD-15-references.jpg"
+}

@@ -4,6 +4,7 @@ from pathlib import Path
 
 from .paths import CONFIG_DIR, OUTPUTS_DIR
 from .listing_rules import validate_listing_row
+from .sku_rules import contains_han
 from .workbook_io import REQUIRED_CORE_FIELDS, read_intake_rows
 
 
@@ -153,6 +154,15 @@ def validate_intake(path):
 
     for row in rows:
         row_number = row.get("_row_number")
+        for sku_field in ("sku", "parent_sku"):
+            if contains_han(row.get(sku_field)):
+                findings.append({
+                    "severity": "error",
+                    "row": row_number,
+                    "field": sku_field,
+                    "message": f"{sku_field} 不能包含汉字。",
+                    "fix": "人工改为不含汉字的 SKU；字母、数字和符号均可使用。",
+                })
         route = _lower(row.get("route"))
         brand = _text(row.get("brand"))
         manufacturer = _text(row.get("manufacturer"))

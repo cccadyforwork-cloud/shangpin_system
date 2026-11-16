@@ -48,6 +48,8 @@ python3 run.py batch-fast-prelist <批量任务JSON>
 
 所有新建上品路线统一使用 `店铺前缀-产品名-变体属性`：1店前缀为 `TTCA-`，2店及其他店铺为 `CA-`；产品名最多取 `product_name` 前两个英文单词，每个单词首字母大写、其余小写，两个单词直接拼接且中间不加横线；父体不添加 `-P` 或 `-PARENT`。数量后缀统一使用 `2P`、`4P`，计量单位小写，例如 Parent `CA-ToolSharpener`，Child `CA-ToolSharpener-2P`、`CA-StorageHook-6mm`。普通属性按首字母大写拼接，混色 SKU 去掉连接符直接拼接，例如 `CA-GlassBeads-DarkGreen`、`CA-MopPad-GreenWhite-2P`。显式 `parent_sku` / `child_sku` / variant `sku` 仍作为人工覆盖；已有、供应商明确提供或已上传的 SKU 不自动改名。
 
+所有父体、子体及单链接 SKU 不得包含汉字；字母、数字和符号均可使用，不限定为 ASCII。显式或既有 SKU 如含汉字，不自动改名，草稿生成和上传模板自检须报错并要求人工修正。
+
 批量快速路线未显式提供 `base_title` 时，标题以竞品页面的 Product Title 为底稿，保持标题前部和中部关键词顺序，只在标题末尾添加或删除 3–5 个英文单词，避免整段原样复制。显式 `base_title` 仍作为人工覆盖；标题长度、禁用词、变体属性和其他现有自检规则继续生效，正式 `auto-fill` 不受影响。
 
 ## 输出文件命名规则
