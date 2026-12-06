@@ -1,0 +1,80 @@
+{
+  "source_project_id": "P-20e72a2ce0dd",
+  "source_project_revision": 7,
+  "project_name": "户外照明头灯",
+  "product_name": "户外照明头灯",
+  "owner": "cccady",
+  "store": "2店",
+  "parent_sku": "CA-Headlamp",
+  "children": [
+    {
+      "sku": "CA-Headlamp-1",
+      "set_count": 1,
+      "cost_cny": 5.45,
+      "shipping_fee_usd": 0.88,
+      "break_even_price_usd": 1.95,
+      "list_price": 4.03,
+      "haul_price": 4.03,
+      "variant_label": "T21／14500 电池",
+      "model": "T21",
+      "battery_form_factor": "14500",
+      "supplier_sku_id": "5164732921991",
+      "package_cm": [
+        10.2,
+        7.3,
+        6.8
+      ],
+      "package_weight_g": 110,
+      "batteries_included": "Yes",
+      "battery_installation_source": "随货装在灯内",
+      "battery_capacity_mah": 400,
+      "supplier_listed_voltage_range_v": [
+        3.7,
+        4.2
+      ],
+      "item_cm": [
+        9.5,
+        5.7,
+        5
+      ],
+      "item_weight_g": 85,
+      "battery_installation_confirmed_by_user": true,
+      "warranty_description": "No Warranty",
+      "warranty_confirmed_by_user": true,
+      "battery_review": {
+        "supplier_confirmed_capacity_mah": 400,
+        "supplier_listed_voltage_range_v": [
+          3.7,
+          4.2
+        ],
+        "provisional_chemistry": "Lithium Ion",
+        "provisional_cell_count": 1,
+        "provisional_nominal_voltage_v": 3.7,
+        "provisional_energy_wh": 1.48,
+        "provisional_transport_un_id": "UN3481",
+        "missing_required_field": "Battery Weight (g)",
+        "same_spec_reference_not_batch_evidence": "https://cdn1.midocean.com/document/test-un38-3/mo2210-test-un38-3.pdf#page=3",
+        "transport_reference": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf#page=20",
+        "battery_weight_estimate_g": 16,
+        "weight_status": "预估，待实重确认"
+      }
+    }
+  ],
+  "purchase_source": {
+    "purchase_link": "https://detail.1688.com/offer/670875319178.html",
+    "supplier_name": "义乌市启传电器有限公司",
+    "offer_id": "670875319178",
+    "source_html_path": "/Users/admin/Documents/GitHub/shangpin_system/data/projects/20261206_户外照明头灯/03_产品详情页/1688商品详情.html",
+    "source_sha256": "1f6212c3cf026b30a251d4539994dec29a44ce3a160c12d2f3e5b0ad33979b19",
+    "variant_confirmed_from": "用户提供的已发货采购订单截图",
+    "unbranded_confirmed_by_user": true,
+    "variant_spec_image": "https://cbu01.alicdn.com/img/ibank/O1CN01ZlRs7z1IjzNaaolol_!!2211441960930-0-cib.jpg",
+    "supplier_detail_url": "https://itemcdn.tmall.com/1688offer/icoss17247938109994b13382d0a150"
+  },
+  "pricing_source": {
+    "name": "SKU定价.csv",
+    "price_status": "S1 建议售价，配送费需按实际选款复核"
+  },
+  "received_at": "2026-12-06T19:52:05",
+  "source_html": "03_产品详情页/1688商品详情.html"
+}

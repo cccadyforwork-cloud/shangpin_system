@@ -1,0 +1,20 @@
+{
+  "product_name": "户外照明头灯",
+  "store_ops_source_project_id": "P-20e72a2ce0dd",
+  "store_ops_source_revision": 7,
+  "status": "needs_manual_fix",
+  "updated_at": "2026-12-06T20:26:58",
+  "workbench_store": "2店",
+  "source_template": "05_模版原件/FLASHLIGHT.xlsm",
+  "workbench_note": "已同步 S1 P-20e72a2ce0dd 版本 7、FLASHLIGHT 原件和产品资料。2 店，cccady，Haul Generic Variation，品牌填 Generic，灯体和包装无品牌经用户确认。模板品牌下拉仅列 WESWOO。T21／14500（黑色），采购价 ¥5.45，S1 建议售价 $4.03、预估配送费 $0.88。包装 10.2 × 7.3 × 6.8 cm、110 g；本体按该选款图 9.5 × 5.7 × 5 cm、85 g；详情正文标注 9.5 × 6 × 6 cm、90 g，需实测时以到货为准。用户确认电池随货装在灯内，无质保。供应链接确认内置 14500，400 mAh，页面标注 3.7–4.2 V；草稿初判 Lithium Ion、1 节，3.7 V 标称时 1.48 Wh，运输暂填 UN3481。待向该供应商核对本批电芯化学类型、标称电压、单颗电芯净重（g），并索取匹配的 UN 38.3 测试摘要或运输鉴定。Battery Weight 16 g 为同规格 14500（3.7 V／400 mAh）电芯的参考预估。正式 V1 须替换为供应商确认的本批单颗电芯实际净重。Battery Weight 草稿预估 16 g；待供应商确认本批 14500 单颗电芯净重及草稿暂填的化学类型、标称电压和 UN3481。 V1 已生成并同步。预估版。父体、子体 Battery Weight 均暂填 16 g，批注标明预估。供应商确认本批实际净重后生成 V2。\n2026-12-06 已用 WPS 打开 V1，复核 Template 第 7、8 行，未发现必填红框。程序全列扫描 0 项。16 g 仍为预估，待供应商确认实重后生成 V2。",
+  "workbench_owner": "cccady",
+  "latest_draft": "03_产品详情页/户外照明头灯_产品资料.xlsx",
+  "sku_count": 2,
+  "blocked_reason": "V1 已归档为预估版。供应商确认电芯实际净重和暂填电芯参数后生成 V2。",
+  "latest_template": "05_填表版本/户外照明头灯V1.xlsx",
+  "template_error_count": 0,
+  "written_field_count": 113,
+  "version_notes": {
+    "V1": "预估版。父体、子体 Battery Weight 均暂填 16 g，批注标明预估。供应商确认本批实际净重后生成 V2。\n2026-12-06 已用 WPS 打开 V1，复核 Template 第 7、8 行，未发现必填红框。程序全列扫描 0 项。16 g 仍为预估，待供应商确认实重后生成 V2。"
+  }
+}
