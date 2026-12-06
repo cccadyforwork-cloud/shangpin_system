@@ -30,6 +30,15 @@ class OwnerGitGuardGitTest(unittest.TestCase):
                     owner_git_guard.git(Path("/tmp/repo"), "ls-remote", "origin")
         self.assertEqual(run.call_count, 2)
 
+    def test_large_fetch_has_a_longer_timeout_and_reports_safe_recovery(self):
+        timeout = owner_git_guard.subprocess.TimeoutExpired(['git', 'example-secret'], 600)
+        with patch.object(owner_git_guard.subprocess, 'run', side_effect=timeout) as run:
+            with self.assertRaisesRegex(owner_git_guard.GuardError, 'run git fetch origin') as raised:
+                owner_git_guard.git(Path('/tmp/repo'), 'fetch', 'origin')
+        run.assert_called_once()
+        self.assertEqual(run.call_args.kwargs['timeout'], 600)
+        self.assertNotIn('example-secret', str(raised.exception))
+
     def test_does_not_retry_authentication_error_or_expose_details(self):
         failed = SimpleNamespace(returncode=128, stdout="", stderr="secret credential: Repository not found")
         with patch.object(owner_git_guard.subprocess, "run", return_value=failed) as run:

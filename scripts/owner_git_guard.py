@@ -63,10 +63,17 @@ def git(repo, *args, optional=False):
     executable = '/usr/bin/git' if sys.platform == 'darwin' and Path('/usr/bin/git').is_file() else 'git'
     command = [executable, '-C', str(repo), *args]
     attempts = 2 if args[0] in ('ls-remote', 'fetch') else 1
+    # A fetch may need several minutes to download a large pack from main.
+    timeout = 600 if args[0] == 'fetch' else 90
     for attempt in range(attempts):
-        result = subprocess.run(command, text=True, encoding='utf-8', errors='replace',
-                                capture_output=True, timeout=90, env=env,
-                                creationflags=0x08000000 if os.name == 'nt' else 0)
+        try:
+            result = subprocess.run(command, text=True, encoding='utf-8', errors='replace',
+                                    capture_output=True, timeout=timeout, env=env,
+                                    creationflags=0x08000000 if os.name == 'nt' else 0)
+        except subprocess.TimeoutExpired:
+            recovery = ('; run git fetch origin to finish downloading, then retry'
+                        if args[0] == 'fetch' else '; check GitHub access and retry')
+            raise GuardError(f'Git check timed out: {args[0]} after {timeout} seconds' + recovery) from None
         if result.returncode == 0 or not _transient_network_error(result.stderr) or attempt == attempts - 1:
             break
         time.sleep(1)
@@ -267,7 +274,7 @@ def audit(root, module_ids):
                        hooks_path=output(repo, 'config', '--local', '--get', 'core.hooksPath', optional=True))
             row['status'] = ('empty-remote' if not latest else 'uncommitted-work' if dirty
                              else 'verified-latest' if head == latest else 'not-current-main')
-        except (GuardError, subprocess.TimeoutExpired) as error:
+        except GuardError as error:
             row.update(status='blocked', error=str(error))
         result['modules'].append(row)
     result['all_repositories_current_and_clean'] = all(row['status'] == 'verified-latest' for row in result['modules'])
@@ -313,6 +320,6 @@ def main():
 if __name__ == '__main__':
     try:
         sys.exit(main())
-    except (GuardError, subprocess.TimeoutExpired) as error:
+    except GuardError as error:
         print('OWNER-GIT-GUARD: ' + str(error), file=sys.stderr)
         sys.exit(1)
