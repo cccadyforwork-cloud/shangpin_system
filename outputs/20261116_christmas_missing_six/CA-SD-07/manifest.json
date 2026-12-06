@@ -1,0 +1,96 @@
+{
+  "sku": "CA-SD-07",
+  "tool": "built-in image_gen",
+  "reference_source": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-07.png",
+  "product_description": "ONE long narrow translucent WHITE lace table runner. Fine open mesh with repeated opaque white fir-tree silhouettes in staggered rows and rounded scalloped borders on all sides. Show the table visible through the genuine lace mesh. NO green fabric, no printed red motifs, no tassels, no pompoms, no thick opaque backing. Preserve the exact tree-and-scallop lace construction.",
+  "dimensions_cm": {
+    "length": 183,
+    "width": 33
+  },
+  "dimensions_evidence": "User confirmed CA-SD-07 33×183cm in conversation.",
+  "pack_count": 1,
+  "files": [
+    {
+      "index": 1,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-07/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-24f91649-eccc-4020-8ab4-55edae5df674.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "45f1e17d3f4ceb86a20a3424ab1fb4cd0088217f571c29fee94d95035114c906",
+      "qa": "Single translucent white tree lace runner, true mesh and scallops, obvious lit decorated tree and wreath, no text.",
+      "status": "passed"
+    },
+    {
+      "index": 2,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-07/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-a973861f-29dc-4683-9817-705dae640b68.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "9b2150221d7faf0c87f4298fbbe098a0139de2dd7b96b960a17518675a0b1c81",
+      "qa": "Three truthful white lace mesh/scallop callouts, same translucent product, restrained exact labels, visible Christmas tree and wreath.",
+      "status": "passed"
+    },
+    {
+      "index": 3,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-07/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-833eeae9-52c5-40fd-b675-50d721767b41.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "e3efb3419d97c3b165c40a9dbb5c83680d6aa117445dcb85fbaebb95760715a1",
+      "qa": "Portrait fourcapsule scenes are distinct dining/sideboard/console/coffee table, all festive, mesh remains transparent.",
+      "status": "passed"
+    },
+    {
+      "index": 4,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-07/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-ad3cfa27-8b69-4d76-a6c9-3158f5759cb9.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "743b1cd04afc4771a4dc7b66f84f72580ea2217e0ebe63203dff111db39bf4f8",
+      "qa": "White tree lace and true open mesh details, clear scalloped edge, three short labels only, no dimensions.",
+      "status": "passed"
+    },
+    {
+      "index": 5,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-07/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-fc4b15e6-f767-4909-b642-e514287abeb0.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "2b486be3864107c1e3389ea7718ee40fe9d74c470ab14a163d3d0400f1678e58",
+      "qa": "Complete narrow scalloped lace runner isolated on white; open mesh and trees remain, no props or text.",
+      "status": "passed"
+    },
+    {
+      "index": 6,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-07/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-6e59fb9d-0481-4685-8132-8969d25f1f84.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "94e04932a62e2e1f3fe2fc8d32b94e61b978a90df0465e82ff9cc0234716e852",
+      "qa": "Exact183cm72.05in by33cm12.99in, one runner, no packaging values, entire white lace shown.",
+      "status": "passed"
+    }
+  ],
+  "qa": {
+    "1": "Single translucent white tree lace runner, true mesh and scallops, obvious lit decorated tree and wreath, no text.",
+    "2": "Three truthful white lace mesh/scallop callouts, same translucent product, restrained exact labels, visible Christmas tree and wreath.",
+    "3": "Portrait fourcapsule scenes are distinct dining/sideboard/console/coffee table, all festive, mesh remains transparent.",
+    "4": "White tree lace and true open mesh details, clear scalloped edge, three short labels only, no dimensions.",
+    "5": "Complete narrow scalloped lace runner isolated on white; open mesh and trees remain, no props or text.",
+    "6": "Exact183cm72.05in by33cm12.99in, one runner, no packaging values, entire white lace shown."
+  },
+  "completed": true,
+  "verification_scope": "Manually compared each output to original visible product, count, outline, color, motif family, trim, text and dimensions. Generative reconstruction is not a pixel-exact reproduction."
+}

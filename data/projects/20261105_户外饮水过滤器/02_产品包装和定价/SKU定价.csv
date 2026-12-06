@@ -1,3 +1,6 @@
 ﻿SKU,角色,是否当前必需,款式,成本 CNY,预估配送费 USD,保本价 USD,建议售价 USD,定价待核对
 CA-WaterFilter,parent,否,,14.4,1.77,5.18,8.24,否
-CA-WaterFilter-S1,child,是,,14.4,1.77,5.18,8.24,否
+CA-WaterFilter-S1,child,否,,14.4,1.77,5.18,8.24,否
+CA-WaterFilter-S2,child,是,S2 硅胶延长管单套装,14.4,,,8.24,否
+CA-WaterFilter-S2-2,child,是,S2 硅胶延长管 2 件装,15,2.6,,12.99,否
+CA-WaterFilter-S2-3,child,是,S2 硅胶延长管 3 件装,30,2.6,,17.99,否

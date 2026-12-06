@@ -1,0 +1,96 @@
+{
+  "sku": "CA-SD-27",
+  "tool": "built-in image_gen",
+  "reference_source": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_25_27/evidence/CA-SD-27_product.jpg",
+  "product_description": "ONE rectangular burgundy-red tablecloth, NOT a runner. Rich red field scattered with fine white/cream and gold snowflakes and tiny stars. Along the perimeter a band of green, cream and golden slender evergreen trees, some with tiny ornaments, above a delicate cream dotted hemline. Preserve this exact red snow-dot pine-tree print, NOT poinsettia or broad white decorative border of another product. Thin smooth printed fabric, straight stitched hem, no tassels.",
+  "dimensions_cm": {
+    "length": 180,
+    "width": 140
+  },
+  "dimensions_evidence": "Exact saved1688 HTML offer988971318135 selected防水款-红底雪点松针, metadata in outputs/20261116_christmas_25_27/evidence/metadata.json,140×180cm.",
+  "pack_count": 1,
+  "files": [
+    {
+      "index": 1,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-27/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-549daf6f-2729-493e-9c57-12e2f75119ac.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "4591cc3565dde4cdcd32052a440a042590b97fd0223daf50e14aebd8be96bc5e",
+      "qa": "Single red snowflake pineborder rectangular cloth, correct27art not25; natural new Christmasroom with decorated tree and wreath, no text.",
+      "status": "passed"
+    },
+    {
+      "index": 2,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-27/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-27ce8e39-e76c-48c4-9df0-4cb5cf68e37f.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "433cddb4e915bddd60b1a751e1bea8997d5d8a3ebeec2c95bacff6dd1cbaec7d",
+      "qa": "Correct27 snowflake pineprint and straighthem callouts; no fabricated performance; mainChristmas scene and three detail circles.",
+      "status": "passed"
+    },
+    {
+      "index": 3,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-27/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-cba3f386-de45-4405-b6ba-2e4bd1189b6b.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "10ec8b45191153773429081139ee6347986c1973a54a5fa1854806bd8656a756",
+      "qa": "Portrait main cloth and four distinct Christmas settings, correctred snowflake pineborder, one complete cloth per setting.",
+      "status": "passed"
+    },
+    {
+      "index": 4,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-27/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-7e59596a-5b8a-4af4-bcfb-94a918032c13.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "8ed986cf20cad87f2cc15e5aa57e865648a4af11b5c9bd3152511c29b23ed385",
+      "qa": "Correct red pineborder printed cloth and stitched hem closeups; blurred but unmistakable Christmas tree wreath, only three short labels, no parameters.",
+      "status": "passed"
+    },
+    {
+      "index": 5,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-27/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-5cb11b77-0b0d-4a95-a9ea-fe41498c643b.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "0a92fddd3da48d906e5e206290326a581c7ad3fa14c25766a560f7ff26dfc45a",
+      "qa": "One full flat rectangular red snowflake pineborder cloth isolated on white, allcorners and hem visible, no props/table/text.",
+      "status": "passed"
+    },
+    {
+      "index": 6,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-27/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-03cd39ab-786b-4a6f-9c26-44565c18ee45.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "edf77aedc118af9e5f665a04a7e2b625550bce2136dc2ecb1ce7bbb2515ddf54",
+      "qa": "Exact180cm70.87in by140cm55.12in labels and accurate rectangle proportion; one27cloth, no misleading specs.",
+      "status": "passed"
+    }
+  ],
+  "qa": {
+    "1": "Single red snowflake pineborder rectangular cloth, correct27art not25; natural new Christmasroom with decorated tree and wreath, no text.",
+    "2": "Correct27 snowflake pineprint and straighthem callouts; no fabricated performance; mainChristmas scene and three detail circles.",
+    "3": "Portrait main cloth and four distinct Christmas settings, correctred snowflake pineborder, one complete cloth per setting.",
+    "4": "Correct red pineborder printed cloth and stitched hem closeups; blurred but unmistakable Christmas tree wreath, only three short labels, no parameters.",
+    "5": "One full flat rectangular red snowflake pineborder cloth isolated on white, allcorners and hem visible, no props/table/text.",
+    "6": "Exact180cm70.87in by140cm55.12in labels and accurate rectangle proportion; one27cloth, no misleading specs."
+  },
+  "completed": true,
+  "verification_scope": "Manually compared each output to original visible product, count, outline, color, motif family, trim, text and dimensions. Generative reconstruction is not a pixel-exact reproduction."
+}

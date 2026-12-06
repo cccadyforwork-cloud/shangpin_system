@@ -1,0 +1,16 @@
+{
+  "product_name": "户外饮水过滤器硅胶延长管",
+  "workbench_owner": "cccady",
+  "workbench_store": "1店",
+  "status": "ready_for_upload",
+  "latest_template": "05_填表版本/户外饮水过滤器硅胶延长管1店V2.xlsx",
+  "sku_count": 4,
+  "notes": "1 店 V1 已由用户确认上传成功；V2 新增 2/3 套装数量变体，待上传。",
+  "workbench_note": "1店；V1 已由用户确认上传成功。V2 以 V1 为上一版：父体 TTCA-WaterFilter；原子体 TTCA-WaterFilter-S2（1 pack，$8.24）；新增 TTCA-WaterFilter-S2-2（2 pack，$13.99）和 TTCA-WaterFilter-S2-3（3 pack，$18.99）。变体主题 NUMBER_OF_ITEMS；V2 自检 0 个问题，待上传。",
+  "version_notes": {
+    "V1": "原有 1 店模板，父体 TTCA-WaterFilter、子体 TTCA-WaterFilter-S2；用户确认此前上传成功。2026-12-04 从 outputs 归档补录进商品工作台，未修改表格内容。",
+    "V2": "以 1 店已上传的 V1 为基准新增 TTCA-WaterFilter-S2-2、TTCA-WaterFilter-S2-3；对应每单 2/3 支现有 S2 套装。变体主题 NUMBER_OF_ITEMS，展示名 1 pack/2 pack/3 pack。父体和原子体 Partial Update，新增两个子体 Full Update；2/3 套装售价分别 $13.99/$18.99，其他字段与 2 店 V5 对应行一致。模板自检 0 个问题；V2 待上传。"
+  },
+  "updated_at": "2026-12-04T03:21:15",
+  "template_error_count": 0
+}

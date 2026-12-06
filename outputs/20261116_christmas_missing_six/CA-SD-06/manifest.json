@@ -1,0 +1,96 @@
+{
+  "sku": "CA-SD-06",
+  "tool": "built-in image_gen",
+  "reference_source": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-06.png",
+  "product_description": "ONE long narrow red tartan table runner, deep red and gold plaid crossed with fine green lines; dark green border with small white snowflakes and white dot inner line; large realistic printed Christmas tree near each pointed triangular end, red fluffy pompom on each pointed tip. Flat printed polyester fabric, not embroidery, preserve all motif colors and scale. Both tips must have the same consistent design.",
+  "dimensions_cm": {
+    "length": 183,
+    "width": 33
+  },
+  "dimensions_evidence": "User confirmed CA-SD-06 33×183cm in conversation.",
+  "pack_count": 1,
+  "files": [
+    {
+      "index": 1,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-06/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-14e42832-99aa-4587-abce-cf7592e85352.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "d57163d433dfa3101bb777dd766ab2eb53b28412857c981f08c3f8135094c0fc",
+      "qa": "Exact plaid, tree, pointed end and pompom retained; obvious lit tree and wreath; no text.",
+      "status": "passed"
+    },
+    {
+      "index": 2,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-06/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-741dfdf9-de94-440a-bc5b-81f687b75d0b.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "b1b8a3b14669cd2f5f513b131a2eb632cd467e7a73feaa93004d2b64282b41e0",
+      "qa": "Three factual detail circles and clear Christmas tree; same plaid, tree, green snowflake border and pompom.",
+      "status": "passed"
+    },
+    {
+      "index": 3,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-06/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-336354ac-db82-4f88-92c8-b9f93881924b.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "c35436a156478cd18f9a63d11d5cf0fe71917923935ff473a39d1fb0d4a88506",
+      "qa": "Portrait poster with four different Christmas use scenes, accurate runner pattern and one item per scene.",
+      "status": "passed"
+    },
+    {
+      "index": 4,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-06/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-cb30d4f4-2061-48cf-a425-164066551345.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "dc6c5c1aea5e43a38c5ebd32fd9a388771159669ad407f213b29985f9688d25b",
+      "qa": "Actual plaid weave and pompom detail closeups; clear festive background; no dimensions or invented claims.",
+      "status": "passed"
+    },
+    {
+      "index": 5,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-06/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-a803d412-99ce-4f0e-84ba-55394b235323.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "2616ca6faa4e8d9dd3daf2c823012a2463f584d9cd2d12814067203db7b6a68d",
+      "qa": "Single complete narrow runner on white, both pointed tips and pompoms, no text or props; long proportion preserved.",
+      "status": "passed"
+    },
+    {
+      "index": 6,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-06/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-8e66109a-c5a4-47a2-9d48-dfbcea8ce2fe.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "9b99098138bff1715bba01ad5e3f798d48c4f2f680d492679f10ca676c22c0d7",
+      "qa": "Exact183cm72.05in by33cm12.99in, count1, narrow complete runner, no packaging dimensions.",
+      "status": "passed"
+    }
+  ],
+  "qa": {
+    "1": "Exact plaid, tree, pointed end and pompom retained; obvious lit tree and wreath; no text.",
+    "2": "Three factual detail circles and clear Christmas tree; same plaid, tree, green snowflake border and pompom.",
+    "3": "Portrait poster with four different Christmas use scenes, accurate runner pattern and one item per scene.",
+    "4": "Actual plaid weave and pompom detail closeups; clear festive background; no dimensions or invented claims.",
+    "5": "Single complete narrow runner on white, both pointed tips and pompoms, no text or props; long proportion preserved.",
+    "6": "Exact183cm72.05in by33cm12.99in, count1, narrow complete runner, no packaging dimensions."
+  },
+  "completed": true,
+  "verification_scope": "Manually compared each output to original visible product, count, outline, color, motif family, trim, text and dimensions. Generative reconstruction is not a pixel-exact reproduction."
+}

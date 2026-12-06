@@ -5,9 +5,11 @@
 上品填表长期规则：上传报错后的修正版，父体和全部子体一律用 `Create or Replace (Full Update)`；普通后续版本才按上一版 SKU 比较，已存在 SKU 用 `Edit (Partial Update)`，新增 SKU 用 `Create or Replace (Full Update)`。所有路线遵循 `PROJECT_RULES.md` 和 `app/listing_action.py`；缺少上一版基准时先补齐。
 
 SQUEEGEE 上传反馈确认子体必填 Generic Keyword、Handle Material、Blade Material、Product Compliance Certificate；填写材质须对应实际选款，不能套用其他手柄款。上传前按 `app/template_validator.py` 自检。
-WATER_PURIFICATION_UNIT 上传反馈确认子体需填写 Special Features、Capacity 及单位、Purification Method、Container Type，以及商品本体长、宽、高三组数值及单位（V2 的 99022 确认不能只补长度）；须用实际产品资料，明确区分过滤寿命与容器容量、商品本体与包装尺寸。Container Type 应取模板有效值，并记录分类选择与套装实际包含物。
+WATER_PURIFICATION_UNIT 上传反馈确认子体需填写 Included Components、Special Features、Capacity 及单位、Purification Method、Container Type，以及商品本体长、宽、高三组数值及单位（V2 的 99022 确认不能只补长度）；须用实际产品资料，明确区分过滤寿命与容器容量、商品本体与包装尺寸。Included Components 和 Container Type 应取当前模板有效值，并记录分类选择与套装实际包含物；不能把可选配件写成随货部件。
 
 Listing 文案新规则：Item Name 不超过 75 字符，Item Highlight 不超过 125 字符；父体可填写概括全部子体的亮点，父体标题不强制写“多色可选”或“多款式可选”。
+
+上品模板的子体包装长、宽、高和包装重量按已确认的配送费档位，从 `config/logistics_tiers.json` 取对应默认值并换算为 Inches / Pounds；同档位子体必须一致。若旧版 Item Weight 也由原档位默认重量生成，改档位时同步更新，不保留旧档位数值。商品本体尺寸和有独立实测依据的本体重量须另行区分。2027 搞怪狗狗挂历的旧子体及 Vintage、Men、Cow 三个新增子体均按 $1.77 的 `4_8_oz` 档位。
 
 新建上品 SKU 统一规则：1店使用 `TTCA-`，2店及其他店铺使用 `CA-`；英文品名段最多两个词、各词首字母大写并直接拼接；父体不加 `-P`/`-PARENT`；子体在同一品名段后追加变体，数量使用 `2P`/`4P`、计量单位小写、混色直接拼接。正式 `auto-fill` 与批量快速路线共用 `app/sku_rules.py`。已有、供应商明确提供或已上传 SKU 不自动改名。
 

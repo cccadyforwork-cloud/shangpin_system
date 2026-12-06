@@ -1,0 +1,114 @@
+{
+  "products": 20,
+  "new_images": 120,
+  "all_copies_identical": true,
+  "all_jpegs_readable": true,
+  "download_verification_file": "download_verification.json",
+  "round_tablecloth_detail_review": [
+    "CA-SD-09",
+    "CA-SD-10",
+    "CA-SD-11"
+  ],
+  "records": [
+    {
+      "sku": "CA-SDZQ-Ball",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SDCD-Ball",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SDZQ-Snowman",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SDCD-Snowman",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SDZQ-Santa",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SDCD-Santa",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-06",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-07",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-08",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-09",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-10",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-11",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-18",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-19",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-20",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-21",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-22",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-25",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-26",
+      "jpeg_count": 6,
+      "copies_verified": true
+    },
+    {
+      "sku": "CA-SD-27",
+      "jpeg_count": 6,
+      "copies_verified": true
+    }
+  ]
+}

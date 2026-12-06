@@ -1,0 +1,162 @@
+{
+  "sku": "CA-SDZQ-Snowman",
+  "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+  "product_kind": "table runner",
+  "quantity": 1,
+  "actual_size_cm": "183 x 33 cm",
+  "actual_size_in": "72.05 x 12.99 in",
+  "dimension_evidence": {
+    "template": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/outputs/grouped/二店_圣诞桌旗餐垫三组父子体V3.xlsm",
+    "technical_field": "item_length_width length/width Inches, number_of_items=1,item_package_quantity=1",
+    "supplier_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html"
+  },
+  "generation_method": "builtin image_gen, one independent call per asset",
+  "prompts": [
+    {
+      "name": "01_lifestyle",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare composition. Show ONE table runner in a clearly different real warm neutral dining room from the reference. Lay the long runner along the center of a wood dining table, most of the length and both scalloped long edges visible, ends draping naturally; no placemats. Include an unmistakable actual decorated Christmas tree with baubles and warm string lights plus a subtle garland or wreath in the background. Product must remain the main focal point. No added text or dimension marks.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/01_lifestyle.png"
+    },
+    {
+      "name": "02_features",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare clean product feature graphic on warm ivory. One large accurate complete table runner hero plus exactly three genuine circular close-up crops showing this same product's printed artwork, visible weave and scalloped finished edge. Small fine dark evergreen labels only: \"Printed Design\", \"Fabric Texture\", \"Scalloped Edge\". Detail crops must faithfully correspond to real details on the product, not invented functions. A very subtle real festive bokeh backdrop may appear behind hero. No size, weight, rulers or performance claims.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/02_features.png"
+    },
+    {
+      "name": "03_scenarios",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nVertical 2:3 editorial poster. Top area: ONE accurate prominent table runner product and short heading \"Everyday Use\". Lower area: exactly FOUR narrow tall rounded capsule photo panels arranged side by side horizontally. Each panel shows this SAME single table runner used naturally in a different believable setting: festive dining table, breakfast nook, sideboard display, covered indoor holiday gathering table. Each panel must contain obvious actual Christmas tree/garland/wreath/stringlight props separate from the product print, while product design remains identifiable and same scale. Each panel has a single long runner and NO placemats. Calm ivory background, restrained evergreen heading, plenty of clean space. No other labels, no dimensions.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/03_scenarios.png"
+    },
+    {
+      "name": "04_details",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare tactile-detail graphic. Faded softly defocused Christmas dining-room scene as background with unmistakable tree baubles, string lights or wreath. Foreground: large truthful macro view of this table runner's printed fabric and one smaller corresponding complete product view; show realistic textile weave and scalloped edge, not painted plastic or thick upholstery. Only two tiny English labels: \"Fabric Texture\" and \"Print Detail\". No invented test graphics, dimensions, inch/cm/lb/weight or numerical parameters.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/04_details.png"
+    },
+    {
+      "name": "05_white",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare Amazon catalog image on absolutely pure solid white background #FFFFFF. Show ONLY exactly ONE complete table runner, straight flat top-down natural product photography, no scene, no props, no utensils, no tree, no hands, no packaging, no overlay text, no logo or watermark. Product long edge occupies about 85% of image width with all edges fully visible, faithful 183:33 long narrow aspect ratio. Rotate runner horizontally, preserve artwork orientation printed on the textile. Preserve existing printed greeting if part of product. Minimal soft grounding shadow only.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/05_white.png"
+    },
+    {
+      "name": "06_size",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare clean accurate product size diagram on ivory-white backdrop. Show exactly ONE complete table runner laid flat top-down, long edge horizontal. Faithful 183:33 rectangle proportions and scalloped finished edge. Use thin dark evergreen dimension arrows: long-edge label \"183 cm / 72.05 in\" and short-edge label \"33 cm / 12.99 in\". One small bottom caption \"1 Table Runner\". Dimension lines outside product without obscuring print. No other figures, props, claims or labels.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/06_size.png"
+    }
+  ],
+  "images": [
+    {
+      "name": "01_lifestyle",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-b6e23980-50b4-45f7-9d52-7537af031c5c.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "de95dae8bed9c5248f3402ad65871edc8df9f20c3b7645c6c5d65f4435de160b",
+      "filename": "01_lifestyle.png"
+    },
+    {
+      "name": "02_features",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-3f95461a-5df1-466b-804f-19d842cebd1b.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "263988be8b5e53191a25e254797184f30e63fdf0ba559902c50f336b2f7b2516",
+      "filename": "02_features.png"
+    },
+    {
+      "name": "03_scenarios",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-dc688991-4739-4c84-8d01-a238234e6929.png",
+      "qa": "passed",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "e0ca9c49e43ccb55f29538039cc9a644d52318b9f5295ec44457928a74737186",
+      "filename": "03_scenarios.png"
+    },
+    {
+      "name": "04_details",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-23ccc66f-e78b-46bf-9c00-cbd80e34851a.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "2a8a8daedbbd0ba8cefcbc36c11cea8d21a26289fff4290b197a019112320fe2",
+      "filename": "04_details.png"
+    },
+    {
+      "name": "05_white",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-e7f0ed29-a062-44b0-92ba-c392d7b3768d.png",
+      "attempt": 2,
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "08ec5b322cd7ab9d0a94e6fce223063a5d19c0b03173c346210184c9cc84288e",
+      "filename": "05_white.png"
+    },
+    {
+      "name": "06_size",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-98f7bce9-7d01-45b1-be70-b7ffc3b619f5.png",
+      "attempt": 2,
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "1591e3343af5f8c8f1f86966080206d1e25eb0c37f10c54285087e0c9d774d39",
+      "filename": "06_size.png"
+    }
+  ],
+  "rejected_attempts": [
+    {
+      "name": "05_white",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-44cda774-edb4-41d3-8064-5fa283287418.png",
+      "qa": "Pending visual review"
+    },
+    {
+      "name": "06_size",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-aa6540b7-1fe0-4d0b-bfda-6065fae1cd1e.png",
+      "qa": "Pending visual review"
+    }
+  ],
+  "qa_status": "passed",
+  "qa_notes": "Every final image visually reviewed against original real reference: correct selected artwork, colors and actual sold item count; no supplier/platform overlays, no invented functional claims; lifestyle scenes have real recognizable Christmas decor; white background image contains only single product; dimensions and units agree with confirmed template.",
+  "retry_prompt_files": [
+    "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/05_white_retry1.txt",
+    "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/06_size_retry1.txt"
+  ],
+  "retry_prompts": [
+    {
+      "name": "05_white",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare pure white studio catalog canvas, absolutely no props or added text. Lay the ONE long runner VERTICALLY, portrait orientation, occupying 85 percent of canvas height. Its true length-to-width ratio is 183:33 = 5.545:1, so it is a very NARROW long strip. Preserve the reference print's upright layout exactly: ONE Christmas tree and ONE snowman on white snow at ONLY the BOTTOM SHORT END; plain red snowflake/dot field along remaining length. Do not move figures to the middle, do not rotate motifs sideways, do not run white snow along the long edge. Finished charcoal scallops all around, complete product visible. No placemat thumbnail, utensils or watermark.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/05_white.png"
+    },
+    {
+      "name": "06_size",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Snowman: long red rectangular table runner with charcoal scalloped edge, white falling snowflakes/dots, snow along the ends, decorated green Christmas tree and a white snowman wearing a red-and-white striped hat and scarf. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare ivory-white size diagram. Lay ONE runner VERTICALLY, true thin 183:33 proportions. Preserve the original upright print exactly: ONE tree and ONE snowman on white snow at ONLY the BOTTOM SHORT END, red snowflake/dot field along remaining length. No snow strip along long edge; no figures at middle. Thin dimension arrows outside runner. Along its vertical long edge label exactly \"183 cm / 72.05 in\". Across bottom short edge label exactly \"33 cm / 12.99 in\". Small caption \"1 Table Runner\". No other props or numbers. Product must not become short/wide like a placemat.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/06_size.png"
+    }
+  ]
+}

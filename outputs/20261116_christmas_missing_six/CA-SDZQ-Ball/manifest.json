@@ -1,0 +1,96 @@
+{
+  "sku": "CA-SDZQ-Ball",
+  "tool": "built-in image_gen",
+  "reference_source": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Ball.jpg",
+  "product_description": "ONE long narrow ivory/cream Christmas table runner. Only use the LONG VERTICAL RUNNER visible in reference; ignore the rectangular placemat inset entirely. A continuous dense central garland of frosted gray-green pine needles, red berries, red white and silver Christmas baubles with snowflake decoration, delicate pale gray scattered snowflakes on ivory margins, small rounded scalloped cream edges. Smooth FLAT printed fabric, no three-dimensional actual ornaments attached, NO tassels or pompoms. One runner ONLY, no placemat, no paired set.",
+  "dimensions_cm": {
+    "length": 183,
+    "width": 33
+  },
+  "dimensions_evidence": "Saved Desktop跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗HTML exact桌旗款式6 sku6265470538031=33×183cm. Successful 二店_圣诞桌旗餐垫三组父子体V3.xlsm Template row8 length72.05in width12.99in NumberOfItems1.",
+  "pack_count": 1,
+  "files": [
+    {
+      "index": 1,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Ball/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-16c6f330-b83f-4ded-917c-471500b58a83.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "95c8d044f46b7f0e9bc03cf83ca48f1f27301633e3d116604c18c42c7b3be018",
+      "qa": "Onlyone long runner; cream scallops and central frostedpine redwhite silver bauble print; no placemat, no actual attached baubles; decorated tree wreath visible.",
+      "status": "passed"
+    },
+    {
+      "index": 2,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Ball/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-6a81d56c-d6e4-48d1-a416-0bfbc0d81558.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "e8ab4d2f8038e4e0c31c58b07bba1a082a8183952b885253a983636f0ec892a0",
+      "qa": "Single runner and3 actual print/edge closeups, no placemat inset, same redwhite silver baubles frostedpine ivory scallopededge; clearChristmas scene.",
+      "status": "passed"
+    },
+    {
+      "index": 3,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Ball/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-04b887aa-55fd-48c1-9272-6dd8abc66ecc.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "b842533f90617024e67846a7288438c8299e231b4f800eed73e9da0723ba253c",
+      "qa": "Four real distinct festive room uses in pillcapsules; onlyone table runner per setting, no placemats, consistentbauble print.",
+      "status": "passed"
+    },
+    {
+      "index": 4,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Ball/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-1588f1d4-c58e-4f67-88f3-c09039252b29.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "9e969243abfe4c53e1caca6de3d9c56dd6399a06da41df7e68ba84a99d93eb9d",
+      "qa": "Corrected thin flat fabric/laser scallops, no stuffededge; baubles areflat printedart, three factual words and no parameters; Christmas background visible.",
+      "status": "passed"
+    },
+    {
+      "index": 5,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Ball/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-b944437f-3cd2-4f71-b9db-0f8bee6034ea.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "65e16cfd3453e010a2f46d1215615482e965719b60ce6969210894e8c463f89c",
+      "qa": "Single full long ivory scalloped runner isolated on white; baublespine remainflatprinted, no placemat, props,text,scene or extra items.",
+      "status": "passed"
+    },
+    {
+      "index": 6,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Ball/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-3a4ae41a-b229-479b-bf56-5b256dc04ef4.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "7e60e86da20837a9ccc7c71020b5362dba81cf91ddc89a38c6885b010ebac254",
+      "qa": "Exact183cm72.05in by33cm12.99in, count1 TableRunner, no placemat. Whole narrow flat scalloped cloth shown.",
+      "status": "passed"
+    }
+  ],
+  "qa": {
+    "1": "Onlyone long runner; cream scallops and central frostedpine redwhite silver bauble print; no placemat, no actual attached baubles; decorated tree wreath visible.",
+    "2": "Single runner and3 actual print/edge closeups, no placemat inset, same redwhite silver baubles frostedpine ivory scallopededge; clearChristmas scene.",
+    "3": "Four real distinct festive room uses in pillcapsules; onlyone table runner per setting, no placemats, consistentbauble print.",
+    "4": "Corrected thin flat fabric/laser scallops, no stuffededge; baubles areflat printedart, three factual words and no parameters; Christmas background visible.",
+    "5": "Single full long ivory scalloped runner isolated on white; baublespine remainflatprinted, no placemat, props,text,scene or extra items.",
+    "6": "Exact183cm72.05in by33cm12.99in, count1 TableRunner, no placemat. Whole narrow flat scalloped cloth shown."
+  },
+  "completed": true,
+  "verification_scope": "Manually compared each output to original visible product, count, outline, color, motif family, trim, text and dimensions. Generative reconstruction is not a pixel-exact reproduction."
+}

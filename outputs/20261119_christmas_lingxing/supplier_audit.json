@@ -1,0 +1,822 @@
+{
+  "batch_id": "distribution-cccady-christmas-2026-11-13",
+  "row_count": 33,
+  "source_master": "/Users/cc/Desktop/圣诞总表.xlsx",
+  "source_sheet": "cady圣诞",
+  "missing_suppliers": [],
+  "missing_prices": [],
+  "price_priority": "ledger实付价格 > ledger订单单价 > 用户本轮采购截图",
+  "rows": [
+    {
+      "sku": "CA-SDZQ-Ball",
+      "row_id": "CC-XMAS-1688-004",
+      "product_name": "松枝彩球圣诞桌旗（款式6）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 2,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "桌旗款式6",
+      "purchase_cost_cny": 8.96,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-15"
+      }
+    },
+    {
+      "sku": "CA-SDCD-Ball",
+      "row_id": "CC-XMAS-1688-008",
+      "product_name": "松枝彩球圣诞餐垫（款式10）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 3,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "餐垫款式10",
+      "purchase_cost_cny": 2.19,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-15"
+      }
+    },
+    {
+      "sku": "CA-SDZQ-Snowman",
+      "row_id": "CC-XMAS-1688-006",
+      "product_name": "红底雪人圣诞树桌旗（款式15）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 4,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "桌旗款式15",
+      "purchase_cost_cny": 8.96,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-15"
+      }
+    },
+    {
+      "sku": "CA-SDCD-Snowman",
+      "row_id": "CC-XMAS-1688-005",
+      "product_name": "红底雪人圣诞树餐垫（款式3）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 5,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "餐垫款式3",
+      "purchase_cost_cny": 2.19,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-15"
+      }
+    },
+    {
+      "sku": "CA-SDZQ-Santa",
+      "row_id": "CC-XMAS-1688-009",
+      "product_name": "红底圣诞老人祝福桌旗（款式10）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 6,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "桌旗款式10",
+      "purchase_cost_cny": 8.96,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-15"
+      }
+    },
+    {
+      "sku": "CA-SDCD-Santa",
+      "row_id": "CC-XMAS-1688-007",
+      "product_name": "红底圣诞老人祝福餐垫（款式1）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 7,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1059390456461.html",
+      "variant": "餐垫款式1",
+      "purchase_cost_cny": 2.19,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-15"
+      }
+    },
+    {
+      "sku": "CA-SD-01",
+      "row_id": "CC-XMAS-004",
+      "product_name": "一品红金球冬青圣诞桌旗",
+      "supplier_name": "首旗纺织源头厂家",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 10,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/986840952353.html",
+      "variant": "16",
+      "purchase_cost_cny": 8.0,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 22,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-02",
+      "row_id": "CC-XMAS-017",
+      "product_name": "红帽小矮人红果雪花圣诞桌旗",
+      "supplier_name": "义乌市凯敏",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 11,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1085353670047.html",
+      "variant": "B",
+      "purchase_cost_cny": 7.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 23,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-03",
+      "row_id": "CC-XMAS-029",
+      "product_name": "红边雪花小矮人桌旗",
+      "supplier_name": "义乌答诚贸易",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 12,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1071174539963.html",
+      "variant": "款式1",
+      "purchase_cost_cny": 5.48,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 25,
+        "evidence": null
+      },
+      "note": "品名以用户确认及圣诞总表为准，ledger旧鹿角小矮人绿植名称未更新。"
+    },
+    {
+      "sku": "CA-SD-04",
+      "row_id": "CC-XMAS-032",
+      "product_name": "蓝色雪人雪橇雪花圣诞桌旗",
+      "supplier_name": "亳庆日用品",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 13,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1094622816315.html",
+      "variant": "L",
+      "purchase_cost_cny": 7.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 24,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-05",
+      "row_id": "CC-XMAS-050",
+      "product_name": "复古一品红铃铛圣诞桌旗",
+      "supplier_name": "义乌市凤织针纺织品有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 14,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/749126065396.html",
+      "variant": "款式11",
+      "purchase_cost_cny": 10.0,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 26,
+        "evidence": null
+      },
+      "supplier_confirmation": "用户2026-11-16明确提供商家名，已在圣诞总表落实。"
+    },
+    {
+      "sku": "CA-SD-06",
+      "row_id": "CC-XMAS-1688-013",
+      "product_name": "红绿格纹圣诞树桌旗",
+      "supplier_name": "豫文针织有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 15,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1073257381710.html",
+      "variant": "YW369-1",
+      "purchase_cost_cny": 9.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 13,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-07",
+      "row_id": "CC-XMAS-1688-014",
+      "product_name": "白色蕾丝圣诞树桌旗",
+      "supplier_name": "绍兴南盛纺织品有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 16,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1056367651777.html",
+      "variant": "桌旗白色",
+      "purchase_cost_cny": 6.0,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 14,
+        "evidence": null
+      },
+      "supplier_confirmation": "用户2026-11-16明确提供商家名，已在圣诞总表落实。"
+    },
+    {
+      "sku": "CA-SD-08",
+      "row_id": "CC-XMAS-1688-015",
+      "product_name": "深绿烫金铃铛流苏桌旗",
+      "supplier_name": "桐乡市迪艾纺织品有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 17,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1085868101096.html",
+      "variant": "圣诞金铃铛-8CM须边",
+      "purchase_cost_cny": 15.4,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 15,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-09",
+      "row_id": "CC-XMAS-022",
+      "product_name": "红底圣诞老人雪人圆桌布",
+      "supplier_name": "义乌市永晟纺织品有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 18,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1062897831394.html",
+      "variant": "9021／圆形桌布152×152cm",
+      "purchase_cost_cny": 16.98,
+      "purchase_price_status": "confirmed_user_cart_unit_price",
+      "purchase_price_source": {
+        "type": "user_screenshot_in_conversation",
+        "description": "用户2026-11-13 22:47采购车截图，新替换三款9021/9020/9072均圆形152×152cm，单价各16.98",
+        "image_filename": "3e74471ab234da02e07ca2a9132106e4.jpg",
+        "offer_id": "1062897831394",
+        "ledger_price_missing": true
+      },
+      "note": "采购链接款式及单价来自用户截图，不从Amazon售价反推成本。"
+    },
+    {
+      "sku": "CA-SD-10",
+      "row_id": "CC-XMAS-027",
+      "product_name": "白底圣诞马槽雪景圆桌布",
+      "supplier_name": "义乌市永晟纺织品有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 19,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1062897831394.html",
+      "variant": "9020／圆形桌布152×152cm",
+      "purchase_cost_cny": 16.98,
+      "purchase_price_status": "confirmed_user_cart_unit_price",
+      "purchase_price_source": {
+        "type": "user_screenshot_in_conversation",
+        "description": "用户2026-11-13 22:47采购车截图，新替换三款9021/9020/9072均圆形152×152cm，单价各16.98",
+        "image_filename": "3e74471ab234da02e07ca2a9132106e4.jpg",
+        "offer_id": "1062897831394",
+        "ledger_price_missing": true
+      },
+      "note": "采购链接款式及单价来自用户截图，不从Amazon售价反推成本。"
+    },
+    {
+      "sku": "CA-SD-11",
+      "row_id": "CC-XMAS-044",
+      "product_name": "米色松枝花环圣诞老人圆桌布",
+      "supplier_name": "义乌市永晟纺织品有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 20,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1062897831394.html",
+      "variant": "9072／圆形桌布152×152cm",
+      "purchase_cost_cny": 16.98,
+      "purchase_price_status": "confirmed_user_cart_unit_price",
+      "purchase_price_source": {
+        "type": "user_screenshot_in_conversation",
+        "description": "用户2026-11-13 22:47采购车截图，新替换三款9021/9020/9072均圆形152×152cm，单价各16.98",
+        "image_filename": "3e74471ab234da02e07ca2a9132106e4.jpg",
+        "offer_id": "1062897831394",
+        "ledger_price_missing": true
+      },
+      "note": "采购链接款式及单价来自用户截图，不从Amazon售价反推成本。"
+    },
+    {
+      "sku": "CA-SD-25",
+      "row_id": "CC-XMAS-1688-3317023993009002859-25",
+      "product_name": "红底圣诞松枝星点长方桌布",
+      "supplier_name": "桐乡市嘉何纺织有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 32,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/988971318135.html",
+      "variant": "防水款-圣诞松枝星点／140×180cm",
+      "purchase_cost_cny": 19.54,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-16 15:18"
+      }
+    },
+    {
+      "sku": "CA-SD-26",
+      "row_id": "CC-XMAS-1688-3317023993009002859-26",
+      "product_name": "米白底红果碎花长方桌布",
+      "supplier_name": "桐乡市嘉何纺织有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 33,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/988971318135.html",
+      "variant": "防水款-红果碎花／140×180cm",
+      "purchase_cost_cny": 19.54,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "1688已购订单截图2026-11-16 15:18"
+      }
+    },
+    {
+      "sku": "CA-SD-27",
+      "row_id": "CC-XMAS-1688-988971318135-5955675216932",
+      "product_name": "红底雪点松针长方桌布",
+      "supplier_name": "桐乡市嘉何纺织有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 34,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/988971318135.html",
+      "variant": "防水款-红底雪点松针／140×180cm",
+      "purchase_cost_cny": 19.57,
+      "purchase_price_status": "confirmed_paid_price",
+      "purchase_price_source": {
+        "type": "ledger_paid_price",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "paid_unit_price_cny",
+        "evidence": "用户1688订单截图2026-11-16 17:55:23"
+      }
+    },
+    {
+      "sku": "CA-SD-12",
+      "row_id": "CC-XMAS-006",
+      "product_name": "姜饼人圣诞短窗幔",
+      "supplier_name": "堪卟商贸",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 21,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/994331735959.html",
+      "variant": "137×45cm",
+      "purchase_cost_cny": 6.0,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 19,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-13",
+      "row_id": "CC-XMAS-012",
+      "product_name": "圣诞树一品红短窗幔",
+      "supplier_name": "义乌市璟途工艺品",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 25,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1072955386670.html",
+      "variant": "12",
+      "purchase_cost_cny": 5.99,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 20,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-14",
+      "row_id": "CC-XMAS-015",
+      "product_name": "蓝色雪人冬景圣诞短窗幔",
+      "supplier_name": "堪卟商贸",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 22,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1090402359157.html",
+      "variant": "IO-610",
+      "purchase_cost_cny": 6.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 17,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-15",
+      "row_id": "CC-XMAS-023",
+      "product_name": "驯鹿松树圣诞短窗幔",
+      "supplier_name": "义乌市振顺电子商务有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 26,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1038033890750.html",
+      "variant": "DL0432",
+      "purchase_cost_cny": 9.8,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 21,
+        "evidence": null
+      },
+      "supplier_confirmation": "用户2026-11-16明确提供商家名，已在圣诞总表落实。"
+    },
+    {
+      "sku": "CA-SD-16",
+      "row_id": "CC-XMAS-024",
+      "product_name": "圣诞老人雪人圣诞树短窗幔",
+      "supplier_name": "堪卟商贸",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 23,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1090402359157.html",
+      "variant": "IO-601",
+      "purchase_cost_cny": 6.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 16,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-17",
+      "row_id": "CC-XMAS-043",
+      "product_name": "圣诞老人雪人驯鹿短窗幔",
+      "supplier_name": "堪卟商贸",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 24,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1090402359157.html",
+      "variant": "IO-617",
+      "purchase_cost_cny": 6.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 18,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-18",
+      "row_id": "CC-XMAS-1688-002",
+      "product_name": "红色圣诞仿簇绒抱枕套（款式11）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 8,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1041168621071.html",
+      "variant": "款式11",
+      "purchase_cost_cny": 7.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 2,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-19",
+      "row_id": "CC-XMAS-1688-003",
+      "product_name": "绿色圣诞仿簇绒抱枕套（款式3）",
+      "supplier_name": "腾派家居用品厂",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 9,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1041168621071.html",
+      "variant": "款式3",
+      "purchase_cost_cny": 9.5,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 3,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-20",
+      "row_id": "CC-XMAS-1688-010",
+      "product_name": "米色圣诞树绿蝴蝶结抱枕套",
+      "supplier_name": "义乌市金泽华贸易",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 27,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1055398964482.html",
+      "variant": "米色圣诞树绿色蝴蝶结",
+      "purchase_cost_cny": 8.8,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 10,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-21",
+      "row_id": "CC-XMAS-1688-011",
+      "product_name": "绿色圣诞树红蝴蝶结抱枕套",
+      "supplier_name": "义乌市金泽华贸易",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 28,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1055398964482.html",
+      "variant": "绿色圣诞树红色蝴蝶结",
+      "purchase_cost_cny": 8.8,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 11,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-22",
+      "row_id": "CC-XMAS-1688-012",
+      "product_name": "米色圣诞树红蝴蝶结抱枕套",
+      "supplier_name": "义乌市金泽华贸易",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 29,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1070922465510.html",
+      "variant": "米色圣诞树红色蝴蝶结",
+      "purchase_cost_cny": 8.8,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": "导出 1688 订单20261113-2121215871650324482.xlsx",
+        "workbook_row": 12,
+        "evidence": null
+      }
+    },
+    {
+      "sku": "CA-SD-23",
+      "row_id": "CC-XMAS-098",
+      "product_name": "红色圣诞老人圣诞树抱枕套4件装",
+      "supplier_name": "义乌市海川服饰有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 30,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1068475508172.html",
+      "variant": "红色圣诞四件套 45×45cm",
+      "purchase_cost_cny": 15,
+      "purchase_price_status": "confirmed_user_cart_unit_price",
+      "purchase_price_source": {
+        "type": "user_screenshot_in_conversation",
+        "description": "用户2026-11-13 22:12采购车截图，红诞四件套45×45cm，15套共225元，225÷15=15元/套",
+        "image_filename": "截屏2026-11-13 22.12.13.png",
+        "offer_id": "1068475508172",
+        "ledger_price_missing": true
+      },
+      "note": "采购链接款式及单价来自用户截图，不从Amazon售价反推成本。"
+    },
+    {
+      "sku": "CA-SD-24",
+      "row_id": "CC-XMAS-049",
+      "product_name": "姜饼人热可可圣诞门挂旗",
+      "supplier_name": "深圳市鸿彩纺织有限公司",
+      "supplier_source": {
+        "file": "/Users/cc/Desktop/圣诞总表.xlsx",
+        "sheet": "cady圣诞",
+        "row": 31,
+        "supplier_col": "A",
+        "product_name_col": "D"
+      },
+      "supplier_link": "https://detail.1688.com/offer/1066360676861.html",
+      "variant": "43／100D涤纶／120×80cm",
+      "purchase_cost_cny": 6.06,
+      "purchase_price_status": "recorded_order_unit_price",
+      "purchase_price_source": {
+        "type": "order_export_or_user_screenshot",
+        "file": "/Users/cc/Documents/GitHub/shangpin_system/data/distribution_workbench/ledger.json",
+        "field": "supplier_links[0].purchase_unit_price_cny",
+        "workbook": null,
+        "workbook_row": null,
+        "evidence": "用户提供的1688采购车截图（2026-11-15 03:02）"
+      }
+    }
+  ]
+}

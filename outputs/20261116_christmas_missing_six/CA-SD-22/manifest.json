@@ -1,0 +1,189 @@
+{
+  "sku": "CA-SD-22",
+  "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-22.png",
+  "confirmed_size": {
+    "cm": [
+      45,
+      45
+    ],
+    "inches": [
+      17.72,
+      17.72
+    ]
+  },
+  "method": "Codex built-in image_gen, one call per asset",
+  "images": [
+    {
+      "index": 1,
+      "filename": "01_lifestyle.png",
+      "prompt": "Use case: product-mockup. Create ONE finished ecommerce photograph asset for CA-SD-22. Image 1 is the authoritative PRODUCT REFERENCE, not a scene to copy. Product: an ivory square pillow COVER with one large matching ivory raised fuzzy Christmas tree, RED embroidered bow and red round ornaments, gold embroidered top star and gold starburst accents, brown trunk, broad ivory fluffy border. Copy the single-tree design layout and red accents exactly. Do not turn the red bow or red dots green.\nOne pillow cover only is sold, 45 x 45 cm. No pillow insert is included. Preserve front artwork, real texture, colors, count, overall square shape and proportions. Never invent a zipper, zipper location, back panel, hidden closure, seam construction or material composition not visible. Do not copy source photograph watermarks. No people, Chinese, brand, logo, price, discount or unsupported claims. Natural photoreal product photography, realistic fabric, soft daylight, warm neutral holiday rooms, restrained evergreen and ivory graphic accents. Minimal exact English only when requested. Keep every crop consistent with the same original reference.\nAsset 1: SQUARE lifestyle image. Show one referenced pillow cover naturally displayed on a cushion form in an ivory bench in an oak-paneled holiday entry nook, a decorated Christmas tree with baubles and warm lights beside a pine wreath on the wall. Clearly different room and viewpoint from reference. The product dominates the foreground, occupies about 65 percent of canvas, entire front design visible and unobscured. The form is only display support, do not show an extra insert separately. No text or dimensions. Realistic perspective and a single product only.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-22.png",
+      "confirmed_size": {
+        "cm": [
+          45,
+          45
+        ],
+        "inches": [
+          17.72,
+          17.72
+        ]
+      },
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-22/01_lifestyle.png",
+      "status": "complete",
+      "QA": {
+        "passed": true,
+        "note": "Exact reference colorway and tree motif retained; distinct natural Christmas setting; one cover, no text or watermark."
+      },
+      "generated_source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-28dc425e-d20c-4763-97f0-9b38aa113335.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "sha256": "8d2bc63d9703ed1d52930e2498d920f0e59c452bfb42a219ce2ab279953a8d59"
+    },
+    {
+      "index": 2,
+      "filename": "02_features.png",
+      "prompt": "Use case: product-mockup. Create ONE finished ecommerce photograph asset for CA-SD-22. Image 1 is the authoritative PRODUCT REFERENCE, not a scene to copy. Product: an ivory square pillow COVER with one large matching ivory raised fuzzy Christmas tree, RED embroidered bow and red round ornaments, gold embroidered top star and gold starburst accents, brown trunk, broad ivory fluffy border. Copy the single-tree design layout and red accents exactly. Do not turn the red bow or red dots green.\nOne pillow cover only is sold, 45 x 45 cm. No pillow insert is included. Preserve front artwork, real texture, colors, count, overall square shape and proportions. Never invent a zipper, zipper location, back panel, hidden closure, seam construction or material composition not visible. Do not copy source photograph watermarks. No people, Chinese, brand, logo, price, discount or unsupported claims. Natural photoreal product photography, realistic fabric, soft daylight, warm neutral holiday rooms, restrained evergreen and ivory graphic accents. Minimal exact English only when requested. Keep every crop consistent with the same original reference.\nAsset 2: SQUARE clean feature photograph. Main referenced pillow cover large and unobstructed against warm ivory background with subtle real Christmas tree lights at the margin. Add exactly 3 neatly spaced CIRCULAR detail magnifications in a right-side column, each showing only an accurately magnified visible area from the same cover. Product remains clearly dominant. The only text labels, one per detail, are exactly [\"Textured Tree\", \"Red Bow\", \"Ivory Border\"]. Small restrained evergreen typography. Do not add any specifications, claims, dimensions, icons or other text.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-22.png",
+      "confirmed_size": {
+        "cm": [
+          45,
+          45
+        ],
+        "inches": [
+          17.72,
+          17.72
+        ]
+      },
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-22/02_features.png",
+      "status": "complete",
+      "QA": {
+        "passed": true,
+        "note": "Correct main product plus three circular details with short true English labels."
+      },
+      "generated_source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-8d666789-88ad-487b-9209-d226a6bd9afe.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "sha256": "7da6a75949dd67d4705f3936bffc9478def76a227a4eaff2ff59234d03adeb22"
+    },
+    {
+      "index": 3,
+      "filename": "03_scenarios.png",
+      "prompt": "Use case: product-mockup. Create ONE finished ecommerce photograph asset for CA-SD-22. Image 1 is the authoritative PRODUCT REFERENCE, not a scene to copy. Product: an ivory square pillow COVER with one large matching ivory raised fuzzy Christmas tree, RED embroidered bow and red round ornaments, gold embroidered top star and gold starburst accents, brown trunk, broad ivory fluffy border. Copy the single-tree design layout and red accents exactly. Do not turn the red bow or red dots green.\nOne pillow cover only is sold, 45 x 45 cm. No pillow insert is included. Preserve front artwork, real texture, colors, count, overall square shape and proportions. Never invent a zipper, zipper location, back panel, hidden closure, seam construction or material composition not visible. Do not copy source photograph watermarks. No people, Chinese, brand, logo, price, discount or unsupported claims. Natural photoreal product photography, realistic fabric, soft daylight, warm neutral holiday rooms, restrained evergreen and ivory graphic accents. Minimal exact English only when requested. Keep every crop consistent with the same original reference.\nAsset 3: PORTRAIT poster, 2:3 aspect. Large hero photo of the referenced pillow cover in a warm Christmas living room fills upper two thirds. Along the bottom put exactly FOUR side-by-side tall vertical capsule-shaped photographic windows with fully rounded top and bottom. Each capsule is a real coherent miniature scene, showing this exact same cover once, in respectively Sofa, Armchair, Bedroom, and Window Seat. Each of all FOUR scenes MUST visibly contain separate Christmas decorations such as a decorated tree, lit garland or wreath, not just the cover pattern. No exploded objects, no collage fragments cut through the product. Extremely minimal exact English labels under the four capsules: \"Sofa\", \"Armchair\", \"Bedroom\", \"Window Seat\". One small title at top: \"Christmas at Home\". Natural lighting, clean ivory negative space, evergreen typography. No dimensions or other copy.\nMake each of FOUR bottom capsules unmistakably Christmas: a visible decorated tree in Sofa, a wreath in Armchair, lit pine garland with red baubles ACROSS HEADBOARD in Bedroom, and lit window garland in Window Seat. A plain plant or vase is insufficient.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-22.png",
+      "confirmed_size": {
+        "cm": [
+          45,
+          45
+        ],
+        "inches": [
+          17.72,
+          17.72
+        ]
+      },
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-22/03_scenarios.png",
+      "status": "complete",
+      "QA": {
+        "passed": true,
+        "note": "Portrait poster with exactly four bottom capsule Christmas scenes and correctly matched cover."
+      },
+      "generated_source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-b3a55e0d-90ae-471c-b8f9-bb0c09f57fd0.png",
+      "resolution": [
+        1024,
+        1536
+      ],
+      "sha256": "049de02571b2066601459552bd25c5f94b8f684e3513a98615a349f7ab21546b"
+    },
+    {
+      "index": 4,
+      "filename": "04_details.png",
+      "prompt": "Use case: product-mockup. Create ONE finished ecommerce photograph asset for CA-SD-22. Image 1 is the authoritative PRODUCT REFERENCE, not a scene to copy. Product: an ivory square pillow COVER with one large matching ivory raised fuzzy Christmas tree, RED embroidered bow and red round ornaments, gold embroidered top star and gold starburst accents, brown trunk, broad ivory fluffy border. Copy the single-tree design layout and red accents exactly. Do not turn the red bow or red dots green.\nOne pillow cover only is sold, 45 x 45 cm. No pillow insert is included. Preserve front artwork, real texture, colors, count, overall square shape and proportions. Never invent a zipper, zipper location, back panel, hidden closure, seam construction or material composition not visible. Do not copy source photograph watermarks. No people, Chinese, brand, logo, price, discount or unsupported claims. Natural photoreal product photography, realistic fabric, soft daylight, warm neutral holiday rooms, restrained evergreen and ivory graphic accents. Minimal exact English only when requested. Keep every crop consistent with the same original reference.\nAsset 4: SQUARE material and appearance detail image. Fade a believable warm Christmas room with decorated tree and string lights softly into the background. Foreground has one clear accurately matched cover front and exactly 2 larger photographic closeup crops of VISIBLE front surface details: raised motif texture and its genuine visible embroidered accent. All detail crops must be faithful to the original product, no imagined back/zipper/seams. Use only two short English labels exactly [\"Textured Tree\", \"Red Bow\"]. No sizes, weight, parameters, numbers, composition claims, icons or promises.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-22.png",
+      "confirmed_size": {
+        "cm": [
+          45,
+          45
+        ],
+        "inches": [
+          17.72,
+          17.72
+        ]
+      },
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-22/04_details.png",
+      "status": "complete",
+      "QA": {
+        "passed": true,
+        "note": "Accurate visible-front texture and accent closeups; soft Christmas backdrop; no parameters or hidden construction."
+      },
+      "generated_source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-ef457edb-0ba5-4238-8b98-aff3028bfa2e.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "sha256": "a11d912ce25b8ec19cf71ac34233359d0274196c23e56c0f520a125044db023e"
+    },
+    {
+      "index": 5,
+      "filename": "05_white.png",
+      "prompt": "Use case: product-mockup. Create ONE finished ecommerce photograph asset for CA-SD-22. Image 1 is the authoritative PRODUCT REFERENCE, not a scene to copy. Product: an ivory square pillow COVER with one large matching ivory raised fuzzy Christmas tree, RED embroidered bow and red round ornaments, gold embroidered top star and gold starburst accents, brown trunk, broad ivory fluffy border. Copy the single-tree design layout and red accents exactly. Do not turn the red bow or red dots green.\nOne pillow cover only is sold, 45 x 45 cm. No pillow insert is included. Preserve front artwork, real texture, colors, count, overall square shape and proportions. Never invent a zipper, zipper location, back panel, hidden closure, seam construction or material composition not visible. Do not copy source photograph watermarks. No people, Chinese, brand, logo, price, discount or unsupported claims. Natural photoreal product photography, realistic fabric, soft daylight, warm neutral holiday rooms, restrained evergreen and ivory graphic accents. Minimal exact English only when requested. Keep every crop consistent with the same original reference.\nAsset 5: SQUARE pure white studio image, RGB 255 255 255 background. Show ONLY ONE EMPTY pillow cover itself, front facing, laid gently flat, no insert or plump stuffed pillow shape, very slight natural fabric loft is okay. Keep all its exact visible front motifs and authentic border shape from reference. Product long edge occupies about 85 percent of canvas, centered with intact edges. No typography, measurements, props, room, decorations, hand, icons, arrows, separate fabric swatches or extra product. A faint natural contact shadow is okay. No invented zip or closure.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-22.png",
+      "confirmed_size": {
+        "cm": [
+          45,
+          45
+        ],
+        "inches": [
+          17.72,
+          17.72
+        ]
+      },
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-22/05_white.png",
+      "status": "complete",
+      "QA": {
+        "passed": true,
+        "note": "Single empty cover on pure white; no text, scene, props, hand, icons or separate insert."
+      },
+      "generated_source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-b8509396-3ccd-408c-a0a8-cd8d4983e714.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "sha256": "01b124962ff1aabd035eded2b074ef64a6c8a4749c283615330394e108b9ff8e"
+    },
+    {
+      "index": 6,
+      "filename": "06_size.png",
+      "prompt": "Use case: product-mockup. Create ONE finished ecommerce photograph asset for CA-SD-22. Image 1 is the authoritative PRODUCT REFERENCE, not a scene to copy. Product: an ivory square pillow COVER with one large matching ivory raised fuzzy Christmas tree, RED embroidered bow and red round ornaments, gold embroidered top star and gold starburst accents, brown trunk, broad ivory fluffy border. Copy the single-tree design layout and red accents exactly. Do not turn the red bow or red dots green.\nOne pillow cover only is sold, 45 x 45 cm. No pillow insert is included. Preserve front artwork, real texture, colors, count, overall square shape and proportions. Never invent a zipper, zipper location, back panel, hidden closure, seam construction or material composition not visible. Do not copy source photograph watermarks. No people, Chinese, brand, logo, price, discount or unsupported claims. Natural photoreal product photography, realistic fabric, soft daylight, warm neutral holiday rooms, restrained evergreen and ivory graphic accents. Minimal exact English only when requested. Keep every crop consistent with the same original reference.\nAsset 6: SQUARE accurate size diagram built from photoreal original-matched single empty pillow cover front on clean warm ivory studio backdrop. Retain exact front artwork and colors. One horizontal width dimension arrow beneath and one vertical height dimension arrow beside. BOTH width and height are exactly 45 cm (17.72 in). Render the label \"45 cm / 17.72 in\" once along EACH arrow, clean readable minimal evergreen typography. Product square, no depth/thickness/weight/care or extra parameters. One small top heading \"Pillow Cover\" and small bottom line \"Cover only\". No other text, icons, props, back/zipper view or claims.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-22.png",
+      "confirmed_size": {
+        "cm": [
+          45,
+          45
+        ],
+        "inches": [
+          17.72,
+          17.72
+        ]
+      },
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-22/06_size.png",
+      "status": "complete",
+      "QA": {
+        "passed": true,
+        "note": "Width and height both correctly labeled 45 cm / 17.72 in; no fabricated thickness, net weight or care claims."
+      },
+      "generated_source": "/Users/cc/.codex/generated_images/01a1e012-36a4-7812-85a2-ba9b33d6bb27/exec-3dd2a84e-b483-4d86-850f-b1ede7b45bdd.png",
+      "resolution": [
+        1254,
+        1254
+      ],
+      "sha256": "1c06e9d085e806924670aa21eacf243609529c736905652848a653ca624fbadb"
+    }
+  ],
+  "QA": {
+    "passed": true,
+    "review": "Every generated asset visually inspected against authoritative original; colorway, Christmas decor, labels, product count and dimensions checked. No invented zipper/back panel."
+  }
+}
