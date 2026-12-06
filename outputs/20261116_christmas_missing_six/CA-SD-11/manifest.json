@@ -1,0 +1,134 @@
+{
+  "sku": "CA-SD-11",
+  "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg",
+  "shape": "round",
+  "size": "152 cm diameter / 59.84 in diameter",
+  "design": "beige round tablecloth with the exact central circular green pine wreath, red berries and pinecones, and its vintage Santa and snowman winter border with green evergreen details and cream-gold border accents. Retain the reference printed illustrations, scale, spacing, colors and actual edge outline",
+  "labels": [
+    "Wreath Print",
+    "Border Detail",
+    "Table Styling"
+  ],
+  "jobs": [
+    {
+      "index": 1,
+      "filename": "01_lifestyle.png",
+      "prompt": "Create ONE final image for an Amazon Haul-style six-image product gallery. Photorealistic product photography, natural true-to-life texture, soft real light, clean composition, consistent warm neutral/ivory/forest-green visual style. Image 1 is the sole product identity reference, not a scene to copy. Preserve that actual product and print faithfully: no redesigned motifs, no altered colors, no extra sold items, no new hardware, lace, seams or accessories. Remove reference watermarks, Chinese promotional badges, platform logos and overlays. All added text must be sparse English only, exactly as specified. Original English that is physically part of the product print may remain exactly as in the reference. No prices, discounts, brands, medical language, exaggerated claims or unverified benefits. Do not invent waterproofing, heat resistance, washing instructions, packaging facts or dimensions. No live people. Every lifestyle scene must include clearly recognizable Christmas decorations such as a decorated tree, wreath, string lights, baubles or gifts; the product print alone is not enough. Keep decorations from obscuring the product. Do not produce a contact sheet of all six requested images. Produce only this single requested gallery image.\nExact subject: ONE beige round tablecloth with the exact central circular green pine wreath, red berries and pinecones, and its vintage Santa and snowman winter border with green evergreen details and cream-gold border accents. Retain the reference printed illustrations, scale, spacing, colors and actual edge outline. Actual sale unit: one tablecloth only. Confirmed full product size: 152 cm diameter / 59.84 in diameter.\nGallery image 1 — lifestyle hero. Square high-resolution image. In a clearly NEW bright contemporary breakfast/dining nook, naturally drape this exact tablecloth over a proportionate round dining table. A recognizable decorated Christmas tree, a simple wreath and warm fairy lights create a genuine lived-in holiday setting, with soft morning window light. Modern simple chairs and architecture must differ substantially from the reference scene. Use a slightly elevated three-quarter view that makes the full tabletop and hanging printed border easy to inspect. Keep place settings sparse and the main design visible. Realistic cloth weight, creases, scale and contact shadows. No added text or labels. The table and decor are scene props, not additional sold products.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg"
+    },
+    {
+      "index": 2,
+      "filename": "02_features.png",
+      "prompt": "Create ONE final image for an Amazon Haul-style six-image product gallery. Photorealistic product photography, natural true-to-life texture, soft real light, clean composition, consistent warm neutral/ivory/forest-green visual style. Image 1 is the sole product identity reference, not a scene to copy. Preserve that actual product and print faithfully: no redesigned motifs, no altered colors, no extra sold items, no new hardware, lace, seams or accessories. Remove reference watermarks, Chinese promotional badges, platform logos and overlays. All added text must be sparse English only, exactly as specified. Original English that is physically part of the product print may remain exactly as in the reference. No prices, discounts, brands, medical language, exaggerated claims or unverified benefits. Do not invent waterproofing, heat resistance, washing instructions, packaging facts or dimensions. No live people. Every lifestyle scene must include clearly recognizable Christmas decorations such as a decorated tree, wreath, string lights, baubles or gifts; the product print alone is not enough. Keep decorations from obscuring the product. Do not produce a contact sheet of all six requested images. Produce only this single requested gallery image.\nExact subject: ONE beige round tablecloth with the exact central circular green pine wreath, red berries and pinecones, and its vintage Santa and snowman winter border with green evergreen details and cream-gold border accents. Retain the reference printed illustrations, scale, spacing, colors and actual edge outline. Actual sale unit: one tablecloth only. Confirmed full product size: 152 cm diameter / 59.84 in diameter.\nGallery image 2 — core visible details. Square, clean ivory studio-style layout. One large, unmistakable view of this exact tablecloth is the main focus, naturally draped so its actual pattern and outline are clear. Add exactly THREE smaller circular close-up windows showing real details already visible on the SAME reference product: the printed motif, the printed edge/border, and a natural fabric fold/drape. Do not invent a new weave, stitched embellishment or unseen backside. Thin forest-green circle outlines and restrained English labels only: \"Wreath Print\", \"Border Detail\", \"Table Styling\". Keep the layout spacious and the product dominant. No dimensions, claims, arrows implying performance or scene accessories.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg"
+    },
+    {
+      "index": 3,
+      "filename": "03_scenarios.png",
+      "prompt": "Create ONE final image for an Amazon Haul-style six-image product gallery. Photorealistic product photography, natural true-to-life texture, soft real light, clean composition, consistent warm neutral/ivory/forest-green visual style. Image 1 is the sole product identity reference, not a scene to copy. Preserve that actual product and print faithfully: no redesigned motifs, no altered colors, no extra sold items, no new hardware, lace, seams or accessories. Remove reference watermarks, Chinese promotional badges, platform logos and overlays. All added text must be sparse English only, exactly as specified. Original English that is physically part of the product print may remain exactly as in the reference. No prices, discounts, brands, medical language, exaggerated claims or unverified benefits. Do not invent waterproofing, heat resistance, washing instructions, packaging facts or dimensions. No live people. Every lifestyle scene must include clearly recognizable Christmas decorations such as a decorated tree, wreath, string lights, baubles or gifts; the product print alone is not enough. Keep decorations from obscuring the product. Do not produce a contact sheet of all six requested images. Produce only this single requested gallery image.\nExact subject: ONE beige round tablecloth with the exact central circular green pine wreath, red berries and pinecones, and its vintage Santa and snowman winter border with green evergreen details and cream-gold border accents. Retain the reference printed illustrations, scale, spacing, colors and actual edge outline. Actual sale unit: one tablecloth only. Confirmed full product size: 152 cm diameter / 59.84 in diameter.\nGallery image 3 — four-context vertical poster. Portrait 2:3 composition. Clean ivory background, a concise English heading \"Holiday Table Styling\" and a clear hero view of the exact product in the upper portion. Across the LOWER portion arrange EXACTLY FOUR tall vertical capsule-shaped photographic windows side by side in one horizontal row. These are four genuine distinct contexts: a Christmas family dining room, a festive breakfast nook, a covered holiday gathering terrace, a Christmas dessert serving area. In every capsule, this same exact tablecloth is actually covering a suitable round table, with visible Christmas tree/garland/string-light/gift decor in that environment. Ensure the tablecloth is visible at useful scale inside each capsule. Consistent natural lighting, ivory/wood/forest-green room palette, true reference product colors and identical print in all views. No different tablecloths, no generic pattern substitutions, no extra titles, no measuring lines.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg"
+    },
+    {
+      "index": 4,
+      "filename": "04_details.png",
+      "prompt": "Create ONE final image for an Amazon Haul-style six-image product gallery. Photorealistic product photography, natural true-to-life texture, soft real light, clean composition, consistent warm neutral/ivory/forest-green visual style. Image 1 is the sole product identity reference, not a scene to copy. Preserve that actual product and print faithfully: no redesigned motifs, no altered colors, no extra sold items, no new hardware, lace, seams or accessories. Remove reference watermarks, Chinese promotional badges, platform logos and overlays. All added text must be sparse English only, exactly as specified. Original English that is physically part of the product print may remain exactly as in the reference. No prices, discounts, brands, medical language, exaggerated claims or unverified benefits. Do not invent waterproofing, heat resistance, washing instructions, packaging facts or dimensions. No live people. Every lifestyle scene must include clearly recognizable Christmas decorations such as a decorated tree, wreath, string lights, baubles or gifts; the product print alone is not enough. Keep decorations from obscuring the product. Do not produce a contact sheet of all six requested images. Produce only this single requested gallery image.\nExact subject: ONE beige round tablecloth with the exact central circular green pine wreath, red berries and pinecones, and its vintage Santa and snowman winter border with green evergreen details and cream-gold border accents. Retain the reference printed illustrations, scale, spacing, colors and actual edge outline. Actual sale unit: one tablecloth only. Confirmed full product size: 152 cm diameter / 59.84 in diameter.\nGallery image 4 — material and print details, NOT a size graphic. Square composition. A softly faded photographic Christmas dining setting with a recognizable decorated tree and fairy lights forms a quiet background. Overlay one large close-up of the actual printed surface, one real edge/border detail and one natural draped fold of the exact same tablecloth. Keep the real surface appearance shown in the source; do not invent thick embroidery or a different fabric. Use just THREE short English labels \"Print Detail\", \"Border Detail\", \"Natural Drape\". No numbers, dimension lines, measurement arrows, weight, inch, lb, specifications table or performance claims. Clean refined product photography, with generous spacing.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg"
+    },
+    {
+      "index": 5,
+      "filename": "05_white.png",
+      "prompt": "Create ONE final image for an Amazon Haul-style six-image product gallery. Photorealistic product photography, natural true-to-life texture, soft real light, clean composition, consistent warm neutral/ivory/forest-green visual style. Image 1 is the sole product identity reference, not a scene to copy. Preserve that actual product and print faithfully: no redesigned motifs, no altered colors, no extra sold items, no new hardware, lace, seams or accessories. Remove reference watermarks, Chinese promotional badges, platform logos and overlays. All added text must be sparse English only, exactly as specified. Original English that is physically part of the product print may remain exactly as in the reference. No prices, discounts, brands, medical language, exaggerated claims or unverified benefits. Do not invent waterproofing, heat resistance, washing instructions, packaging facts or dimensions. No live people. Every lifestyle scene must include clearly recognizable Christmas decorations such as a decorated tree, wreath, string lights, baubles or gifts; the product print alone is not enough. Keep decorations from obscuring the product. Do not produce a contact sheet of all six requested images. Produce only this single requested gallery image.\nExact subject: ONE beige round tablecloth with the exact central circular green pine wreath, red berries and pinecones, and its vintage Santa and snowman winter border with green evergreen details and cream-gold border accents. Retain the reference printed illustrations, scale, spacing, colors and actual edge outline. Actual sale unit: one tablecloth only. Confirmed full product size: 152 cm diameter / 59.84 in diameter.\nGallery image 5 — pure-white isolated product image. Square high-resolution studio photograph on perfectly pure white RGB 255,255,255 background. Show exactly ONE actual tablecloth by itself, fully visible, cleanly laid flat in a top-down view, preserving its true round or rectangular outline and the exact reference print. Correct full-product proportions. Its longest span occupies approximately 85% of the canvas with a small even white safety margin. Only a subtle natural contact shadow. No table underneath, no chairs, no plates, no vase, no hands, no room, no props, no decorations, no measuring marks, no insets, no logos, no watermark, no added text. The original English printed on the cloth, if present in the reference, remains part of the product print.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg"
+    },
+    {
+      "index": 6,
+      "filename": "06_size.png",
+      "prompt": "Create ONE final image for an Amazon Haul-style six-image product gallery. Photorealistic product photography, natural true-to-life texture, soft real light, clean composition, consistent warm neutral/ivory/forest-green visual style. Image 1 is the sole product identity reference, not a scene to copy. Preserve that actual product and print faithfully: no redesigned motifs, no altered colors, no extra sold items, no new hardware, lace, seams or accessories. Remove reference watermarks, Chinese promotional badges, platform logos and overlays. All added text must be sparse English only, exactly as specified. Original English that is physically part of the product print may remain exactly as in the reference. No prices, discounts, brands, medical language, exaggerated claims or unverified benefits. Do not invent waterproofing, heat resistance, washing instructions, packaging facts or dimensions. No live people. Every lifestyle scene must include clearly recognizable Christmas decorations such as a decorated tree, wreath, string lights, baubles or gifts; the product print alone is not enough. Keep decorations from obscuring the product. Do not produce a contact sheet of all six requested images. Produce only this single requested gallery image.\nExact subject: ONE beige round tablecloth with the exact central circular green pine wreath, red berries and pinecones, and its vintage Santa and snowman winter border with green evergreen details and cream-gold border accents. Retain the reference printed illustrations, scale, spacing, colors and actual edge outline. Actual sale unit: one tablecloth only. Confirmed full product size: 152 cm diameter / 59.84 in diameter.\nGallery image 6 — verified size graphic. Square clean ivory studio layout. Show a full top-down view of this exact round tablecloth, with the correct circular outline and faithful print, centered with clear margins. Add a single thin restrained forest-green diameter measurement line with two arrowheads. Exact English text only: \"Tablecloth Size\" and \"Diameter: 152 cm / 59.84 in\". The measurement is the diameter of the entire cloth, not a suggested table diameter. No table-size recommendation, drop-length claim, package sizes, weight, fake perspective ruler, extra measurements or unverified text. Keep the design readable and the typography restrained.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg"
+    }
+  ],
+  "images": [
+    {
+      "name": "01_lifestyle.png",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-a18ca78d-e010-4907-a74a-6572461989c7.png",
+      "qa": "passed",
+      "filename": "01_lifestyle.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "5b4963ce41341356ccdc7d985f3f01006207ca0584eea2f771c46cba11898948"
+    },
+    {
+      "name": "02_features.png",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-f3ed97e5-0b77-49ab-9bcc-26fda5c907fb.png",
+      "qa": "passed",
+      "filename": "02_features.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "fe6f609bfffbf347736436a19bd5acd00fadc2425de8574e08ed9da37e019041"
+    },
+    {
+      "name": "03_scenarios.png",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-d8087530-44f1-4b4c-872a-7ec04549ab07.png",
+      "qa": "passed",
+      "filename": "03_scenarios.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "0522d04299d9857f0b5fb970a0b9456f79f505bb3d7c1232c204de1bb83dcafc"
+    },
+    {
+      "name": "04_details.png",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-0d667833-bcd4-4b0c-9e24-dcfb600c98ad.png",
+      "qa": "passed",
+      "filename": "04_details.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "5d78d83dc1d9146b0e3030c8f453e0976ade7f502a90fcb0d99386f90e2c4920"
+    },
+    {
+      "name": "05_white.png",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-10ffe3f5-95af-4dc5-a584-8009f220ab32.png",
+      "qa": "passed",
+      "filename": "05_white.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "dedf0cfdf62301c48eba05673080353ce81a5839d55e02e5b476cc26da2d0b36"
+    },
+    {
+      "name": "06_size.png",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-153a66ca-1550-4a22-961a-7457f16953b5.png",
+      "qa": "passed",
+      "filename": "06_size.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "72c70ad788f5deb62ab9182161996697af3013857071b8d156ba818517ac132d"
+    }
+  ],
+  "generation_method": "builtin image_gen, one independent call per asset",
+  "dimension_evidence": {
+    "source": "successful TABLECLOTH upload template, supplier9072 cart screenshot confirmed",
+    "size_cm": 152,
+    "size_type": "full tablecloth diameter",
+    "unit_count": 1
+  },
+  "qa_status": "passed",
+  "qa_notes": "Every final image visually reviewed against original real reference: correct selected artwork, colors and actual sold item count; no supplier/platform overlays, no invented functional claims; lifestyle scenes have real recognizable Christmas decor; white background image contains only single product; dimensions and units agree with confirmed template.",
+  "retry_prompt_files": []
+}

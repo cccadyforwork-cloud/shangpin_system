@@ -1,0 +1,24 @@
+{
+  "product_name": "户外过滤笔",
+  "workbench_owner": "cccady",
+  "workbench_store": "2店",
+  "status": "ready_for_upload",
+  "latest_draft": "03_产品详情页/户外过滤笔_产品资料.xlsx",
+  "updated_at": "2026-11-30T01:08:34",
+  "source_template": "05_模版原件/WATER_PURIFICATION_UNIT.xlsm",
+  "workbench_note": "V1 上传反馈：绿色子体 CA-WaterFilter2-Green 因 90220 缺少 Included Components 失败，父体成功。已生成 V2，按标准随货保护盖填 Cover；两个 SKU 均 Full Update；其余字段与 V1 相同；自检 0 错误、0 警告。V2 待上传 Amazon。",
+  "sku_count": 2,
+  "confirmed_at": "2026-11-29T12:59:15",
+  "latest_template": "05_填表版本/户外过滤笔V2.xlsx",
+  "written_field_count": 43,
+  "template_error_count": 0,
+  "version_notes": {
+    "V1": "首次建档：沿用二店旧项目 WATER_PURIFICATION_UNIT 原模板，仅上新款 O-A6 绿色子体。用户指定详情页_07.jpg 为实际规格依据；用户确认 $1.77 配送费档位，单件包装按 4_8_oz 默认值填写；模板自检 0 错误。",
+    "V2": "修正 Amazon 90220：绿色子体 Included Components=Cover（标准随货保护盖）。父体与子体均 Full Update；与 V1 对比仅此字段变化；模板自检 0 错误、0 警告，待重新上传。"
+  },
+  "shipping_tier_confirmed_at": "2026-11-29",
+  "failed_template": "05_填表版本/户外过滤笔V1.xlsx",
+  "latest_failure_report": "06_处理报告/户外过滤笔V1-processing-summary.xlsm",
+  "last_upload_feedback_error_count": 1,
+  "latest_fix_report": "06_处理报告/户外过滤笔V1反馈与V2修正.md"
+}

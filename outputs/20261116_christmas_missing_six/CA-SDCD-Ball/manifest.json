@@ -1,0 +1,129 @@
+{
+  "sku": "CA-SDCD-Ball",
+  "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+  "product_kind": "placemat",
+  "quantity": 1,
+  "actual_size_cm": "45 x 30 cm",
+  "actual_size_in": "17.72 x 11.81 in",
+  "dimension_evidence": {
+    "template": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/outputs/grouped/二店_圣诞桌旗餐垫三组父子体V3.xlsm",
+    "technical_field": "item_length_width length/width Inches, number_of_items=1,item_package_quantity=1",
+    "supplier_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html"
+  },
+  "generation_method": "builtin image_gen, one independent call per asset",
+  "prompts": [
+    {
+      "name": "01_lifestyle",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDCD-Ball: ivory textured rectangular placemat with a thin charcoal scalloped edge, pale gray snowflakes and a centered horizontal cluster of red and silver Christmas baubles, pine foliage and berries. This SKU sells exactly ONE placemat, 45 x 30 cm (17.72 x 11.81 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. Use ONLY the placemat product. Do not add a matching runner. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare composition. Show ONE placemat in a clearly different real warm neutral dining room from the reference. Lay the single placemat in the foreground on a wood table, mostly unobscured and large enough to inspect the artwork, with a cup or plate beside it rather than on the central print; no second mat or runner. Include an unmistakable actual decorated Christmas tree with baubles and warm string lights plus a subtle garland or wreath in the background. Product must remain the main focal point. No added text or dimension marks.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/01_lifestyle.png"
+    },
+    {
+      "name": "02_features",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDCD-Ball: ivory textured rectangular placemat with a thin charcoal scalloped edge, pale gray snowflakes and a centered horizontal cluster of red and silver Christmas baubles, pine foliage and berries. This SKU sells exactly ONE placemat, 45 x 30 cm (17.72 x 11.81 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. Use ONLY the placemat product. Do not add a matching runner. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare clean product feature graphic on warm ivory. One large accurate complete placemat hero plus exactly three genuine circular close-up crops showing this same product's printed artwork, visible weave and scalloped finished edge. Small fine dark evergreen labels only: \"Printed Design\", \"Fabric Texture\", \"Scalloped Edge\". Detail crops must faithfully correspond to real details on the product, not invented functions. A very subtle real festive bokeh backdrop may appear behind hero. No size, weight, rulers or performance claims.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/02_features.png"
+    },
+    {
+      "name": "03_scenarios",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDCD-Ball: ivory textured rectangular placemat with a thin charcoal scalloped edge, pale gray snowflakes and a centered horizontal cluster of red and silver Christmas baubles, pine foliage and berries. This SKU sells exactly ONE placemat, 45 x 30 cm (17.72 x 11.81 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. Use ONLY the placemat product. Do not add a matching runner. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nVertical 2:3 editorial poster. Top area: ONE accurate prominent placemat product and short heading \"Everyday Use\". Lower area: exactly FOUR narrow tall rounded capsule photo panels arranged side by side horizontally. Each panel shows this SAME single placemat used naturally in a different believable setting: festive dining table, breakfast nook, sideboard display, covered indoor holiday gathering table. Each panel must contain obvious actual Christmas tree/garland/wreath/stringlight props separate from the product print, while product design remains identifiable and same scale. Each panel has a single placemat and NO runners. Calm ivory background, restrained evergreen heading, plenty of clean space. No other labels, no dimensions.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/03_scenarios.png"
+    },
+    {
+      "name": "04_details",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDCD-Ball: ivory textured rectangular placemat with a thin charcoal scalloped edge, pale gray snowflakes and a centered horizontal cluster of red and silver Christmas baubles, pine foliage and berries. This SKU sells exactly ONE placemat, 45 x 30 cm (17.72 x 11.81 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. Use ONLY the placemat product. Do not add a matching runner. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare tactile-detail graphic. Faded softly defocused Christmas dining-room scene as background with unmistakable tree baubles, string lights or wreath. Foreground: large truthful macro view of this placemat's printed fabric and one smaller corresponding complete product view; show realistic textile weave and scalloped edge, not painted plastic or thick upholstery. Only two tiny English labels: \"Fabric Texture\" and \"Print Detail\". No invented test graphics, dimensions, inch/cm/lb/weight or numerical parameters.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/04_details.png"
+    },
+    {
+      "name": "05_white",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDCD-Ball: ivory textured rectangular placemat with a thin charcoal scalloped edge, pale gray snowflakes and a centered horizontal cluster of red and silver Christmas baubles, pine foliage and berries. This SKU sells exactly ONE placemat, 45 x 30 cm (17.72 x 11.81 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. Use ONLY the placemat product. Do not add a matching runner. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare Amazon catalog image on absolutely pure solid white background #FFFFFF. Show ONLY exactly ONE complete placemat, straight flat top-down natural product photography, no scene, no props, no utensils, no tree, no hands, no packaging, no overlay text, no logo or watermark. Product long edge occupies about 85% of image width with all edges fully visible, faithful 45:30 landscape aspect ratio. Keep placemat landscape. Preserve existing printed greeting if part of product. Minimal soft grounding shadow only.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/05_white.png"
+    },
+    {
+      "name": "06_size",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDCD-Ball: ivory textured rectangular placemat with a thin charcoal scalloped edge, pale gray snowflakes and a centered horizontal cluster of red and silver Christmas baubles, pine foliage and berries. This SKU sells exactly ONE placemat, 45 x 30 cm (17.72 x 11.81 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. Use ONLY the placemat product. Do not add a matching runner. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare clean accurate product size diagram on ivory-white backdrop. Show exactly ONE complete placemat laid flat top-down, long edge horizontal. Faithful 45:30 rectangle proportions and scalloped finished edge. Use thin dark evergreen dimension arrows: long-edge label \"45 cm / 17.72 in\" and short-edge label \"30 cm / 11.81 in\". One small bottom caption \"1 Placemat\". Dimension lines outside product without obscuring print. No other figures, props, claims or labels.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/06_size.png"
+    }
+  ],
+  "images": [
+    {
+      "name": "01_lifestyle",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-eea83cf4-4875-45aa-88c7-a6ac4df0cdf3.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "9802a3732f4462939872e872d93e6f7518594ccbc069b54b6b056fa1d19809ff",
+      "filename": "01_lifestyle.png"
+    },
+    {
+      "name": "02_features",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-abfc98b9-8e60-4d9f-986b-93849ff86055.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "c48f3c49f3ab28747c6983724bb4d933270507fc51d7d76b9aecb794fb55e2ee",
+      "filename": "02_features.png"
+    },
+    {
+      "name": "03_scenarios",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-a2693e67-89ce-4612-954f-0de997b6ab8f.png",
+      "qa": "passed",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "f6f2acb33ef8d1b8e634767725fb8bb2b28f7a61e2a1340b4d897f2c726f69d9",
+      "filename": "03_scenarios.png"
+    },
+    {
+      "name": "04_details",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-3640e7bb-8eeb-43ec-9267-4e857ddb214d.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "6393dbf5c2f28395942b797245856d4bd90426bd947aaf84b2e6c40466a22ef4",
+      "filename": "04_details.png"
+    },
+    {
+      "name": "05_white",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-11a7352a-aa87-4bb7-a506-6c20180ee3b9.png",
+      "qa": "passed",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "sha256": "60aab17af9fe68e4ed8ad4649e8d887a05015e770823b38b9461cf188d7f453a",
+      "filename": "05_white.png"
+    },
+    {
+      "name": "06_size",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-5679f9ef-50d8-4672-8824-2d1720fc24e5.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "236749a6045bab3cde429a2ae4fbd20c26b89f5449b36bdd62cb0a2ee7bf0a48",
+      "filename": "06_size.png"
+    }
+  ],
+  "qa_status": "passed",
+  "qa_notes": "Every final image visually reviewed against original real reference: correct selected artwork, colors and actual sold item count; no supplier/platform overlays, no invented functional claims; lifestyle scenes have real recognizable Christmas decor; white background image contains only single product; dimensions and units agree with confirmed template.",
+  "retry_prompt_files": []
+}

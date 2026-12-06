@@ -1,0 +1,139 @@
+{
+  "sku": "CA-SDZQ-Santa",
+  "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+  "product_kind": "table runner",
+  "quantity": 1,
+  "actual_size_cm": "183 x 33 cm",
+  "actual_size_in": "72.05 x 12.99 in",
+  "dimension_evidence": {
+    "template": "/Users/cc/Library/Application Support/shangpin_system/distribution_workbench/distribution-cccady-christmas-2026-11-13/outputs/grouped/二店_圣诞桌旗餐垫三组父子体V3.xlsm",
+    "technical_field": "item_length_width length/width Inches, number_of_items=1,item_package_quantity=1",
+    "supplier_html": "/Users/cc/Desktop/跨境temu热卖桌旗餐垫圣诞款节日氛围装饰家居软装数码印花桌旗 - 阿里巴巴.html"
+  },
+  "generation_method": "builtin image_gen, one independent call per asset",
+  "prompts": [
+    {
+      "name": "01_lifestyle",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Santa: long red rectangular table runner with thin charcoal scalloped edge, original yellow Christmas greeting and cartoon Santa with bell and red gift sack, white snowflakes. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare composition. Show ONE table runner in a clearly different real warm neutral dining room from the reference. Lay the long runner along the center of a wood dining table, most of the length and both scalloped long edges visible, ends draping naturally; no placemats. Include an unmistakable actual decorated Christmas tree with baubles and warm string lights plus a subtle garland or wreath in the background. Product must remain the main focal point. No added text or dimension marks.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/01_lifestyle.png"
+    },
+    {
+      "name": "02_features",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Santa: long red rectangular table runner with thin charcoal scalloped edge, original yellow Christmas greeting and cartoon Santa with bell and red gift sack, white snowflakes. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare clean product feature graphic on warm ivory. One large accurate complete table runner hero plus exactly three genuine circular close-up crops showing this same product's printed artwork, visible weave and scalloped finished edge. Small fine dark evergreen labels only: \"Printed Design\", \"Fabric Texture\", \"Scalloped Edge\". Detail crops must faithfully correspond to real details on the product, not invented functions. A very subtle real festive bokeh backdrop may appear behind hero. No size, weight, rulers or performance claims.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/02_features.png"
+    },
+    {
+      "name": "03_scenarios",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Santa: long red rectangular table runner with thin charcoal scalloped edge, original yellow Christmas greeting and cartoon Santa with bell and red gift sack, white snowflakes. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nVertical 2:3 editorial poster. Top area: ONE accurate prominent table runner product and short heading \"Everyday Use\". Lower area: exactly FOUR narrow tall rounded capsule photo panels arranged side by side horizontally. Each panel shows this SAME single table runner used naturally in a different believable setting: festive dining table, breakfast nook, sideboard display, covered indoor holiday gathering table. Each panel must contain obvious actual Christmas tree/garland/wreath/stringlight props separate from the product print, while product design remains identifiable and same scale. Each panel has a single long runner and NO placemats. Calm ivory background, restrained evergreen heading, plenty of clean space. No other labels, no dimensions.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/03_scenarios.png"
+    },
+    {
+      "name": "04_details",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Santa: long red rectangular table runner with thin charcoal scalloped edge, original yellow Christmas greeting and cartoon Santa with bell and red gift sack, white snowflakes. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare tactile-detail graphic. Faded softly defocused Christmas dining-room scene as background with unmistakable tree baubles, string lights or wreath. Foreground: large truthful macro view of this table runner's printed fabric and one smaller corresponding complete product view; show realistic textile weave and scalloped edge, not painted plastic or thick upholstery. Only two tiny English labels: \"Fabric Texture\" and \"Print Detail\". No invented test graphics, dimensions, inch/cm/lb/weight or numerical parameters.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/04_details.png"
+    },
+    {
+      "name": "05_white",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Santa: long red rectangular table runner with thin charcoal scalloped edge, original yellow Christmas greeting and cartoon Santa with bell and red gift sack, white snowflakes. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare pure white studio catalog canvas, no props or added text. Lay the ONE long runner VERTICALLY, portrait orientation, its long edge occupies 85 percent of canvas height. True length-to-width ratio 183:33 = 5.545:1; very narrow long strip. Preserve original reference artwork upright: ONE Santa with bell and gift sack at BOTTOM SHORT END, the original yellow greeting above him on red. Preserve greeting verbatim \"Merry Christmas and happy new year\". Do not move Santa to the middle, rotate him sideways or duplicate him. Finished charcoal scallops all around, complete product visible. No placemat thumbnail, utensils, watermark or extra wording.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/05_white.png"
+    },
+    {
+      "name": "06_size",
+      "prompt": "Use case: product-mockup. Create one new high quality photorealistic product image. The supplied image is the sole real product reference for CA-SDZQ-Santa: long red rectangular table runner with thin charcoal scalloped edge, original yellow Christmas greeting and cartoon Santa with bell and red gift sack, white snowflakes. This SKU sells exactly ONE table runner, 183 x 33 cm (72.05 x 12.99 in), not a coordinated set. Preserve printed artwork, colors, fine fabric texture, charcoal scalloped finished edge and actual product aspect ratio exactly. The reference is a supplier collage: use ONLY the long runner itself, never its upper-left placemat thumbnail. Do not include any placemat. Remove all Chinese supplier watermark overlays; do not reproduce supplier/platform names. Keep original legible English printed on fabric accurately if present; do not invent altered spelling. No exaggerated thickness, fake embossed art, extra tassels or invented embroidery. No people. No price, discount, logos, brand claims, waterproof/heat resistant/medical claims. Any added typography must be minimal correct English. Soft daylight, natural shadows, premium restrained ivory and evergreen art direction.\n\nSquare ivory-white size diagram. Lay ONE runner VERTICALLY, true thin 183:33 proportions. Preserve original upright art: ONE Santa with bell and gift sack at BOTTOM SHORT END and original yellow Christmas greeting above him, red field along the remaining length. Do not turn the artwork sideways, move Santa to center or duplicate him. Thin arrows outside product: vertical long edge label \"183 cm / 72.05 in\", bottom short edge label \"33 cm / 12.99 in\". Small caption \"1 Table Runner\". No other props or numbers.",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+      "final_file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/06_size.png"
+    }
+  ],
+  "images": [
+    {
+      "name": "01_lifestyle",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-ef2577f9-6d33-4aab-be09-dd17dac3b413.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "4a8c468ac92b7eed7f6733448205fe2a7183f0f5f0a8c9b52047931c0f8e0f9d",
+      "filename": "01_lifestyle.png"
+    },
+    {
+      "name": "02_features",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-3989d536-4f7d-45d3-9e74-3644939e63c4.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "9071d3db61a84db5cdfd4f6c1cda7384d7b53db76796ecadb2e372b8b536f31a",
+      "filename": "02_features.png"
+    },
+    {
+      "name": "03_scenarios",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-381b2602-b0c2-4564-9cb9-61a2fd6a81fb.png",
+      "qa": "passed",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "90329a61eed10e7d82e56eab3317d33469e402d8c818b925852885abd2c20bd8",
+      "filename": "03_scenarios.png"
+    },
+    {
+      "name": "04_details",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-dfc9a231-8f99-4bf0-b564-15db4d98ea62.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "15e417c3543ba39b8eb0c4c78d13591bf7a1fd495497ae093512bebb5923e28c",
+      "filename": "04_details.png"
+    },
+    {
+      "name": "05_white",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-0769e174-3d8e-48ee-8e7f-5fde7ee3fd3c.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "c0f734decfeedf4b928217a03fd7dde10c3e3fab26835f5a49f93aa67cd1e3cc",
+      "filename": "05_white.png"
+    },
+    {
+      "name": "06_size",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-52eb5556-6e04-4bd7-bd7f-2fba026d81c7.png",
+      "qa": "passed",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "ca32f5262518d04a1c7e4cc1df4ccea5594eb363a440992f994d38b12939136e",
+      "filename": "06_size.png"
+    }
+  ],
+  "rejected_attempts": [
+    {
+      "name": "03_scenarios",
+      "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-ca5e357b-fc9c-4678-9533-509296c281e5.png",
+      "qa": "Pending visual review"
+    }
+  ],
+  "qa_status": "passed",
+  "qa_notes": "Every final image visually reviewed against original real reference: correct selected artwork, colors and actual sold item count; no supplier/platform overlays, no invented functional claims; lifestyle scenes have real recognizable Christmas decor; white background image contains only single product; dimensions and units agree with confirmed template.",
+  "retry_prompt_files": [
+    "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/03_scenarios_retry1.txt"
+  ]
+}

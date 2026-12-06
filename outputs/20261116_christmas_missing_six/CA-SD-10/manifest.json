@@ -1,0 +1,97 @@
+{
+  "sku": "CA-SD-10",
+  "tool": "built-in image_gen",
+  "reference_source": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-10.jpg",
+  "reference_limitation": "User exact purchased variant9020 screenshot thumbnail309px. Scene/pattern fidelity checked against this; unseen microdetails cannot be independently verified.",
+  "dimensions_cm": {
+    "diameter": 152
+  },
+  "dimensions_evidence": "User confirmed round cloth152×152cm; exact purchased variant9020.",
+  "pack_count": 1,
+  "files": [
+    {
+      "index": 1,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-10/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-5722341e-0b45-438f-8463-8de440bb941f.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "c08b6b5e2c71466448ab15cc969cc31e5e1e97339fb89bf87521e246385d4226",
+      "qa": "One round ivoryNativity snowyforest printedcloth; new room distinct source, recognizabletree wreath and lights; no standalone nativity props, no text. Source309px limits microart verification.",
+      "status": "passed"
+    },
+    {
+      "index": 2,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-10/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-418d7714-a6b0-4cf2-afcc-3c94b92a6c11.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "bba629f792cf4151b5afcf8320c8ffed6580fa8d2e4f9b1a7d7a566a5358d0c8",
+      "qa": "Mainone roundcloth with3 closeups of snowyNativity print border and folds, no performanceclaims; clearChristmas tree and wreath. Lowres source limits microdetails.",
+      "status": "passed"
+    },
+    {
+      "index": 3,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-10/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-49113c41-626f-4675-aec4-ec8fe620f643.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "f64da38788acbb97e2caf340887d8105d931a8257671dfec86d224cba984beb1",
+      "qa": "Portrait four distinct Christmas uses of same roundNativity cloth; allscenes tree/wreath/garland visible, no actual Nativity props.",
+      "status": "passed"
+    },
+    {
+      "index": 4,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-10/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-dfccf999-71d6-4c7e-b8b9-f17e52e47f88.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "1864d33854b13bdeec45c45e1631d056c99811394b64dee46569851e552db376",
+      "qa": "Three short factual labels and actual print/edge/drape details, no dimensions or specs, visible Christmas tree wreath lights.",
+      "status": "passed"
+    },
+    {
+      "index": 5,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-10/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-9886cc9a-4885-4ef7-8c15-60510da20c5e.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "e541760f93fd6b340c8752fe758f4c0d4e403d2deacf87a8b2cc6763ea7f91ab",
+      "qa": "One full circularcloth isolated on white, no table/props/text; visible referencepattern matched, consistent same6segment radiallayout as sizegraphic. Hiddenfullcircle details unverifiable from309px source.",
+      "status": "passed"
+    },
+    {
+      "index": 6,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-10/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-c09d5ba5-b8c3-4d7a-a191-e1d6a423b9f3.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "b148541e1c7aad491c1659a7f8ff615b428c0c82c8e275f327a0630d4a045c31",
+      "qa": "Wholeclothdiameter152cm59.84in correct, not tablediameter; flatroundclothonly; lowresolutionreference limits exact fullcircumference motif verification.",
+      "status": "passed"
+    }
+  ],
+  "qa": {
+    "1": "One round ivoryNativity snowyforest printedcloth; new room distinct source, recognizabletree wreath and lights; no standalone nativity props, no text. Source309px limits microart verification.",
+    "2": "Mainone roundcloth with3 closeups of snowyNativity print border and folds, no performanceclaims; clearChristmas tree and wreath. Lowres source limits microdetails.",
+    "3": "Portrait four distinct Christmas uses of same roundNativity cloth; allscenes tree/wreath/garland visible, no actual Nativity props.",
+    "4": "Three short factual labels and actual print/edge/drape details, no dimensions or specs, visible Christmas tree wreath lights.",
+    "5": "One full circularcloth isolated on white, no table/props/text; visible referencepattern matched, consistent same6segment radiallayout as sizegraphic. Hiddenfullcircle details unverifiable from309px source.",
+    "6": "Wholeclothdiameter152cm59.84in correct, not tablediameter; flatroundclothonly; lowresolutionreference limits exact fullcircumference motif verification.",
+    "source_scope": "Visible prototype only; hidden layout and microart unverified."
+  },
+  "completed": true,
+  "verification_scope": "Manually compared each output to original visible product, count, outline, color, motif family, trim, text and dimensions. Generative reconstruction is not a pixel-exact reproduction.",
+  "reference_limitations": "Original procurement photo is309×310px and only shows draped frontside. Visible Nativity stable, sheep, snowyfir and ivory palette checked. Tiny人物art and hidden fullcircumference repeat count cannot be verified. White and size views have matching generated6segment circularlayout; do not claim complete restoration."
+}

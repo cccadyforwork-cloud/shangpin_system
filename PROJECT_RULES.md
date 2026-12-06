@@ -142,6 +142,8 @@ batteries_included = No
 supplier_declared_dg_hz_regulation = Not Applicable
 ```
 
+非 Parent 行的包装长、宽、高和包装重量按已确认的配送费档位，从 `config/logistics_tiers.json` 取默认值并换算为 Inches / Pounds。不得在同一档位下混填旧档位默认值或供应商提供的另一组包装数值；改档位时同步更新所有包装字段。若 Item Weight 原本由旧档位默认重量派生，也同步更新；有独立实测依据的商品本体尺寸和重量仍按实际资料填写，并与包装字段区分。
+
 非电池商品不要填写：
 
 ```text
@@ -186,7 +188,7 @@ manufacturer = Generic
 - `TOWEL`
 - `PROTECTIVE_GLOVE`
 
-WATER_PURIFICATION_UNIT 上传反馈 `90220` 已确认子体需填写 Special Features、Capacity Unit、Purification Method、Container Type、商品本体 Length Unit。V2 上传反馈 `99022` 进一步确认 `item_length_width_height` 必须完整填写长、宽、高三组数值及单位，不能只补长度。尺寸须取实际商品本体；圆柱形商品经资料确认直径后，宽度和高度可按直径填写。容量数值和单位成对填写；Container Type 必须来自当前模板 Valid Values，并记录分类选择依据。该分类字段不代表套装附带对应容器，套装内容须按实际选款填写。
+WATER_PURIFICATION_UNIT 上传反馈 `90220` 已确认子体需填写 Included Components、Special Features、Capacity Unit、Purification Method、Container Type、商品本体 Length Unit。V2 上传反馈 `99022` 进一步确认 `item_length_width_height` 必须完整填写长、宽、高三组数值及单位，不能只补长度。尺寸须取实际商品本体；圆柱形商品经资料确认直径后，宽度和高度可按直径填写。容量数值和单位成对填写；Included Components 和 Container Type 必须来自当前模板 Valid Values，并记录分类选择依据。Container Type 不代表套装附带对应容器；Included Components 须对应实际随货部件，不能把可选配件写入。
 
 这些规则只对对应 Product Type 生效，不能泛化到所有模板。
 

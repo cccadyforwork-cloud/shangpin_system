@@ -540,6 +540,7 @@ PRODUCT_TYPE_FEEDBACK_REQUIRED_FIELDS = {
         "Product Compliance Certificate": "required_product_compliance_certificate[marketplace_id=ATVPDKIKX0DER]#1.value",
     },
     "WATER_PURIFICATION_UNIT": {
+        "Included Components": "included_components[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
         "Special Features": "special_feature[marketplace_id=ATVPDKIKX0DER][language_tag=en_US]#1.value",
         "Capacity": "capacity[marketplace_id=ATVPDKIKX0DER]#1.value",
         "Capacity Unit": "capacity[marketplace_id=ATVPDKIKX0DER]#1.unit",

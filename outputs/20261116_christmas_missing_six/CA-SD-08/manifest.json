@@ -1,0 +1,96 @@
+{
+  "sku": "CA-SD-08",
+  "tool": "built-in image_gen",
+  "reference_source": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/supplements/CA-SD-08.png",
+  "product_description": "ONE long narrow dark evergreen fabric table runner with fine repeated metallic-gold bell and small snowflake/star motifs. Straight rectangular fabric ends with ivory cream thread fringe across BOTH short ends, approximately 8cm visible fringe as reference. Flat printed weave, not raised embroidery. Keep the small delicate golden repeating print and exact green shade, NO giant central tree and NO pointed tips.",
+  "dimensions_cm": {
+    "length": 180,
+    "width": 30
+  },
+  "dimensions_evidence": "User stated30×180cm; successful current V3 圣诞桌旗圆桌布单链接01至11V3.xlsx Template row14 size70.87×11.81in, quantity1.",
+  "pack_count": 1,
+  "files": [
+    {
+      "index": 1,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-08/01_lifestyle.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-d1684daa-998e-4f0f-b4e5-d1464674aee3.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "23793ea093c82abc3410a81abe16003f06227b6725b8e427186213e8012cfff0",
+      "qa": "Dark green repeated gold bell motifs and ivory shortend fringe, one long runner; lit decorated tree and wreath visible, no text.",
+      "status": "passed"
+    },
+    {
+      "index": 2,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-08/02_features.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-363a3f46-976a-463f-808f-882388ee174b.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "bc80168762e1eeff78b4ebb6ae17bbcb1b2221c809527d06447d76384fb7233e",
+      "qa": "Three accurate goldprint/weave/fringe detail circles; one long green runner; clear tree wreath and garland; no unsupported claims.",
+      "status": "passed"
+    },
+    {
+      "index": 3,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-08/03_scenarios.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-9794acff-2fe2-449f-8a99-be5cfc0bae37.png",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "sha256": "702c65dc147ff182985b7b0c12f7a2b4424d04b94cde9310e1ee036a98f3f7c4",
+      "qa": "Four distinct Christmas capsule scenes, same dark green goldprint and ivory fringe, one runner per use scene.",
+      "status": "passed"
+    },
+    {
+      "index": 4,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-08/04_details.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-f890f92d-0c42-454c-badd-83faeffcf581.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "5455a1694b38a374809edb8acbb8adf80aaee439d4a790d5ddabd56d9a2702ee",
+      "qa": "Fine goldbell printed woven fabric and ivory fringe; two macro details; no dimension lines/numbers; visible decorated Christmas background.",
+      "status": "passed"
+    },
+    {
+      "index": 5,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-08/05_white.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-89a06944-5c4c-423b-9e69-edb17cc1067a.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "797e6aa76ab39d08834718622a0e2620e204cd729910d5f8a6e31e47f32f7f60",
+      "qa": "One complete unrolled dark green narrow runner with both ivory fringes, ratio approximately6to1, white background only, no text or props.",
+      "status": "passed"
+    },
+    {
+      "index": 6,
+      "path": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-08/06_size.png",
+      "generated_original": "/Users/cc/.codex/generated_images/01a1e012-61b4-7581-946b-2ba10b252839/exec-4e3e9a20-99b0-4bb8-bb99-1000acb28191.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "sha256": "70f4599d33197705d01590ffca0022baaa2fb8d9a1be0c5a7956c8ffd6669771",
+      "qa": "Accurate180cm70.87in and30cm11.81in text, one runner, darkgreen goldbell print and two ivoryfringes; no other specs.",
+      "status": "passed"
+    }
+  ],
+  "qa": {
+    "1": "Dark green repeated gold bell motifs and ivory shortend fringe, one long runner; lit decorated tree and wreath visible, no text.",
+    "2": "Three accurate goldprint/weave/fringe detail circles; one long green runner; clear tree wreath and garland; no unsupported claims.",
+    "3": "Four distinct Christmas capsule scenes, same dark green goldprint and ivory fringe, one runner per use scene.",
+    "4": "Fine goldbell printed woven fabric and ivory fringe; two macro details; no dimension lines/numbers; visible decorated Christmas background.",
+    "5": "One complete unrolled dark green narrow runner with both ivory fringes, ratio approximately6to1, white background only, no text or props.",
+    "6": "Accurate180cm70.87in and30cm11.81in text, one runner, darkgreen goldbell print and two ivoryfringes; no other specs."
+  },
+  "completed": true,
+  "verification_scope": "Manually compared each output to original visible product, count, outline, color, motif family, trim, text and dimensions. Generative reconstruction is not a pixel-exact reproduction."
+}

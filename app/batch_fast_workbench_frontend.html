@@ -351,14 +351,18 @@
       </tr>`;
     }
     function imageGroupCell(row) {
-      if(isDistribution && !row.image_source_available) return '<span class="path" title="无亚马逊原链接">—</span>';
       const groups=row.image_groups?.length?row.image_groups:[row.image_group || {}];
+      const canFetchSource=!isDistribution || row.image_source_available;
+      if(!canFetchSource && !groups.some(group=>group.generated_count || group.zip?.exists)) return '<span class="path" title="无亚马逊原链接">—</span>';
       const cards=groups.map(group=>{
         const label=groups.length>1 || group.label?`<span class="image-group-label">${esc(group.label || '图组')}</span>`:'';
         const key=esc(group.key || 'default');
         const fetchLabel=group.reference_count?'重新获取原产品图组':'获取原产品图组';
-        const fetchButton=`<button class="btn small fetch-reference-images" data-image-group="${key}">${fetchLabel}</button>`;
-        if(group.generated_count || group.zip?.exists) return `<div class="image-group">${label}<span class="image-status ready">已生成 ${group.generated_count || 0} 张</span>${fetchButton}<button class="btn small primary export-images-desktop" data-image-group="${key}">下载图组到桌面</button><button class="btn small generate-images" data-image-group="${key}">重新生成新图组</button></div>`;
+        const fetchButton=canFetchSource?`<button class="btn small fetch-reference-images" data-image-group="${key}">${fetchLabel}</button>`:'';
+        const zipButton=group.zip?.exists?`<a class="btn small" download href="${fileUrl(group.zip.path)}">下载图组 ZIP</a>`:'';
+        const desktopButton=canFetchSource?`<button class="btn small primary export-images-desktop" data-image-group="${key}">下载图组到桌面</button>`:'';
+        const regenerateButton=canFetchSource?`<button class="btn small generate-images" data-image-group="${key}">重新生成新图组</button>`:'';
+        if(group.generated_count || group.zip?.exists) return `<div class="image-group">${label}<span class="image-status ready">已生成 ${group.generated_count || 0} 张</span>${fetchButton}${desktopButton}${zipButton}${regenerateButton}</div>`;
         if(group.status==='生成中') return `<div class="image-group">${label}<span class="image-status">生成中，请稍后刷新</span></div>`;
         const detail=group.reference_count?`已获取原图 ${group.reference_count} 张`:'尚未获取原产品图组';
         const canGenerate=Boolean(group.reference_count && state.data.image_api_configured);

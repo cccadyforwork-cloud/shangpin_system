@@ -1,0 +1,496 @@
+{
+  "method": "builtin image_gen; independent call for each image, original real reference included each call",
+  "sku_count": 6,
+  "image_count": 36,
+  "qa_status": "passed",
+  "skus": [
+    {
+      "sku": "CA-SDCD-Ball",
+      "manifest": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/manifest.json",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Ball.jpg",
+      "size": "45 x 30 cm",
+      "unit_count": 1,
+      "images": [
+        {
+          "name": "01_lifestyle",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/01_lifestyle.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-eea83cf4-4875-45aa-88c7-a6ac4df0cdf3.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "9802a3732f4462939872e872d93e6f7518594ccbc069b54b6b056fa1d19809ff",
+          "filename": "01_lifestyle.png"
+        },
+        {
+          "name": "02_features",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/02_features.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-abfc98b9-8e60-4d9f-986b-93849ff86055.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "c48f3c49f3ab28747c6983724bb4d933270507fc51d7d76b9aecb794fb55e2ee",
+          "filename": "02_features.png"
+        },
+        {
+          "name": "03_scenarios",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/03_scenarios.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-a2693e67-89ce-4612-954f-0de997b6ab8f.png",
+          "qa": "passed",
+          "pixels": [
+            1024,
+            1536
+          ],
+          "sha256": "f6f2acb33ef8d1b8e634767725fb8bb2b28f7a61e2a1340b4d897f2c726f69d9",
+          "filename": "03_scenarios.png"
+        },
+        {
+          "name": "04_details",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/04_details.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-3640e7bb-8eeb-43ec-9267-4e857ddb214d.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "6393dbf5c2f28395942b797245856d4bd90426bd947aaf84b2e6c40466a22ef4",
+          "filename": "04_details.png"
+        },
+        {
+          "name": "05_white",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/05_white.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-11a7352a-aa87-4bb7-a506-6c20180ee3b9.png",
+          "qa": "passed",
+          "pixels": [
+            1536,
+            1024
+          ],
+          "sha256": "60aab17af9fe68e4ed8ad4649e8d887a05015e770823b38b9461cf188d7f453a",
+          "filename": "05_white.png"
+        },
+        {
+          "name": "06_size",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Ball/06_size.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-5679f9ef-50d8-4672-8824-2d1720fc24e5.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "236749a6045bab3cde429a2ae4fbd20c26b89f5449b36bdd62cb0a2ee7bf0a48",
+          "filename": "06_size.png"
+        }
+      ]
+    },
+    {
+      "sku": "CA-SDZQ-Snowman",
+      "manifest": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/manifest.json",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Snowman.jpg",
+      "size": "183 x 33 cm",
+      "unit_count": 1,
+      "images": [
+        {
+          "name": "01_lifestyle",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/01_lifestyle.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-b6e23980-50b4-45f7-9d52-7537af031c5c.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "de95dae8bed9c5248f3402ad65871edc8df9f20c3b7645c6c5d65f4435de160b",
+          "filename": "01_lifestyle.png"
+        },
+        {
+          "name": "02_features",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/02_features.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-3f95461a-5df1-466b-804f-19d842cebd1b.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "263988be8b5e53191a25e254797184f30e63fdf0ba559902c50f336b2f7b2516",
+          "filename": "02_features.png"
+        },
+        {
+          "name": "03_scenarios",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/03_scenarios.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-dc688991-4739-4c84-8d01-a238234e6929.png",
+          "qa": "passed",
+          "pixels": [
+            1024,
+            1536
+          ],
+          "sha256": "e0ca9c49e43ccb55f29538039cc9a644d52318b9f5295ec44457928a74737186",
+          "filename": "03_scenarios.png"
+        },
+        {
+          "name": "04_details",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/04_details.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-23ccc66f-e78b-46bf-9c00-cbd80e34851a.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "2a8a8daedbbd0ba8cefcbc36c11cea8d21a26289fff4290b197a019112320fe2",
+          "filename": "04_details.png"
+        },
+        {
+          "name": "05_white",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/05_white.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-e7f0ed29-a062-44b0-92ba-c392d7b3768d.png",
+          "attempt": 2,
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "08ec5b322cd7ab9d0a94e6fce223063a5d19c0b03173c346210184c9cc84288e",
+          "filename": "05_white.png"
+        },
+        {
+          "name": "06_size",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Snowman/06_size.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-98f7bce9-7d01-45b1-be70-b7ffc3b619f5.png",
+          "attempt": 2,
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "1591e3343af5f8c8f1f86966080206d1e25eb0c37f10c54285087e0c9d774d39",
+          "filename": "06_size.png"
+        }
+      ]
+    },
+    {
+      "sku": "CA-SDCD-Snowman",
+      "manifest": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Snowman/manifest.json",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Snowman.jpg",
+      "size": "45 x 30 cm",
+      "unit_count": 1,
+      "images": [
+        {
+          "name": "01_lifestyle",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Snowman/01_lifestyle.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-04e7bf80-908c-4bde-a9be-4112e8388245.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "72502db30ae7c7899af67dc11f5e135c59d86f8eedc32bacbce8a90ffd3f5481",
+          "filename": "01_lifestyle.png"
+        },
+        {
+          "name": "02_features",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Snowman/02_features.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-77f2a9c7-9f68-45f6-a0eb-b8da751afefa.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "4ee51c0bdff58385a14731196f171a7fbe3309b1be2105e0d4ff77da90c0f139",
+          "filename": "02_features.png"
+        },
+        {
+          "name": "03_scenarios",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Snowman/03_scenarios.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-e4f69e73-2933-46a6-bbc6-1298a1e0ddf5.png",
+          "qa": "passed",
+          "pixels": [
+            1024,
+            1536
+          ],
+          "sha256": "12315fa7d348695c7ef2b1a4ddd4fbaa7f6741a54d1cf0db6cb08b40067f11d5",
+          "filename": "03_scenarios.png"
+        },
+        {
+          "name": "04_details",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Snowman/04_details.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-6a5087f6-262a-4c99-960b-0b48490d95c4.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "db208942f9c105d0f02d7e5cdb9dee61b3345e96556a73981fd299dc027d626c",
+          "filename": "04_details.png"
+        },
+        {
+          "name": "05_white",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Snowman/05_white.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-cd6154e4-6d4a-41c4-b54c-6b4ed81c7cf7.png",
+          "qa": "passed",
+          "pixels": [
+            1536,
+            1024
+          ],
+          "sha256": "afc90565dc4610cca8c94dcd5648ec99566e526b7fead996a9505ad801f05ca3",
+          "filename": "05_white.png"
+        },
+        {
+          "name": "06_size",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Snowman/06_size.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-ba84463e-6024-4ca9-ae72-d4cff0fa4a8a.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "9927b644f67100fd90af28522861fa117cf679f9a80c8e2725b25d0446065345",
+          "filename": "06_size.png"
+        }
+      ]
+    },
+    {
+      "sku": "CA-SDZQ-Santa",
+      "manifest": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/manifest.json",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDZQ-Santa.jpg",
+      "size": "183 x 33 cm",
+      "unit_count": 1,
+      "images": [
+        {
+          "name": "01_lifestyle",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/01_lifestyle.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-ef2577f9-6d33-4aab-be09-dd17dac3b413.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "4a8c468ac92b7eed7f6733448205fe2a7183f0f5f0a8c9b52047931c0f8e0f9d",
+          "filename": "01_lifestyle.png"
+        },
+        {
+          "name": "02_features",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/02_features.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-3989d536-4f7d-45d3-9e74-3644939e63c4.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "9071d3db61a84db5cdfd4f6c1cda7384d7b53db76796ecadb2e372b8b536f31a",
+          "filename": "02_features.png"
+        },
+        {
+          "name": "03_scenarios",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/03_scenarios.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-381b2602-b0c2-4564-9cb9-61a2fd6a81fb.png",
+          "qa": "passed",
+          "pixels": [
+            1024,
+            1536
+          ],
+          "sha256": "90329a61eed10e7d82e56eab3317d33469e402d8c818b925852885abd2c20bd8",
+          "filename": "03_scenarios.png"
+        },
+        {
+          "name": "04_details",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/04_details.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-dfc9a231-8f99-4bf0-b564-15db4d98ea62.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "15e417c3543ba39b8eb0c4c78d13591bf7a1fd495497ae093512bebb5923e28c",
+          "filename": "04_details.png"
+        },
+        {
+          "name": "05_white",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/05_white.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-0769e174-3d8e-48ee-8e7f-5fde7ee3fd3c.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "c0f734decfeedf4b928217a03fd7dde10c3e3fab26835f5a49f93aa67cd1e3cc",
+          "filename": "05_white.png"
+        },
+        {
+          "name": "06_size",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDZQ-Santa/06_size.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-52eb5556-6e04-4bd7-bd7f-2fba026d81c7.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "ca32f5262518d04a1c7e4cc1df4ccea5594eb363a440992f994d38b12939136e",
+          "filename": "06_size.png"
+        }
+      ]
+    },
+    {
+      "sku": "CA-SDCD-Santa",
+      "manifest": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Santa/manifest.json",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SDCD-Santa.jpg",
+      "size": "45 x 30 cm",
+      "unit_count": 1,
+      "images": [
+        {
+          "name": "01_lifestyle",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Santa/01_lifestyle.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-792042df-523f-455a-9502-a0c1e49667c5.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "e83b85cb57e5a9dc151805d232268c5dcadfef132dfd10c475f5136d8ee80579",
+          "filename": "01_lifestyle.png"
+        },
+        {
+          "name": "02_features",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Santa/02_features.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-dc801b11-9c7c-410a-a25c-0cd8cc0e0e50.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "17207dcc2cdef8ef6f16131f8fbd6446b78c0d94cd0c5a321083e63c70765933",
+          "filename": "02_features.png"
+        },
+        {
+          "name": "03_scenarios",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Santa/03_scenarios.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-9c23f9fe-5543-447b-bd25-83beba328a13.png",
+          "qa": "passed",
+          "pixels": [
+            1024,
+            1536
+          ],
+          "sha256": "fa3c0c515a40dd07c738d93d975cce7484fcf82c46f19ad2ace3b5738d02ffce",
+          "filename": "03_scenarios.png"
+        },
+        {
+          "name": "04_details",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Santa/04_details.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-b0c7ae60-8d71-47bf-a6ab-e3a3c2980bf1.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "eb56ba0482abe4d7cd70d98124d3e469ab23fcce1ee2c9b70c2f8ddae718a58e",
+          "filename": "04_details.png"
+        },
+        {
+          "name": "05_white",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Santa/05_white.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-84b46cc3-836f-417d-8e5d-eccc0b96abbb.png",
+          "qa": "passed",
+          "pixels": [
+            1536,
+            1024
+          ],
+          "sha256": "5430c2dfa8a55a99b37a8a989d4a2b3e7a97f56ca2fbcb94541e0062e6179398",
+          "filename": "05_white.png"
+        },
+        {
+          "name": "06_size",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SDCD-Santa/06_size.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-79be6ed9-390e-44ba-bc30-c200c44c7116.png",
+          "qa": "passed",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "e8f244b442d03367cc0f004125591f34624cdb27a0d4a268de212d9a884f0f36",
+          "filename": "06_size.png"
+        }
+      ]
+    },
+    {
+      "sku": "CA-SD-11",
+      "manifest": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/manifest.json",
+      "reference": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_purchase_sheet/images/CA-SD-11.jpg",
+      "size": "152 cm diameter / 59.84 in diameter",
+      "unit_count": 1,
+      "images": [
+        {
+          "name": "01_lifestyle.png",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/01_lifestyle.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-a18ca78d-e010-4907-a74a-6572461989c7.png",
+          "qa": "passed",
+          "filename": "01_lifestyle.png",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "5b4963ce41341356ccdc7d985f3f01006207ca0584eea2f771c46cba11898948"
+        },
+        {
+          "name": "02_features.png",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/02_features.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-f3ed97e5-0b77-49ab-9bcc-26fda5c907fb.png",
+          "qa": "passed",
+          "filename": "02_features.png",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "fe6f609bfffbf347736436a19bd5acd00fadc2425de8574e08ed9da37e019041"
+        },
+        {
+          "name": "03_scenarios.png",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/03_scenarios.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-d8087530-44f1-4b4c-872a-7ec04549ab07.png",
+          "qa": "passed",
+          "filename": "03_scenarios.png",
+          "pixels": [
+            1024,
+            1536
+          ],
+          "sha256": "0522d04299d9857f0b5fb970a0b9456f79f505bb3d7c1232c204de1bb83dcafc"
+        },
+        {
+          "name": "04_details.png",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/04_details.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-0d667833-bcd4-4b0c-9e24-dcfb600c98ad.png",
+          "qa": "passed",
+          "filename": "04_details.png",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "5d78d83dc1d9146b0e3030c8f453e0976ade7f502a90fcb0d99386f90e2c4920"
+        },
+        {
+          "name": "05_white.png",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/05_white.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-10ffe3f5-95af-4dc5-a584-8009f220ab32.png",
+          "qa": "passed",
+          "filename": "05_white.png",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "dedf0cfdf62301c48eba05673080353ce81a5839d55e02e5b476cc26da2d0b36"
+        },
+        {
+          "name": "06_size.png",
+          "file": "/Users/cc/Documents/GitHub/shangpin_system/outputs/20261116_christmas_missing_six/CA-SD-11/06_size.png",
+          "generated_original": "/Users/cc/.codex/generated_images/01a1e00f-4b58-7d41-917e-0d361793f9d1/exec-153a66ca-1550-4a22-961a-7457f16953b5.png",
+          "qa": "passed",
+          "filename": "06_size.png",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "sha256": "72c70ad788f5deb62ab9182161996697af3013857071b8d156ba818517ac132d"
+        }
+      ]
+    }
+  ]
+}
