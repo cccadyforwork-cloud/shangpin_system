@@ -1,0 +1,20 @@
+{
+  "product_name": "袜子大套装",
+  "store_ops_source_project_id": "P-61f339e8671c",
+  "store_ops_source_revision": 7,
+  "status": "ready_for_upload",
+  "updated_at": "2026-12-06T22:34:40",
+  "workbench_owner": "cccady",
+  "workbench_store": "2店",
+  "workbench_note": "2店，cccady，默认 Haul Generic Variation，S1 P-61f339e8671c 修订 7。用户确认粉色、每份 1 双、成人均码、100% 聚酯纤维。List Price 与 Haul Price 均为 $2.50。包装按 S1 $0.50 运费档位填写 3.94 × 3.94 × 0.79 in、0.22 lb。保留 S1 显式父体 TTCA-Socks 和子体 CA-Socks-Sleep。洗护采用本项目 SOCKS 默认 Machine Wash。WPS 已打开 Template 页复核父子关系、尺码成分、价格和包装。模板自检和动态红框扫描均为 0 项。",
+  "source_template": "05_模版原件/SOCKS.xlsm",
+  "latest_draft": "03_产品详情页/袜子大套装_产品资料.xlsx",
+  "sku_count": 2,
+  "latest_template": "05_填表版本/袜子大套装粉色单双V1.xlsx",
+  "written_field_count": 55,
+  "template_error_count": 0,
+  "store_ops_generated_revision": 7,
+  "version_notes": {
+    "V1": "2店，cccady，默认 Haul Generic Variation，S1 P-61f339e8671c 修订 7。用户确认粉色、每份 1 双、成人均码、100% 聚酯纤维。List Price 与 Haul Price 均为 $2.50。包装按 S1 $0.50 运费档位填写 3.94 × 3.94 × 0.79 in、0.22 lb。保留 S1 显式父体 TTCA-Socks 和子体 CA-Socks-Sleep。洗护采用本项目 SOCKS 默认 Machine Wash。WPS 已打开 Template 页复核父子关系、尺码成分、价格和包装。模板自检和动态红框扫描均为 0 项。"
+  }
+}

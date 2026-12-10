@@ -1,0 +1,21 @@
+{
+  "product_name": "羽毛球胶带白色",
+  "workbench_owner": "cccady",
+  "workbench_store": "1店",
+  "original_project_id": "P-d6f9bd705d13",
+  "variation_case_id": "O5-95036f18732b",
+  "parent_asin": "B0HFJHJ1SM",
+  "parent_sku": "TTCA-Grip",
+  "status": "ready_for_upload",
+  "latest_draft": "03_产品详情页/羽毛球胶带白色_产品资料.xlsx",
+  "latest_template": "05_填表版本/羽毛球胶带白色V6.xlsm",
+  "sku_count": 14,
+  "workbench_note": "1店 cccady。V6 共 1 父体、13 子体。S1 新增 9 个子体，1卷装售价 $2.17、4卷装 $2.60。V6 待上传。",
+  "version_notes": {
+    "V5": "1 父体与黑白 1 卷装、4 卷装共 4 个在售子体。",
+    "V6": "新增 1 卷装灰、粉、蓝、橙及 4 卷装灰、粉、蓝、绿、粉紫。父体和 4 个既有 SKU 为 Edit，9 个新 SKU 为 Create。现有售价保留，S1 新售价为 $2.17 和 $2.60。13 个子体按 $0.50 档统一包装，Item Weight 沿用档位派生口径，待实测。"
+  },
+  "updated_at": "2026-12-06T23:27:31",
+  "template_error_count": 0,
+  "template_red_field_count": 0
+}

@@ -4,6 +4,8 @@
 
 上品填表长期规则：上传报错后的修正版，父体和全部子体一律用 `Create or Replace (Full Update)`；普通后续版本才按上一版 SKU 比较，已存在 SKU 用 `Edit (Partial Update)`，新增 SKU 用 `Create or Replace (Full Update)`。所有路线遵循 `PROJECT_RULES.md` 和 `app/listing_action.py`；缺少上一版基准时先补齐。
 
+上品表交付长期规则：每次交付填好的 Amazon 上品表，都同步到本地默认上品工作台（`http://127.0.0.1:8766/`）。按店铺、项目来源和 SKU 核对后更新已有项目，缺少本地记录时建立同店铺项目。保留历史版本，将本次交付表登记为当前版本，并在后台核验工作台显示和文件可下载。尚未实际上传的版本保留待上传状态。
+
 SQUEEGEE 上传反馈确认子体必填 Generic Keyword、Handle Material、Blade Material、Product Compliance Certificate；填写材质须对应实际选款，不能套用其他手柄款。上传前按 `app/template_validator.py` 自检。
 WATER_PURIFICATION_UNIT 上传反馈确认子体需填写 Included Components、Special Features、Capacity 及单位、Purification Method、Container Type，以及商品本体长、宽、高三组数值及单位（V2 的 99022 确认不能只补长度）；须用实际产品资料，明确区分过滤寿命与容器容量、商品本体与包装尺寸。Included Components 和 Container Type 应取当前模板有效值，并记录分类选择与套装实际包含物；不能把可选配件写成随货部件。
 

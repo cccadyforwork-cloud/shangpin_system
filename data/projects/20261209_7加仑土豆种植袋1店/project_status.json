@@ -1,0 +1,22 @@
+{
+  "product_name": "7加仑土豆种植袋",
+  "workbench_owner": "cccady",
+  "workbench_store": "1店",
+  "original_project_id": "P-ee487de9cd9d",
+  "variation_case_id": "O5-77b6862124f8",
+  "parent_asin": "B0HN546XTH",
+  "parent_sku": "TTCA-GrowBag",
+  "status": "ready_for_upload",
+  "latest_draft": "03_产品详情页/7加仑土豆种植袋_产品资料.xlsx",
+  "source_template": "05_模版原件/PLANTER.xlsm",
+  "latest_template": "05_填表版本/7加仑土豆种植袋单只装与四只装V2.xlsm",
+  "sku_count": 3,
+  "template_error_count": 0,
+  "template_red_field_count": 0,
+  "workbench_note": "1店 cccady。加变体任务 O5-77b6862124f8。原 4 只装 $12.99，运费 $3.22。新增 1 只装 $5.80，运费 $1.77。V2 待上传。",
+  "version_notes": {
+    "V1": "从本地 1 店历史项目导入，包含父体和原四只装，用于后续版本的 SKU 比对。",
+    "V2": "原 SKU 标为四只装，新增同款单只装。四只装 $12.99，按 $3.22 档包装。单只装 $5.80，按 $1.77 档包装。父体和四只装为局部更新，单只装为完整更新。模板自检和联动必填扫描均为 0 项。"
+  },
+  "updated_at": "2026-12-09T01:42:59"
+}

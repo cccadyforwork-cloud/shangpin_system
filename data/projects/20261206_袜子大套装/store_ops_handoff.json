@@ -1,0 +1,34 @@
+{
+  "source_project_id": "P-61f339e8671c",
+  "source_project_revision": 7,
+  "project_name": "袜子大套装",
+  "product_name": "袜子大套装",
+  "owner": "cccady",
+  "store": "2店",
+  "parent_sku": "TTCA-Socks",
+  "children": [
+    {
+      "sku": "CA-Socks-Sleep",
+      "color": "Pink",
+      "set_count": 1,
+      "cost_cny": 3.4,
+      "shipping_fee_usd": 0.5,
+      "break_even_price_usd": 1.62,
+      "list_price": 2.5,
+      "haul_price": 2.5,
+      "size": "One Size",
+      "fabric_type": "100% Polyester",
+      "logistics_tier": "le_4_oz_price_le_3"
+    }
+  ],
+  "purchase_source": {
+    "purchase_link": "https://detail.1688.com/offer/948569343855.html",
+    "offer_id": "948569343855",
+    "supplier_name": "义乌市萱熙针织厂(个体工商户)"
+  },
+  "pricing_source": {
+    "pricing_csv": "02_产品包装和定价/SKU定价.csv"
+  },
+  "received_at": "2026-12-06T22:28:39",
+  "source_html": "03_产品详情页/1688商品详情.html"
+}
